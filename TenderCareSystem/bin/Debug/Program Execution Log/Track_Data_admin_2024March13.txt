@@ -1,0 +1,7 @@
+03/13/2024 08:18:07  User : admin  User Login
+03/13/2024 08:18:12  User : admin  Production\Soil Receiving\Carts
+03/13/2024 08:22:19  User : admin  User Login
+03/13/2024 08:22:27  User : admin  Production\Soil Receiving\Carts
+03/13/2024 08:29:47  User : admin  User Login
+03/13/2024 08:29:57  User : admin  Production\Soil Receiving\Carts
+03/13/2024 08:56:17  User : admin  LogOut

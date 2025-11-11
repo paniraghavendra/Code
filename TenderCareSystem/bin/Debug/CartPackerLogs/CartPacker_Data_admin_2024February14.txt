@@ -1,0 +1,21 @@
+
+2024/02/14 07:48:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/14 07:48:20 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/14 07:48:36 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-958887
+2024/02/14 07:48:37 User: admin  [Next Item] button programatically clicked
+
+2024/02/14 07:48:45 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/14 08:20:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/14 08:20:37 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/14 08:20:50 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-958887
+2024/02/14 08:20:50 User: admin  [Next Item] button programatically clicked
+
+2024/02/14 08:21:41 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/14 08:23:08 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/14 08:23:09 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/14 08:23:21 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-958887
+2024/02/14 08:23:21 User: admin  [Next Item] button programatically clicked
+
+2024/02/14 08:23:33 User: admin  Cart Packer program closed------------------------------------------------------

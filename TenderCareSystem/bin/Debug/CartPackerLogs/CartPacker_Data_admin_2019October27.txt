@@ -1,0 +1,21 @@
+
+2019/10/27 18:36:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/10/27 18:37:04 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/10/27 21:42:19 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/10/27 21:42:22 User: admin  Customer selected> Ace Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2019/10/27 21:42:30 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586868
+2019/10/27 21:42:36 User: admin  [Next Item] button programatically clicked
+2019/10/27 21:42:42 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/10/27 21:43:00 User: admin  Quantity (Physical count): 123    Calc. net: 110.7 lbs.
+2019/10/27 21:43:27 User: admin  Cart weighed> Gross: 211 lbs.  Tare: 100 lbs.    Actual net: 111 lbs.    % Diff: 0 %
+2019/10/27 21:43:59 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 211 lbs.    Cart Net: 111 lbs.    CCT Printed: 414825
+
+2019/10/27 21:44:42 User: admin  Cart Packer program continued~~~~~~Customer: Ace Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/10/27 21:44:54 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/10/27 21:53:45 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/10/27 21:55:59 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,15 @@
+    Select Key Item Production by Linen Item Category
+
+
+  Date : 01/Mar/2018      Generated : 9/21/2019 12:58:01 PM
+
+  Customer : <All>        Cost Center : <All>
+
+  Linen Item Category           Quantity 
+  --------------------        ---------------
+
+  Bathrobes                            421
+  Bed Covers                           589
+                               --------------
+
+  Total --->                         1,010

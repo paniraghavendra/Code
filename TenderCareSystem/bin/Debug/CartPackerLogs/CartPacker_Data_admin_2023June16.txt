@@ -1,0 +1,16 @@
+
+2023/06/16 19:03:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/06/16 19:09:12 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/06/16 19:09:14 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2023/06/16 19:09:55 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-879040
+2023/06/16 19:09:55 User: admin  [Next Item] button programatically clicked
+Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2023/06/16 19:10:22 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-879040
+2023/06/16 19:10:22 User: admin  [Next Item] button programatically clicked
+2023/06/16 19:10:29 User: admin   Cart #2343 cancelled
+Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2023/06/16 19:10:57 User: admin  Cart identified> #2367  Tare: 143 lbs.  Record: CS-879040
+2023/06/16 19:10:57 User: admin  [Next Item] button programatically clicked
+
+2023/06/16 19:11:05 User: admin  Cart Packer program closed------------------------------------------------------

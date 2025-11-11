@@ -1,0 +1,13 @@
+
+2020/11/27 22:38:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/11/27 22:46:21 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/11/27 22:50:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/11/27 22:52:54 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2020/11/27 22:55:16 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669240
+2020/11/27 22:55:17 User: admin  [Next Item] button programatically clicked
+2020/11/27 22:55:32 User: admin  Item selected> Bath towel    ACPW: 1.45 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/11/27 22:55:39 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 100 lbs.    Actual net: 50 lbs.    Quantity (Estimated): 34
+2020/11/27 22:56:48 User: admin  [Next Item ] button clicked> 
+2020/11/28 11:06:13 User: admin   Cart #9999 cancelled

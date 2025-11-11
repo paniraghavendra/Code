@@ -1,0 +1,442 @@
+
+2019/06/03 13:45:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 13:46:00 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 13:46:07 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586729
+2019/06/03 13:46:07 User: admin  [Next Item] button programatically clicked
+2019/06/03 13:46:10 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/03 13:46:11 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/03 13:46:20 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414685
+
+2019/06/03 13:46:30 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~
+2019/06/03 13:50:59 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 14:02:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 14:02:53 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 14:03:00 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586730
+2019/06/03 14:03:00 User: admin  [Next Item] button programatically clicked
+2019/06/03 14:03:04 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/03 14:03:06 User: admin  Cart weighed> Gross: 500 lbs.  Tare: 100 lbs.    Actual net: 400 lbs.    Quantity (Estimated): 333
+2019/06/03 14:03:10 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 500 lbs.    Cart Net: 400 lbs.    CCT Printed: 414686
+
+2019/06/03 14:03:21 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~
+2019/06/03 14:03:25 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 15:20:11 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 15:20:13 User: admin  Customer selected> Trump    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 15:20:19 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:20:19 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:20:38 User: admin   Cart #9998 cancelled
+2019/06/03 15:20:24 User: admin  Item selected> Bath sheet    ACPW: 2.00 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 100 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 15:20:41 User: admin  [Next Item ] button clicked> 
+2019/06/03 15:20:41 User: admin  Item Deleted: Bath sheet
+2019/06/03 15:20:42 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 15:25:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 15:25:57 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 15:26:07 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:26:07 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 15:32:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 15:32:48 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 15:32:54 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:32:54 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:32:57 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 107 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 15:35:03 User: admin  [Next Item ] button clicked> 
+2019/06/03 15:35:04 User: admin  Item Deleted: Bath towel (Test)
+2019/06/03 15:35:12 User: admin  Customer selected> Test Customer
+2019/06/03 15:35:12 User: admin  Cost center selected> Rooms
+2019/06/03 15:35:12 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:35:12 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:35:15 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 93 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 15:35:54 User: admin  [Next Item ] button clicked> 
+2019/06/03 15:35:55 User: admin  Item Deleted: Hand towel (Test)
+2019/06/03 15:36:00 User: admin  Customer selected> Test Customer
+2019/06/03 15:36:00 User: admin  Cost center selected> Rooms
+2019/06/03 15:36:00 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:36:00 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:37:30 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 100 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 15:37:41 User: admin  [Next Item ] button clicked> 
+2019/06/03 15:37:41 User: admin  Item Deleted: Bath towel (Test)
+2019/06/03 15:37:45 User: admin  Customer selected> Test Customer
+2019/06/03 15:37:45 User: admin  Cost center selected> Rooms
+2019/06/03 15:37:45 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:37:45 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:40:23 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 107 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 15:40:38 User: admin  [Next Item ] button clicked> 
+2019/06/03 15:40:39 User: admin  Item Deleted: Bath towel (Test)
+2019/06/03 15:41:33 User: admin  Customer selected> Test Customer
+2019/06/03 15:41:33 User: admin  Cost center selected> Rooms
+2019/06/03 15:41:33 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:41:33 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:41:51 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 15:47:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 15:48:01 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 15:48:11 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 15:48:12 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 15:48:19 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:48:19 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:48:24 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 107 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 15:48:33 User: admin  [Next Item ] button clicked> 
+2019/06/03 15:48:34 User: admin  Item Deleted: Bath towel (Test)
+2019/06/03 15:48:43 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 15:49:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 15:49:36 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 15:49:46 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:49:46 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:49:57 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 107 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 15:50:11 User: admin  [Next Item ] button clicked> 
+2019/06/03 15:50:11 User: admin  Item Deleted: Bath towel (Test)
+2019/06/03 15:50:20 User: admin   Cart #9998 cancelled
+2019/06/03 15:50:21 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 15:52:09 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 15:52:10 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 15:52:15 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:52:15 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:52:22 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 107 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 15:53:48 User: admin  [Next Item ] button clicked> 
+2019/06/03 15:53:49 User: admin  Item Deleted: Bath towel (Test)
+2019/06/03 15:53:52 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 15:53:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 15:54:05 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 15:54:19 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 15:54:21 User: admin  [Next Item] button programatically clicked
+2019/06/03 15:54:30 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 100 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 16:00:42 User: admin  [Next Item ] button clicked> 
+2019/06/03 16:00:43 User: admin  Item Deleted: Bath towel (Test)
+2019/06/03 16:00:48 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 16:00:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 16:01:12 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 16:01:21 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 16:01:22 User: admin  [Next Item] button programatically clicked
+2019/06/03 16:01:40 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 100 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 16:02:45 User: admin  [Next Item ] button clicked> 
+2019/06/03 16:02:46 User: admin  Item Deleted: Bath towel (Test)
+2019/06/03 16:02:50 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 16:11:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 16:11:28 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 16:11:34 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 16:11:35 User: admin  [Next Item] button programatically clicked
+2019/06/03 16:11:39 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0.0 lbs.  Tare: 100 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/06/03 16:12:34 User: admin  [Next Item ] button clicked> 
+2019/06/03 16:12:35 User: admin  Item Deleted: Bath towel (Test)
+2019/06/03 16:12:42 User: admin  Customer selected> Test Customer
+2019/06/03 16:12:42 User: admin  Cost center selected> Rooms
+2019/06/03 16:12:42 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 16:12:42 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 16:27:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 16:27:43 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 16:27:50 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586731
+2019/06/03 16:27:51 User: admin  [Next Item] button programatically clicked
+2019/06/03 16:27:53 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/03 16:28:41 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 107 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 287
+2019/06/03 16:28:56 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414687
+
+2019/06/03 16:29:05 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~
+2019/06/03 16:29:10 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 17:27:09 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 17:27:12 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 17:41:57 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 17:41:58 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 17:42:06 User: admin  Cost center selected> F&B 
+2019/06/03 17:42:18 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 17:42:19 User: admin  [Next Item] button programatically clicked
+2019/06/03 17:42:57 User: admin  Customer selected> JW Marriott
+2019/06/03 17:42:57 User: admin  Cost center selected> F&B 
+2019/06/03 17:42:57 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 17:42:57 User: admin  [Next Item] button programatically clicked
+2019/06/03 17:43:20 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 17:43:23 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 17:43:23 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 17:43:29 User: admin  Cost center selected> F&B 
+2019/06/03 17:43:31 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 17:43:32 User: admin  [Next Item] button programatically clicked
+2019/06/03 17:43:43 User: admin  Customer selected> JW Marriott
+2019/06/03 17:43:43 User: admin  Cost center selected> F&B 
+2019/06/03 17:43:42 User: admin  Cart identified> #6004  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 17:43:43 User: admin  [Next Item] button programatically clicked
+2019/06/03 17:44:08 User: admin  Item selected> Napkin (Ivory)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/03 17:44:10 User: admin  Quantity (Physical count): 260    Calc. net: 44.2 lbs.
+2019/06/03 17:44:45 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 43 lbs.    Actual net: 0    % Diff: 0 %
+2019/06/03 17:45:11 User: admin  [Next Item ] button clicked> 
+2019/06/03 17:45:11 User: admin  Item Deleted: Napkin (Ivory)
+2019/06/03 17:45:14 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 17:45:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 17:45:18 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 17:45:31 User: admin  Cost center selected> F&B 
+2019/06/03 17:45:33 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 17:45:33 User: admin  [Next Item] button programatically clicked
+2019/06/03 17:46:01 User: admin  Customer selected> JW Marriott
+2019/06/03 17:46:01 User: admin  Cost center selected> F&B 
+2019/06/03 17:46:00 User: admin  Cart identified> #6004  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 17:46:01 User: admin  [Next Item] button programatically clicked
+2019/06/03 17:46:10 User: admin  Item selected> Napkin (Ivory)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/03 17:46:17 User: admin  Quantity (Physical count): 260    Calc. net: 44.2 lbs.
+Cart weighed> Gross: 0.0 lbs.  Tare: 43 lbs.    Actual net: 0    % Diff: 0 %
+2019/06/03 17:46:35 User: admin  [Next Item ] button clicked> 
+2019/06/03 17:46:35 User: admin  Item Deleted: Napkin (Ivory)
+2019/06/03 17:46:37 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 19:26:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:26:39 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:26:48 User: admin  Cost center selected> F&B 
+2019/06/03 19:26:50 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:26:51 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:27:23 User: admin  Customer selected> JW Marriott
+2019/06/03 19:27:23 User: admin  Cost center selected> F&B 
+2019/06/03 19:27:22 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:27:23 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:27:46 User: admin  Customer selected> JW Marriott
+2019/06/03 19:27:46 User: admin  Cost center selected> F&B 
+2019/06/03 19:27:46 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:27:46 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 19:29:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:29:26 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:29:34 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:29:35 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:29:54 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 19:30:35 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:30:36 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:30:42 User: admin  Cost center selected> F&B 
+2019/06/03 19:30:43 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:30:44 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:33:16 User: admin  Customer selected> JW Marriott
+2019/06/03 19:33:16 User: admin  Cost center selected> F&B 
+2019/06/03 19:33:16 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:33:16 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:33:55 User: admin  Customer selected> JW Marriott
+2019/06/03 19:33:55 User: admin  Cost center selected> F&B 
+2019/06/03 19:33:55 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:33:55 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 19:35:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:35:57 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:36:03 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:36:03 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:36:16 User: admin  Customer selected> JW Marriott
+2019/06/03 19:36:16 User: admin  Cost center selected> Rooms
+2019/06/03 19:36:16 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:36:16 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:36:41 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 19:36:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:36:44 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:36:50 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:36:50 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:38:11 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 19:41:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:41:55 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:42:01 User: admin  Cost center selected> F&B 
+2019/06/03 19:42:02 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:42:03 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:42:13 User: admin  Customer selected> JW Marriott
+2019/06/03 19:42:13 User: admin  Cost center selected> F&B 
+2019/06/03 19:42:13 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:42:13 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:42:34 User: admin  Customer selected> JW Marriott
+2019/06/03 19:42:34 User: admin  Cost center selected> F&B 
+2019/06/03 19:42:33 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:42:34 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:42:38 User: admin  Item selected> Napkin (Ivory)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/03 19:42:40 User: admin  Quantity (Physical count): 260    Calc. net: 44.2 lbs.
+Cart weighed> Gross: 0.0 lbs.  Tare: 43 lbs.    Actual net: 0    % Diff: 0 %
+2019/06/03 19:42:51 User: admin  [Next Item ] button clicked> 
+
+2019/06/03 19:45:00 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:45:01 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:45:06 User: admin  Cost center selected> F&B 
+2019/06/03 19:45:08 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:45:09 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 19:48:06 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:48:06 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:48:12 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:48:13 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 19:48:58 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:48:59 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:49:05 User: admin  Cost center selected> F&B 
+2019/06/03 19:49:06 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:49:07 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:50:09 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 19:52:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:52:42 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:52:45 User: admin  Cost center selected> F&B 
+2019/06/03 19:52:47 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:52:47 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:52:56 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 19:52:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:53:00 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:53:09 User: admin  Cost center selected> F&B 
+2019/06/03 19:53:11 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:53:11 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:53:51 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 19:58:49 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 19:58:50 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 19:58:59 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 19:59:00 User: admin  [Next Item] button programatically clicked
+2019/06/03 19:59:57 User: admin   Cart #6003 cancelled
+2019/06/03 19:59:58 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 20:00:01 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:00:02 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:00:10 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:01:05 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:02:29 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 20:04:00 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:04:01 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:04:07 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:04:10 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:05:13 User: admin  Customer selected> JW Marriott
+2019/06/03 20:05:13 User: admin  Cost center selected> Rooms
+2019/06/03 20:05:13 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:05:13 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 20:08:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:08:35 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:09:11 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:09:22 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:09:41 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 20:09:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:09:44 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:10:08 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:10:12 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 20:13:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:13:55 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:14:05 User: admin  Cost center selected> F&B 
+2019/06/03 20:14:07 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:14:14 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:14:44 User: admin  Customer selected> JW Marriott
+2019/06/03 20:14:44 User: admin  Cost center selected> F&B 
+2019/06/03 20:14:37 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:14:44 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 20:16:09 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:16:10 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:16:21 User: admin  Cost center selected> F&B 
+2019/06/03 20:16:23 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:16:26 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:16:50 User: admin  Customer selected> JW Marriott
+2019/06/03 20:16:50 User: admin  Cost center selected> F&B 
+2019/06/03 20:16:49 User: admin  Cart identified> #6004  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:16:50 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 20:20:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:20:21 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:20:26 User: admin  Cost center selected> F&B 
+2019/06/03 20:20:27 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:20:28 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:20:43 User: admin  Customer selected> JW Marriott
+2019/06/03 20:20:43 User: admin  Cost center selected> F&B 
+2019/06/03 20:20:43 User: admin  Cart identified> #6004  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:20:43 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:20:48 User: admin  Item selected> Napkin (Ivory)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/03 20:21:02 User: admin  Quantity (Physical count): 260    Calc. net: 44.2 lbs.
+Cart weighed> Gross: 0.0 lbs.  Tare: 43 lbs.    Actual net: 0    % Diff: 0 %
+2019/06/03 20:21:42 User: admin  [Next Item ] button clicked> 
+2019/06/03 20:21:43 User: admin  Item Deleted: Napkin (Ivory)
+2019/06/03 20:21:46 User: admin  Customer selected> JW Marriott
+2019/06/03 20:21:46 User: admin  Cost center selected> F&B 
+2019/06/03 20:21:46 User: admin  Cart identified> #6004  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:21:46 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:21:53 User: admin  Item selected> Napkin (Ivory)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/03 20:22:47 User: admin  Quantity (Physical count): 260    Calc. net: 44.2 lbs.
+Cart weighed> Gross: 0.0 lbs.  Tare: 43 lbs.    Actual net: 0    % Diff: 0 %
+2019/06/03 20:23:14 User: admin  [Next Item ] button clicked> 
+2019/06/03 20:23:14 User: admin  Item Deleted: Napkin (Ivory)
+2019/06/03 20:23:27 User: admin  Customer selected> JW Marriott
+2019/06/03 20:23:27 User: admin  Cost center selected> F&B 
+2019/06/03 20:23:26 User: admin  Cart identified> #6004  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:23:27 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:23:40 User: admin  Customer selected> JW Marriott
+2019/06/03 20:23:40 User: admin  Cost center selected> F&B 
+2019/06/03 20:23:40 User: admin  Cart identified> #6004  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:23:40 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 20:28:00 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:28:01 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:28:23 User: admin  Cost center selected> F&B 
+2019/06/03 20:28:25 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:28:25 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:28:29 User: admin  Item selected> Napkin (Ivory)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/03 20:28:33 User: admin  Quantity (Physical count): 260    Calc. net: 44.2 lbs.
+Cart weighed> Gross: 0.0 lbs.  Tare: 43 lbs.    Actual net: 0    % Diff: 0 %
+2019/06/03 20:28:37 User: admin  [Next Item ] button clicked> 
+
+2019/06/03 20:31:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:31:28 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:31:34 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:31:35 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:31:44 User: admin  Item selected> Pillow    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/03 20:31:47 User: admin  Quantity (Physical count): 260    Calc. net: 780.0 lbs.
+Cart weighed> Gross: 0.0 lbs.  Tare: 43 lbs.    Actual net: 0    % Diff: 0 %
+2019/06/03 20:32:23 User: admin  [Next Cart] button clicked> Cart ID#6003    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 
+
+2019/06/03 20:32:29 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Rooms~~~~~~
+2019/06/03 20:32:59 User: admin  REASONABILITY TEST FAILED!!! -67% Diff. exceeds +/- 50% limit
+                                 Selected item: Pillow    Quantity: 260    ACPW: 3.00    Calc. Net Wt: 780.0
+                                 Curr. Gross Wt: 300  Tare: 43 lbs.    Actual Net Wt: 257    % Diff: -67 %
+2019/06/03 20:32:59 User: admin  Item: Pillow programmatically deleted
+2019/06/03 20:33:11 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/03 20:35:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 20:35:04 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/03 20:35:13 User: admin  Cost center selected> F&B 
+2019/06/03 20:35:15 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:35:16 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:35:21 User: admin  Item selected> Napkin (Ivory)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/03 20:35:25 User: admin  Quantity (Physical count): 260    Calc. net: 44.2 lbs.
+2019/06/03 20:35:42 User: admin  Cart weighed> Gross: 280 lbs.  Tare: 43 lbs.    Actual net: 237    % Diff: 436 %
+2019/06/03 20:36:15 User: admin  REASONABILITY TEST FAILED!!! 436% Diff. exceeds +/- 50% limit
+                                 Selected item: Napkin (Ivory)    Quantity: 260    ACPW: 0.17    Calc. Net Wt: 44.2
+                                 Curr. Gross Wt: 280  Tare: 43 lbs.    Actual Net Wt: 237    % Diff: 436 %
+2019/06/03 20:36:15 User: admin  Item: Napkin (Ivory) programmatically deleted
+2019/06/03 20:36:19 User: admin  Customer selected> JW Marriott
+2019/06/03 20:36:19 User: admin  Cost center selected> F&B 
+2019/06/03 20:36:19 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:36:19 User: admin  [Next Item] button programatically clicked
+2019/06/03 20:36:27 User: admin  Item selected> Napkin (Ivory)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/03 20:36:30 User: admin  Quantity (Physical count): 260    Calc. net: 44.2 lbs.
+2019/06/03 20:36:36 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 43 lbs.    Actual net: 107    % Diff: 142 %
+2019/06/03 20:36:53 User: admin  REASONABILITY TEST FAILED!!! 142% Diff. exceeds +/- 50% limit
+                                 Selected item: Napkin (Ivory)    Quantity: 260    ACPW: 0.17    Calc. Net Wt: 44.2
+                                 Curr. Gross Wt: 150  Tare: 43 lbs.    Actual Net Wt: 107    % Diff: 142 %
+2019/06/03 20:36:53 User: admin  Item: Napkin (Ivory) programmatically deleted
+2019/06/03 20:36:56 User: admin  Customer selected> JW Marriott
+2019/06/03 20:36:56 User: admin  Cost center selected> F&B 
+2019/06/03 20:36:56 User: admin  Cart identified> #6003  Tare: 43 lbs.  Record: CS-586732
+2019/06/03 20:36:56 User: admin  [Next Item] button programatically clicked
+
+2019/06/03 21:09:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/03 21:09:48 User: admin  Cart Packer program closed------------------------------------------------------

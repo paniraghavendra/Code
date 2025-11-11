@@ -1,0 +1,32 @@
+12/13/2024 1:08:32 PM  User : admin  User Login
+12/13/2024 1:08:40 PM  User : admin  Exit
+12/13/2024 1:09:59 PM  User : admin  User Login
+12/13/2024 1:10:06 PM  User : admin  System\Users
+12/13/2024 1:14:26 PM  User : admin  LogOut
+12/13/2024 1:14:39 PM  User : admin  User Login
+12/13/2024 1:14:57 PM  User : admin  System\Settings
+12/13/2024 1:15:27 PM  User : admin  Production\Reports\Clean Shipping
+12/13/2024 1:16:24 PM  User : admin  Production\Delivery Manifests
+12/13/2024 1:19:09 PM  User : admin  LogOut
+12/13/2024 5:25:59 PM  User : admin  User Login
+12/13/2024 5:51:59 PM  User : admin  LogOut
+12/13/2024 6:54:19 PM  User : admin  User Login
+12/13/2024 6:55:19 PM  User : admin  Customers\Editor
+12/13/2024 7:44:12 PM  User : admin  User Login
+12/13/2024 7:44:26 PM  User : admin  Customers\Editor
+12/13/2024 7:50:01 PM  User : admin  User Login
+12/13/2024 7:50:08 PM  User : admin  Customers\Editor
+12/13/2024 8:03:23 PM  User : admin  User Login
+12/13/2024 8:03:28 PM  User : admin  Customers\Editor
+12/13/2024 8:22:55 PM  User : admin  User Login
+12/13/2024 8:30:15 PM  User : admin  User Login
+12/13/2024 8:52:00 PM  User : admin  User Login
+12/13/2024 8:52:04 PM  User : admin  Customers\Editor
+12/13/2024 8:55:03 PM  User : admin  User Login
+12/13/2024 8:55:11 PM  User : admin  Customers\Editor
+12/13/2024 8:58:47 PM  User : admin  User Login
+12/13/2024 9:02:20 PM  User : admin  Customers\Editor
+12/13/2024 9:05:59 PM  User : admin  User Login
+12/13/2024 9:06:02 PM  User : admin  Customers\Editor
+12/13/2024 9:20:14 PM  User : admin  User Login
+12/13/2024 9:20:18 PM  User : admin  Customers\Editor

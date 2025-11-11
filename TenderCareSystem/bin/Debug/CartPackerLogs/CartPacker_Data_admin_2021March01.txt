@@ -1,0 +1,29 @@
+
+2021/03/01 14:50:23 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2021/03/01 14:52:38 User: admin  Linen type selected> New Linen
+2021/03/01 14:52:39 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2021/03/01 14:52:45 User: admin  Cost center selected> F&B 
+2021/03/01 14:53:06 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669259
+2021/03/01 14:53:08 User: admin  [Next Item] button programatically clicked
+2021/03/01 14:53:11 User: admin  Item selected> Napkin (Ivory)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: New Linen
+2021/03/01 14:53:14 User: admin  Quantity (Physical count): 2    Calc. net: 0.3 lbs.
+2021/03/01 14:53:17 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 100 lbs.    Actual net: 50 lbs.    % Diff: 14606 %
+2021/03/01 14:53:25 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 150 lbs.    Cart Net: 50 lbs.    CCT Printed: 497216
+
+2021/03/01 14:55:29 User: admin  JW Marriott  Cart ID#9999    CCT Printed: 497216   From <Plant> To JW Marriott
+
+2021/03/01 14:55:29 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: F&B~~~~~~Linen Stage: New Linen~~~~~~
+Item selected> Napkin (Ivory)    ACPW: 0 lbs.    Bill by: Quantity    Linen stage: New Linen
+Quantity (Physical count):     Calc. net: 0.3 lbs.
+2021/03/01 14:56:24 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 100 lbs.    Actual net: -100    % Diff: 0 %
+2021/03/01 14:56:24 User: admin  [Discard Item ] button clicked> 
+2021/03/01 15:27:21 User: admin  Item selected> Sub Total    ACPW: 0 lbs.    Bill by: Quantity    Linen stage: New Linen
+2021/03/01 15:27:23 User: admin  Quantity (Physical count):     Calc. net: 0 lbs.
+2021/03/01 15:28:08 User: admin  Cart weighed> Gross: 350 lbs.  Prev. Gross: 250    Actual net: 300 lbs.    % Diff: 0 %
+2021/03/01 15:28:23 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 350 lbs.    Cart Net: 250 lbs.    CCT Printed: 497216
+
+2021/03/01 15:29:20 User: admin  JW Marriott  Cart ID#9999    CCT Printed: 497216   From <Plant> To JW Marriott
+
+2021/03/01 15:29:23 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: F&B~~~~~~Linen Stage: New Linen~~~~~~
+
+2021/03/01 15:32:03 User: admin  Cart Packer program closed------------------------------------------------------

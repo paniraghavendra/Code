@@ -1,0 +1,13 @@
+09/23/2022 09:35:28  User : admin  User Login
+09/23/2022 09:35:31  User : admin  Production\Soil Receiving\Carts
+09/23/2022 09:36:19  User : admin  Production\Soil Receiving\Carts
+09/23/2022 10:15:45  User : admin  Production\Reports\Production Statistics 2
+09/23/2022 10:16:52  User : admin  Production\Reports\Soil Receiving
+09/23/2022 12:00:40  User : admin  User Login
+09/23/2022 12:00:44  User : admin  Production\Reports\Clean Shipping
+09/23/2022 12:05:17  User : admin  User Login
+09/23/2022 12:05:28  User : admin  Production\Reports\Clean Shipping
+09/23/2022 14:01:22  User : admin  User Login
+09/23/2022 14:01:26  User : admin  Production\Reports\Soil Receiving
+09/23/2022 21:19:24  User : admin  User Login
+09/23/2022 21:20:22  User : admin  Production\Reports\Special Linen Production

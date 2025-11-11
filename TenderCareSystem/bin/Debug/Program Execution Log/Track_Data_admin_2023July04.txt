@@ -1,0 +1,33 @@
+07/04/2023 00:00:27  User : admin  User Login
+07/04/2023 00:00:33  User : admin  Production\Soil Receiving\Carts
+07/04/2023 00:02:58  User : admin  User Login
+07/04/2023 00:03:04  User : admin  Production\Soil Receiving\Carts
+07/04/2023 13:44:35  User : admin  User Login
+07/04/2023 13:45:53  User : admin  Production\Delivery Manifests
+07/04/2023 14:07:05  User : admin  LogOut
+07/04/2023 14:33:52  User : admin  User Login
+07/04/2023 14:34:30  User : admin  Production\Reports\Production Statistics
+07/04/2023 14:55:52  User : admin  LogOut
+07/04/2023 17:48:31  User : admin  User Login
+07/04/2023 17:48:40  User : admin  Production\Reports\Production Statistics
+07/04/2023 18:10:01  User : admin  LogOut
+07/04/2023 19:15:37  User : admin  User Login
+07/04/2023 19:22:50  User : admin  Production\Reports\Production Statistics
+07/04/2023 19:44:07  User : admin  LogOut
+07/04/2023 19:47:19  User : admin  User Login
+07/04/2023 19:53:57  User : admin  Production\Reports\Production Statistics
+07/04/2023 20:15:20  User : admin  LogOut
+07/04/2023 20:25:31  User : admin  User Login
+07/04/2023 20:25:51  User : admin  Production\Reports\Production Statistics
+07/04/2023 21:18:01  User : admin  User Login
+07/04/2023 21:18:07  User : admin  Production\Reports\Production Statistics
+07/04/2023 21:23:35  User : admin  Production\Soil Receiving\Carts
+07/04/2023 21:43:50  User : admin  User Login
+07/04/2023 21:43:56  User : admin  Production\Soil Receiving\Carts
+07/04/2023 22:26:33  User : admin  LogOut
+07/04/2023 22:45:35  User : admin  User Login
+07/04/2023 22:45:47  User : admin  Production\Soil Receiving\Carts
+07/04/2023 22:51:59  User : admin  User Login
+07/04/2023 22:52:22  User : admin  Production\Soil Receiving\Carts
+07/04/2023 23:01:48  User : admin  User Login
+07/04/2023 23:03:05  User : admin  Production\Soil Receiving\Carts

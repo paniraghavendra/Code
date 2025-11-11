@@ -1,0 +1,15 @@
+
+2023/12/07 14:03:01 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/07 14:03:35 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2023/12/07 14:04:15 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-941973
+2023/12/07 14:04:16 User: admin  [Next Item] button programatically clicked
+2023/12/07 14:06:18 User: admin   Hanger bar added to cart - Tare Wt. = 107
+2023/12/07 14:06:23 User: admin   Hanger bar removed from cart
+2023/12/07 14:06:25 User: admin   Hanger bar added to cart - Tare Wt. = 107
+2023/12/07 14:06:32 User: admin   Hanger bar removed from cart
+2023/12/07 14:04:28 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/07 14:04:31 User: admin  Quantity (Physical count): 3    Calc. net: 9.0 lbs.
+2023/12/07 14:08:32 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/12/07 14:08:32 User: admin  Item Deleted: Bathrobe
+
+2023/12/07 14:08:34 User: admin  Cart Packer program closed------------------------------------------------------

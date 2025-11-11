@@ -1,0 +1,27 @@
+2025/10/03 12:46:48 User: admin  Cart ID#3821 From Chicago Athletic Club To <Plant> SR-335836
+2025/10/03 12:58:25 User: admin  Cart ID#3822 From AC Chicago Hotel To <Plant> SR-335837
+2025/10/03 13:03:25 User: admin  Chicago Athletic Club  Cart ID#3821    CCT Printed: 970265  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/10/09 15:08:42 User: admin  Cart ID#3832 From 21C Museum Hotel To <Plant> SR-335838
+2025/10/09 15:11:44 User: admin  Cart ID#3822 From 21C Museum Hotel To <Plant> SR-335839
+2025/10/10 16:39:15 User: admin  Cart ID#3833 From EcoBrite To <Plant> SR-335840
+2025/10/11 20:10:34 User: admin  JW Marriott  Cart ID#3833    CCT Printed: 970266  From <Plant> To Pending Manifest for JW Marriott
+2025/10/13 12:42:40 User: admin  Cart ID#-1 From <Plant> To JW Marriott DM-300082
+2025/10/13 12:42:40 User: admin  Cart ID#-2 From <Plant> To JW Marriott DM-300082
+2025/10/13 12:42:40 User: admin  Cart ID#3920 From <Plant> To JW Marriott DM-300082
+2025/10/13 19:17:58 User: admin  Cart ID#1829 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/13 19:17:58 User: admin  Cart ID#3821 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/13 19:17:58 User: admin  Cart ID#3823 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/13 19:17:58 User: admin  Cart ID#3824 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/13 19:17:58 User: admin  Cart ID#3922 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/13 19:17:58 User: admin  Cart ID#3923 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/13 19:17:58 User: admin  Cart ID#3924 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/13 19:17:58 User: admin  Cart ID#-2 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/13 19:17:58 User: admin  Cart ID#-3 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/13 19:17:58 User: admin  Cart ID#-1 From <Plant> To Chicago Athletic Club DM-300083
+2025/10/24 18:54:32 User: admin  Cart ID#3120 From <Plant> To Four Seasons DM-300084
+2025/10/24 18:54:32 User: admin  Cart ID#3121 From <Plant> To Four Seasons DM-300084
+2025/10/24 19:00:24 User: admin  Cart ID#1829 From <Plant> To 21C Museum Hotel DM-300085
+2025/10/27 14:42:05 User: admin  Cart ID#-2 From <Plant> To Marriott Marquis DM-300086
+2025/10/27 14:42:05 User: admin  Cart ID#-1 From <Plant> To Marriott Marquis DM-300086
+2025/10/31 13:38:21 User: admin  Hyatt Regency Chicago East Tower  Cart ID#3832    CCT Printed:   From <Plant> To Pending Manifest for Hyatt Regency Chicago East Tower
+2025/10/31 15:09:32 User: admin  Renaissance Chicago  Cart ID#-2    BCT Printed: 970268  From <Plant> To Pending Manifest for Renaissance Chicago

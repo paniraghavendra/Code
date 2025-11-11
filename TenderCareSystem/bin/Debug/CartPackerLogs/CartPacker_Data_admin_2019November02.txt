@@ -1,0 +1,7 @@
+
+2019/11/02 10:36:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/11/02 10:36:21 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/11/02 10:36:27 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586869
+2019/11/02 10:36:39 User: admin  [Next Item] button programatically clicked
+2019/11/02 10:36:44 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/11/02 10:37:23 User: admin  Cart weighed> Gross: 300 lbs.  Tare: 100 lbs.    Actual net: 200 lbs.    Quantity (Estimated): 588

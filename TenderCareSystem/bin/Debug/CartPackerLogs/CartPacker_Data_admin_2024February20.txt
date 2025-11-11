@@ -1,0 +1,63 @@
+
+2024/02/20 07:41:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/20 07:41:54 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 07:42:11 User: admin  Cart identified> #9993  Tare: 140 lbs.  Record: CS-958896
+2024/02/20 07:42:11 User: admin  [Next Item] button programatically clicked
+Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 07:42:21 User: admin  Cart identified> #9993  Tare: 147 lbs.  Record: CS-958896
+2024/02/20 07:42:21 User: admin  [Next Item] button programatically clicked
+2024/02/20 07:42:25 User: admin   Hanger bar removed from cart
+
+2024/02/20 07:44:47 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/20 07:44:50 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/20 07:44:51 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 07:45:03 User: admin  Cart identified> #9992  Tare: 140 lbs.  Record: CS-958897
+2024/02/20 07:45:04 User: admin  [Next Item] button programatically clicked
+Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 07:45:13 User: admin  Cart identified> #9992  Tare: 147 lbs.  Record: CS-958897
+2024/02/20 07:45:13 User: admin  [Next Item] button programatically clicked
+2024/02/20 07:47:55 User: admin   Hanger bar removed from cart
+
+2024/02/20 07:48:07 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/20 07:48:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/20 07:48:35 User: admin  Customer selected> Heart-O-Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 07:48:46 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-958898
+2024/02/20 07:48:47 User: admin  [Next Item] button programatically clicked
+Customer selected> Heart-O-Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 07:48:57 User: admin  Cart identified> #2345  Tare: 152 lbs.  Record: CS-958898
+2024/02/20 07:48:57 User: admin  [Next Item] button programatically clicked
+2024/02/20 07:49:49 User: admin   Hanger bar removed from cart
+
+2024/02/20 07:51:08 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/20 07:51:11 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/20 07:51:13 User: admin  Customer selected> Hyatt West Loop    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 07:57:07 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-958899
+2024/02/20 07:57:12 User: admin  [Next Item] button programatically clicked
+Customer selected> Hyatt West Loop    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 07:57:27 User: admin  Cart identified> #2347  Tare: 140 lbs.  Record: CS-958899
+2024/02/20 07:57:27 User: admin  [Next Item] button programatically clicked
+2024/02/20 07:58:03 User: admin   Hanger bar removed from cart
+
+2024/02/20 08:00:48 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/20 08:00:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/02/20 08:27:18 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/20 16:39:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/20 16:39:57 User: admin  Customer selected> Park Hyatt    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 16:40:07 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-958900
+2024/02/20 16:40:13 User: admin  [Next Item] button programatically clicked
+Customer selected> Park Hyatt    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/20 16:40:22 User: admin  Cart identified> #2345  Tare: 152 lbs.  Record: CS-958900
+2024/02/20 16:40:22 User: admin  [Next Item] button programatically clicked
+2024/02/20 16:40:26 User: admin   Hanger bar removed from cart
+
+2024/02/20 16:40:29 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/20 18:40:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/02/20 18:40:31 User: admin  Cart Packer program closed------------------------------------------------------

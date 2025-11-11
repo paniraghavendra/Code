@@ -1,0 +1,29 @@
+2024/01/04 17:01:18 User: admin  Hyatt MM  Cart ID#2345    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2024/01/04 17:57:41 User: admin  JW Marriott  Cart ID#2344    CCT Printed: 774327  From <Plant> To Pending Manifest for JW Marriott
+2024/01/04 17:59:13 User: admin  Cart ID#2344 From <Plant> To JW Marriott DM-269093
+2024/01/04 18:00:55 User: admin  Cart ID#2344 From JW Marriott To <Plant> SR-171504
+2024/01/08 08:16:43 User: admin  Hyatt Regency Chicago West Tower  Cart ID#2388    CCT Printed: 779934  From <Plant> To Pending Manifest for Hyatt Regency Chicago West Tower
+2024/01/11 11:11:47 User: admin  21C Museum Hotel  Cart ID#-1    BCT Printed: 781295  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/12 05:46:12 User: admin  Chicago Athletic Club  Cart ID#-3    BCT Printed: 781296  From <Plant> To Pending Manifest for Chicago Athletic Club
+2024/01/12 14:01:08 User: admin  21C Museum Hotel  Cart ID#-2    BCT Printed: 781297  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/12 14:02:35 User: admin  Cart ID#-2 From <Plant> To 21C Museum Hotel DM-270409
+2024/01/12 14:10:01 User: admin  21C Museum Hotel  Cart ID#-2    BCT Printed: 781298  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/12 14:17:54 User: admin  21C Museum Hotel  Cart ID#-3    BCT Printed: 781299  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/14 12:52:30 User: admin  21C Museum Hotel  Cart ID#-4    BCT Printed: 781300  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/14 19:22:48 User: admin  21C Museum Hotel  Cart ID#-5    BCT Printed: 781301  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/14 19:24:03 User: admin  Cart ID#-5 From <Plant> To 21C Museum Hotel DM-270410
+2024/01/16 17:49:14 User: admin  21C Museum Hotel  Cart ID#2343    CCT Printed: 781302  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/16 20:14:46 User: admin  Hyatt Regency O'Hare  Cart ID#1344    CCT Printed: 781303  From <Plant> To Pending Manifest for Hyatt Regency O'Hare
+2024/01/16 20:55:02 User: admin  Hyatt Regency O'Hare  Cart ID#1345    CCT Printed: 781304  From <Plant> To Pending Manifest for Hyatt Regency O'Hare
+2024/01/16 21:55:44 User: admin  Conrad Chicago  Cart ID#1346    CCT Printed:   From <Plant> To Pending Manifest for Conrad Chicago
+2024/01/18 02:24:20 User: admin  21C Museum Hotel  Cart ID#2345    CCT Printed: 782866  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/18 02:25:24 User: admin  21C Museum Hotel  Cart ID#-1    BCT Printed: 782867  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/24 21:13:07 User: admin  21C Museum Hotel  Cart ID#9998    CCT Printed: 783959  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/29 07:00:52 User: admin  21C Museum Hotel  Cart ID#2345    CCT Printed: 783960  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/29 14:42:42 User: admin  21C Museum Hotel  Cart ID#-1    BCT Printed: 783961  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/29 14:48:23 User: admin  21C Museum Hotel  Cart ID#-2    BCT Printed: 783962  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/29 14:49:28 User: admin  Conrad Chicago  Cart ID#2346    CCT Printed: 783963  From <Plant> To Pending Manifest for Conrad Chicago
+2024/01/29 14:57:56 User: admin  Conrad Chicago  Cart ID#-1    BCT Printed: 783964  From <Plant> To Pending Manifest for Conrad Chicago
+2024/01/29 15:06:52 User: admin  21C Museum Hotel  Cart ID#2346    CCT Printed: 783965  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/01/29 15:08:16 User: admin  Cart ID#2377 From 21C Museum Hotel To <Plant> SR-172715
+2024/01/29 15:45:09 User: admin  21C Museum Hotel  Cart ID#2376    CCT Printed: 783966  From <Plant> To Pending Manifest for 21C Museum Hotel

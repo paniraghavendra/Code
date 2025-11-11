@@ -1,0 +1,24 @@
+08/14/2023 14:15:14  User : admin  User Login
+08/14/2023 14:15:24  User : admin  Production\Soil Receiving\Carts
+08/14/2023 16:27:37  User : admin  User Login
+08/14/2023 16:28:14  User : admin  Plant Efficiency\Supplies\Editor
+08/14/2023 16:29:28  User : admin  Plant Efficiency\Supplies\Inventory Level
+08/14/2023 16:29:55  User : admin  Plant Efficiency\Supplies\Inventory Level
+08/14/2023 16:30:22  User : admin  Plant Efficiency\Utilities\Editor
+08/14/2023 16:30:57  User : admin  Plant Efficiency\Utilities\Meter Readings
+08/14/2023 16:31:51  User : admin  Plant Efficiency\Labor\Daily Values
+08/14/2023 16:32:22  User : admin  Plant Efficiency\Parking Lot
+08/14/2023 16:32:49  User : admin  To Do's List\To Do's List
+08/14/2023 16:32:56  User : admin  Plant Maintenance\Assets
+08/14/2023 16:33:57  User : admin  Plant Maintenance\Assets
+08/14/2023 16:34:04  User : admin  Plant Maintenance\Vendor
+08/14/2023 16:34:30  User : admin  Plant Maintenance\Asset Group
+08/14/2023 16:35:06  User : admin  Plant Maintenance\Category
+08/14/2023 16:35:29  User : admin  Plant Maintenance\Type
+08/14/2023 16:35:53  User : admin  Plant Maintenance\Subassembly
+08/14/2023 16:36:17  User : admin  Plant Maintenance\Designation
+08/14/2023 16:37:19  User : admin  Help\About
+08/14/2023 16:37:57  User : admin  Help\Diagnostics\Serial Communications
+08/14/2023 16:38:35  User : admin  Help\User Guide\Emails
+08/14/2023 16:39:25  User : admin  Version History\Version History
+08/14/2023 17:00:38  User : admin  LogOut

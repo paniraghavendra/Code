@@ -1,0 +1,26 @@
+
+2025/08/28 13:41:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/08/28 13:42:08 User: admin  Linen type selected> Reclaimed
+2025/08/28 13:42:22 User: admin  Customer selected> Hyatt Regency McCormick Place    Default cost center: Rooms    Default linen stage: Circulating
+2025/08/28 13:42:52 User: admin  Cart identified> #3079  Tare: 124 lbs.  Record: CS-1142280
+2025/08/28 13:43:04 User: admin  [Next Item] button programatically clicked
+2025/08/28 13:43:14 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/08/28 13:43:40 User: admin  Cart weighed> Gross: 400 lbs. Tare: 124 lbs.    Actual net: 276 lbs.    Quantity (Estimated): 394
+2025/08/28 13:45:15 User: admin  Item Deleted: Bath mat
+Customer selected> Hyatt Regency McCormick Place    Default cost center: Rooms    Default linen stage: Circulating
+2025/08/28 13:45:23 User: admin  [Next Item] button programatically clicked
+2025/08/28 13:45:26 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/08/28 13:45:46 User: admin  Cart weighed> Gross: 237 lbs.  Tare: 124 lbs.    Actual net: 113 lbs.    Quantity (Estimated): 161
+2025/08/28 13:46:44 User: admin  [Next Item ] button clicked> 
+2025/08/28 13:46:47 User: admin  Item selected> Bath towel    ACPW: 1.28 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/08/28 13:46:59 User: admin  Cart weighed> Gross: 222 lbs.    Actual net: -15 lbs.    Quantity (Estimated): -12
+2025/08/28 13:47:48 User: admin  Wrong Gross Wt. above Item: Bath towel programmatically deleted
+2025/08/28 13:47:55 User: admin  Item selected> Bath towel    ACPW: 1.28 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/08/28 13:48:06 User: admin  Cart weighed> Gross: 250 lbs.  Prev. Gross: 237    Actual net: 13 lbs.    Quantity (Estimated): 10
+2025/08/28 13:49:56 User: admin  [Next Cart] button clicked> Cart ID#3079    Cart Gross: 250 lbs.    Cart Net: 126 lbs.    CCT Printed: 970238
+
+2025/08/28 13:50:09 User: admin  Hyatt Regency McCormick Place  Cart ID kbd#3079    CCT Printed: 970238   From <Plant> To Hyatt Regency McCormick Place
+
+2025/08/28 13:50:09 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency McCormick Place~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Reclaimed~~~~~~
+
+2025/08/28 13:57:17 User: admin  Cart Packer program closed------------------------------------------------------

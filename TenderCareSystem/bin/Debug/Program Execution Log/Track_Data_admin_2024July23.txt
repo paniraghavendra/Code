@@ -1,0 +1,20 @@
+07/23/2024 08:59:12  User : admin  User Login
+07/23/2024 08:59:17  User : admin  Labor Projection Report\Reports\Labor Projection Report
+07/23/2024 08:59:48  User : admin  Hanger Bar History \Hanger Bar History 
+07/23/2024 09:08:30  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+07/23/2024 09:08:37  User : admin  Hanger Bar Tracking\Hanger Bar Tracking
+07/23/2024 09:18:41  User : admin  User Login
+07/23/2024 09:18:46  User : admin  Hanger Bar History \Hanger Bar History 
+07/23/2024 09:44:06  User : admin  User Login
+07/23/2024 09:44:10  User : admin  Customers\Editor
+07/23/2024 10:01:13  User : admin  User Login
+07/23/2024 10:01:18  User : admin  Customers\Editor
+07/23/2024 10:02:28  User : admin  Production\Soil Receiving\Carts
+07/23/2024 10:05:01  User : admin  Service Requests\Service Requests
+07/23/2024 10:10:12  User : admin  User Login
+07/23/2024 10:10:16  User : admin  Customers\Editor
+07/23/2024 10:20:04  User : admin  User Login
+07/23/2024 10:21:06  User : admin  Hanger Bar Tracking\Hanger Bar Tracking
+07/23/2024 11:33:15  User : admin  User Login
+07/23/2024 11:33:19  User : admin  Carts && Hanger Bars\Carts Editor
+07/23/2024 11:59:45  User : admin  LogOut

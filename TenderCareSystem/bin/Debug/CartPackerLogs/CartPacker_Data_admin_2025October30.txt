@@ -1,0 +1,35 @@
+
+2025/10/30 13:11:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/10/30 13:11:44 User: admin  Customer selected> Renaissance Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2025/10/30 13:12:05 User: admin  Cart identified> #3833  Tare: 122 lbs.  Record: CS-1142309
+2025/10/30 13:12:06 User: admin  [Next Item] button programatically clicked
+2025/10/30 13:13:19 User: admin  Item selected> Hotel Property    ACPW: 122 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/30 13:13:19 User: admin  Quantity (Physical count): 2    Calc. net: 244 lbs.
+2025/10/30 13:13:30 User: admin  Cart weighed> Gross: 122 lbs.  Tare: 122 lbs.    Actual net: 122 lbs.    % Diff: 0 %
+2025/10/30 13:13:30 User: admin  [Next Item ] button clicked> 
+2025/10/30 13:13:39 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/30 13:13:54 User: admin  Quantity (Physical count): 2    Calc. net: 1.0 lbs.
+2025/10/30 13:14:05 User: admin  Cart weighed> Gross: 124 lbs.    Actual net: 2 lbs.    % Diff: 1000 %
+2025/10/30 13:14:53 User: admin  Item Deleted: Baby blanket
+2025/10/30 13:15:05 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/30 13:15:09 User: admin  Quantity (Physical count): 2    Calc. net: 1.0 lbs.
+2025/10/30 13:15:17 User: admin  Cart weighed> Gross: 123 lbs.    Actual net: 1 lbs.    % Diff: 0 %
+2025/10/30 13:15:35 User: admin  Item Deleted: Baby blanket
+2025/10/30 13:15:05 User: admin  Item selected> Hotel Property    ACPW: 122 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/30 13:15:09 User: admin  Quantity (Physical count): 2    Calc. net: 122 lbs.
+2025/10/30 13:15:17 User: admin  Cart weighed> Gross: 122 lbs. Tare: 122 lbs.    Actual net: 122 lbs.    % Diff: -50 %
+2025/10/30 13:15:39 User: admin  Item Deleted: Hotel Property
+2025/10/30 13:16:13 User: admin  Item selected> Hotel Property    ACPW: 123 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/30 13:16:13 User: admin  Quantity (Physical count): 2    Calc. net: 246 lbs.
+2025/10/30 13:15:17 User: admin  Cart weighed> Gross: 123 lbs.  Tare: 122 lbs.    Actual net: 123 lbs.    % Diff: 0 %
+2025/10/30 13:16:32 User: admin  [Next Item ] button clicked> 
+2025/10/30 13:16:41 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/30 13:16:45 User: admin  Quantity (Physical count): 3    Calc. net: 1.5 lbs.
+2025/10/30 13:16:48 User: admin  Cart weighed> Gross: 125 lbs.    Actual net: 2 lbs.    % Diff: 33 %
+2025/10/30 13:17:12 User: admin  Item Deleted: Baby blanket
+2025/10/30 13:16:41 User: admin  Item selected> Hotel Property    ACPW: 123 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/30 13:16:45 User: admin  Quantity (Physical count): 2    Calc. net: 123 lbs.
+2025/10/30 13:16:48 User: admin  Cart weighed> Gross: 123 lbs. Tare: 122 lbs.    Actual net: 123 lbs.    % Diff: -50 %
+2025/10/30 13:17:14 User: admin  Item Deleted: Hotel Property
+
+2025/10/30 13:17:15 User: admin  Cart Packer program closed------------------------------------------------------

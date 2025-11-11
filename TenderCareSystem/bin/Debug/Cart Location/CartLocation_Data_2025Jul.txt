@@ -1,0 +1,130 @@
+2025/07/05 18:44:43 User: admin  21C Museum Hotel  Cart ID#2377    CCT Printed: 970229  From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/07/05 18:46:07 User: admin  Cart ID#2377 From <Plant> To 21C Museum Hotel DM-300053
+2025/07/07 14:54:43 User: admin  Cart ID#2377 From 21C Museum Hotel To <Plant> SR-335813
+2025/07/07 14:56:55 User: admin  Cart ID#3621 From 21C Museum Hotel To <Plant> SR-335814
+2025/07/07 16:40:22 User: admin  Cart ID#3691 From AC Chicago Hotel To <Plant> SR-335815
+2025/07/07 16:41:58 User: admin  Cart ID#2388 From AC Chicago Hotel To <Plant> SR-335816
+2025/07/07 17:09:50 User: admin  21C Museum Hotel  Cart ID#2377    CCT Printed: 970230  From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/07/07 17:14:52 User: admin  Cart ID#2377 From <Plant> To 21C Museum Hotel DM-300054
+2025/07/07 18:49:53 User: admin  Cart ID#2377 From 21C Museum Hotel To <Plant> SR-335817
+2025/07/07 18:52:37 User: admin  Cart ID#3691 From 21C Museum Hotel To <Plant> SR-335818
+2025/07/07 19:00:28 User: admin  Cart ID#2877 From 21C Museum Hotel To <Plant> SR-335819
+2025/07/08 18:04:37 User: admin  Cart ID#1377 From EcoBrite To <Plant> SR-335820
+2025/07/08 18:06:13 User: admin  Cart ID#2388 From EcoBrite To <Plant> SR-335821
+2025/07/08 18:18:16 User: admin  Cart ID#2377 From 21C Museum Hotel To <Plant> SR-335822
+2025/07/08 18:41:41 User: admin  Cart ID#3832 From 21C Museum Hotel To <Plant> SR-335822
+2025/07/08 18:49:27 User: admin  Cart ID#3832 From Chicago Athletic Club To <Plant> SR-335823
+2025/07/08 18:54:35 User: admin  Four Seasons  Cart ID#3832    CCT Printed:   From <Plant> To Pending Manifest for Four Seasons
+2025/07/08 18:56:31 User: admin  Four Seasons  Cart ID#3832    CCT Printed: 970231  From <Plant> To Pending Manifest for Four Seasons
+2025/07/09 14:42:14 User: admin  Cart ID#3834 From JW Marriott To <Plant> SR-335824
+2025/07/09 14:56:56 User: admin  JW Marriott  Cart ID#3834    CCT Printed: 970232  From <Plant> To Pending Manifest for JW Marriott
+2025/07/09 14:59:14 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 970232  From <Plant> To Pending Manifest for JW Marriott
+2025/07/11 16:07:15 User: admin  Cart ID#2388 From AC Chicago Hotel To <Plant> SR-335825
+2025/07/11 16:11:15 User: admin  Cart ID#3832 From JW Marriott To <Plant> SR-335826
+2025/07/25 14:29:18 User: admin  AC Chicago Hotel  Cart ID#2377    CCT Printed: 970234  From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/07/25 14:44:52 User: admin  AC Chicago Hotel  Cart ID#1379    CCT Printed: 970235  From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/07/29 20:17:50 User: admin  AC Chicago Hotel  Cart ID#3126    CCT Printed: 970236  From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/07/29 20:40:25 User: admin  Cart ID#2377 From <Plant> To AC Chicago Hotel DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#3740 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#1345 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#3998 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#2386 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#2998 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#3579 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#6311 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#6331 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#3544 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#1802 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#4839 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#2839 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#6350 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#1858 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#1896 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#2266 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#3078 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#-1 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#1893 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:13:48 User: admin  Cart ID#3449 From <Plant> To Marriott Marquis DM-300055
+2025/07/30 01:20:47 User: admin  Cart ID#3695 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#6232 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#2577 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#5065 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#5049 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#2853 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#2480 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#3481 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#1908 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#2894 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#2397 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#-2 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#-3 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#3834 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#-1 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#4057 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:20:47 User: admin  Cart ID#-1 From <Plant> To JW Marriott DM-300057
+2025/07/30 01:24:15 User: admin  Cart ID#3832 From <Plant> To Four Seasons DM-300059
+2025/07/30 01:29:34 User: admin  Cart ID#2485 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#3940 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#3877 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#1357 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#4073 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#8995 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#9547 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#5057 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#8834 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#2961 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#3553 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#2004 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#2966 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#9534 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#3054 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#2027 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#3013 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#3547 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#2972 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#1374 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:29:34 User: admin  Cart ID#1391 From <Plant> To Marriott MM DM-300060
+2025/07/30 01:34:39 User: admin  Cart ID#3403 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:39 User: admin  Cart ID#9507 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:39 User: admin  Cart ID#3804 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#3763 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#3915 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#2892 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#2376 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#9579 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#3444 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#2556 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#3780 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#2334 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#1382 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#3386 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#6399 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#2869 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#2861 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#8898 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#-2 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#1329 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#3002 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#3638 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:34:40 User: admin  Cart ID#-1 From <Plant> To Hyatt Regency McCormick Place DM-300061
+2025/07/30 01:38:59 User: admin  Cart ID#2377 From <Plant> To AC Chicago Hotel DM-300063
+2025/07/30 01:38:59 User: admin  Cart ID#1379 From <Plant> To AC Chicago Hotel DM-300063
+2025/07/30 01:38:59 User: admin  Cart ID#3126 From <Plant> To AC Chicago Hotel DM-300063
+2025/07/30 01:44:27 User: admin  Renaissance Chicago  Cart ID#2377    CCT Printed: 970237  From <Plant> To Pending Manifest for Renaissance Chicago
+2025/07/30 01:46:32 User: admin  Cart ID#3082 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#8838 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#3367 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#2477 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#2889 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#2024 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#3400 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#2463 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#3134 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#3794 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#9522 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#2242 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#-1 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 01:46:32 User: admin  Cart ID#2377 From <Plant> To Renaissance Chicago DM-300064
+2025/07/30 15:31:28 User: admin  Cart ID#-3 From <Plant> To Langham DM-300066
+2025/07/30 15:31:28 User: admin  Cart ID#-2 From <Plant> To Langham DM-300066
+2025/07/30 15:31:28 User: admin  Cart ID#-1 From <Plant> To Langham DM-300066

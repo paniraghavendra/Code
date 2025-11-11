@@ -1,0 +1,11 @@
+
+2019/08/24 08:21:02 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/08/24 08:21:05 User: admin  Customer selected> Omni    Default cost center: Rooms    Default linen stage: Circulating
+2019/08/24 08:21:33 User: admin  Cart identified> #5024  Tare: 122 lbs.  Record: CS-586848
+2019/08/24 08:21:37 User: admin  [Next Item] button programatically clicked
+2019/08/24 08:21:44 User: admin  Item selected> Bath towel    ACPW: 1.55 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/08/24 08:24:44 User: admin  Cart weighed> Gross: 467 lbs. Tare: 122 lbs.    Actual net: 345 lbs.    Quantity (Estimated): 223
+2019/08/24 08:25:06 User: admin  Item Deleted: Bath towel
+2019/08/24 08:34:19 User: admin   Cart #5024 cancelled
+
+2019/08/24 08:34:21 User: admin  Cart Packer program closed------------------------------------------------------

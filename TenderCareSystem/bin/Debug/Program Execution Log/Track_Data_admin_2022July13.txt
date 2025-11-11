@@ -1,0 +1,50 @@
+07/13/2022 12:33:15  User : admin  User Login
+07/13/2022 12:35:01  User : admin  Production\Delivery Manifests
+07/13/2022 12:37:36  User : admin  User Login
+07/13/2022 13:17:00  User : admin  User Login
+07/13/2022 13:17:02  User : admin  System\Users
+07/13/2022 13:17:16  User : admin  System\Settings
+07/13/2022 13:19:03  User : admin  Carts\Editor
+07/13/2022 13:21:27  User : admin  Carts\Maintenance
+07/13/2022 13:21:30  User : admin  Carts\Size
+07/13/2022 13:21:33  User : admin  Carts\Cart Colors Editor
+07/13/2022 13:21:37  User : admin  Carts\Reports\Cart Tracking
+07/13/2022 13:21:59  User : admin  CartsCart Audit Log
+07/13/2022 13:22:10  User : admin  Customers\Editor
+07/13/2022 13:22:37  User : admin  Customers\Customer Divisions
+07/13/2022 13:22:42  User : admin  Linen Items\Editor
+07/13/2022 13:23:02  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+07/13/2022 13:23:07  User : admin  Linen Items\Data Change Tracking
+07/13/2022 13:23:19  User : admin  Linen Items\Initial Scan
+07/13/2022 13:23:22  User : admin  Linen Items\Linen Item Categories
+07/13/2022 13:23:26  User : admin  Linen Items\New Linen &Inventory On Hand
+07/13/2022 13:23:58  User : admin  Linen Items\Reports\% Avg. Representation
+07/13/2022 13:24:12  User : admin  Linen Items\Tracked Items Editor
+07/13/2022 13:24:31  User : admin  Production\Assign Carts
+07/13/2022 13:24:36  User : admin  Production\Cart Packer
+07/13/2022 13:27:28  User : admin  Production\Clean Shipping
+07/13/2022 13:30:10  User : admin  User Login
+07/13/2022 13:30:15  User : admin  Production\Clean Shipping
+07/13/2022 13:30:20  User : admin  Production\Delivery Manifests
+07/13/2022 13:31:54  User : admin  Production\Reports\Clean Shipping
+07/13/2022 13:33:33  User : admin  Production\Soil Receiving\Carts
+07/13/2022 13:35:31  User : admin  User Login
+07/13/2022 13:35:35  User : admin  Production\Soil Receiving\Carts
+07/13/2022 13:36:43  User : admin  Production\&Inspection
+07/13/2022 13:36:51  User : admin  Invoicing\Invoicing
+07/13/2022 13:36:56  User : admin  Invoicing\Ancillary Charges Editor
+07/13/2022 13:36:58  User : admin  Invoicing\Ancillary Charges Applier
+07/13/2022 13:37:11  User : admin  Plant Efficiency\Supplies\Editor
+07/13/2022 13:37:19  User : admin  Plant Efficiency\Utilities\Editor
+07/13/2022 13:37:25  User : admin  Plant Efficiency\Labor\Daily Values
+07/13/2022 13:37:28  User : admin  Plant Efficiency\Parking Lot
+07/13/2022 13:37:34  User : admin  Plant Efficiency\Parking Lot
+07/13/2022 13:37:37  User : admin  Plant Maintenance\Assets
+07/13/2022 13:37:45  User : admin  Plant Maintenance\Assets
+07/13/2022 13:37:48  User : admin  Plant Maintenance\Vendor
+07/13/2022 13:37:54  User : admin  Plant Maintenance\Asset Group
+07/13/2022 13:37:56  User : admin  Plant Maintenance\Category
+07/13/2022 13:38:00  User : admin  Plant Maintenance\Type
+07/13/2022 13:38:02  User : admin  Plant Maintenance\Subassembly
+07/13/2022 13:38:04  User : admin  Plant Maintenance\Subassembly
+07/13/2022 13:38:08  User : admin  LogOut

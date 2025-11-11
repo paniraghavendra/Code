@@ -1,0 +1,32 @@
+
+2022/07/10 06:05:03 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2022/07/10 06:05:30 User: admin  Cart Packer program closed------------------------------------------------------
+
+2022/07/10 06:07:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2022/07/10 06:16:35 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/07/10 06:16:36 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2022/07/10 06:16:48 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-775836
+2022/07/10 06:17:18 User: admin  [Next Item] button programatically clicked
+2022/07/10 06:17:21 User: admin  Item selected> Bathrobe    ACPW: 3.85 lbs.    Bill by: Quantity    Linen stage: Circulating
+2022/07/10 06:17:26 User: admin  Quantity (Physical count): 1    Calc. net: 3.9 lbs.
+2022/07/10 06:17:28 User: admin  Cart weighed> Gross: 100 lbs.  Tare: 100 lbs.    Actual net: 0    % Diff: 0 %
+2022/07/10 06:17:43 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 100 lbs.    Cart Net: 0 lbs.    CCT Printed: 
+
+2022/07/10 06:17:46 User: admin  Hyatt MM  Cart ID kbd#9998    CCT Printed:    From <Plant> To Hyatt MM
+
+2022/07/10 06:17:46 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2022/07/10 06:18:57 User: admin  Customer selected> Hyatt MM
+2022/07/10 06:18:57 User: admin  Cost center selected> Rooms
+2022/07/10 06:18:50 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-775836
+2022/07/10 06:18:57 User: admin  [Next Item] button programatically clicked
+2022/07/10 06:18:59 User: admin  Item selected> Down comforter    ACPW: 4.99 lbs.    Bill by: Quantity    Linen stage: Circulating
+2022/07/10 06:19:03 User: admin  Quantity (Physical count): 1    Calc. net: 5.0 lbs.
+2022/07/10 06:19:05 User: admin  Cart weighed> Gross: 100 lbs. Tare: 100 lbs.    Actual net: 0    % Diff: -100 %
+2022/07/10 06:19:12 User: admin  REASONABILITY TEST FAILED!!! -100% Diff. exceeds +/- 50% limit
+                                 Selected item: Down comforter    Quantity: 1    ACPW: 4.99    Calc. Net Wt: 5.0
+                                 Curr. Gross Wt: 100  Tare: 100 lbs.    Actual Net Wt: 0    % Diff: -100 %
+2022/07/10 06:19:12 User: admin  Item: Down comforter programmatically deleted
+
+2022/07/10 06:19:53 User: admin  Cart Packer program closed------------------------------------------------------

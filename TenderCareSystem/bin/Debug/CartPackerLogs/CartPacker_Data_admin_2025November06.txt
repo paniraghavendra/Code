@@ -1,0 +1,56 @@
+
+2025/11/06 18:09:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/11/06 18:09:59 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/06 18:16:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/06 18:17:06 User: admin  Linen type selected> New Linen
+2025/11/06 18:17:07 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/11/06 18:17:17 User: admin  Cost center selected> Rooms
+2025/11/06 18:17:38 User: admin  Cart identified> #3833  Tare: 122 lbs.  Record: CS-1142330
+2025/11/06 18:17:39 User: admin  [Next Item] button programatically clicked
+2025/11/06 18:17:51 User: admin  Item selected> Bath mat    ACPW: 0.95 lbs.    Bill by: Quantity    Linen stage: New Linen
+2025/11/06 18:17:56 User: admin  Quantity (Physical count): 10    Calc. net: 9.5 lbs.
+2025/11/06 18:18:10 User: admin  Cart weighed>  Tare: 122 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/11/06 18:19:39 User: admin  Item Deleted: Bath mat
+
+2025/11/06 18:19:41 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/06 18:19:49 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/11/06 18:21:23 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/06 18:35:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/06 18:36:10 User: admin  Customer selected> EcoBrite    Default cost center: Rooms    Default linen stage: Circulating
+2025/11/06 18:36:30 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-1142330
+2025/11/06 18:36:41 User: admin  [Next Item] button programatically clicked
+2025/11/06 18:36:45 User: admin  Item selected> Flat sheet (Double)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/11/06 18:36:49 User: admin  Cart weighed> Gross: 500 lbs. Tare: 0 lbs.    Actual net: 500 lbs.    Quantity (Estimated): 417
+2025/11/06 18:37:46 User: admin  Item Deleted: Flat sheet (Double)
+
+2025/11/06 18:37:48 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/06 20:42:15 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/06 20:42:17 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/11/06 20:42:44 User: admin  Cart identified> #3834  Tare: 119 lbs.  Record: CS-1142330
+2025/11/06 20:42:45 User: admin  [Next Item] button programatically clicked
+
+2025/11/06 20:45:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/06 20:50:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/06 20:51:01 User: admin  Customer selected> Hyatt Regency Chicago East Tower    Default cost center: Rooms    Default linen stage: Circulating
+2025/11/06 20:51:17 User: admin  Cart identified> #3834  Tare: 119 lbs.  Record: CS-1142330
+2025/11/06 20:51:18 User: admin  [Next Item] button programatically clicked
+2025/11/06 21:04:07 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/11/06 21:04:18 User: admin  Cost center selected> Rooms
+2025/11/06 21:04:22 User: admin  Cart identified> #3834  Tare: 119 lbs.  Record: CS-1142330
+2025/11/06 21:04:22 User: admin  [Next Item] button programatically clicked
+
+2025/11/06 21:07:33 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/06 21:37:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/06 21:37:44 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/11/06 21:38:01 User: admin  Cart identified> #3834  Tare: 119 lbs.  Record: CS-1142330
+2025/11/06 21:38:02 User: admin  [Next Item] button programatically clicked
+
+2025/11/06 21:38:14 User: admin  Cart Packer program closed------------------------------------------------------

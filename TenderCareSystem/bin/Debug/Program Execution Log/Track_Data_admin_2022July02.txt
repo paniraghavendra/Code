@@ -1,0 +1,10 @@
+07/02/2022 11:00:10  User : admin  User Login
+07/02/2022 12:00:10  User : admin  User Login
+07/02/2022 12:00:12  User : admin  System\Settings
+07/02/2022 12:01:38  User : admin  Customers\Editor
+07/02/2022 16:55:36  User : admin  User Login
+07/02/2022 16:56:05  User : admin  Linen Items\Editor
+07/02/2022 18:48:18  User : admin  User Login
+07/02/2022 18:48:21  User : admin  Production\Assign Carts
+07/02/2022 18:48:25  User : admin  Linen Items\Initial Scan
+07/02/2022 18:48:27  User : admin  Customers\Editor

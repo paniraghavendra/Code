@@ -1,0 +1,26 @@
+
+2022/10/18 19:28:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/10/18 19:28:45 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2022/10/18 19:28:59 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-807965
+2022/10/18 19:29:01 User: admin  [Next Item] button programatically clicked
+2022/10/18 19:29:12 User: admin   Cart #9997 cancelled
+2022/10/18 19:29:15 User: admin   Cart #9997 cancelled
+2022/10/18 19:29:17 User: admin   Cart #9997 cancelled
+
+2022/10/18 19:40:21 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/10/18 19:40:22 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2022/10/18 19:40:53 User: admin  Cart identified> #9996  Tare: 100 lbs.  Record: CS-807965
+2022/10/18 19:40:54 User: admin  [Next Item] button programatically clicked
+2022/10/18 19:41:08 User: admin   Cart #9996 cancelled
+2022/10/18 19:40:58 User: admin  Item selected> Bath mat    ACPW: 0.71 lbs.    Bill by: Weight    Linen stage: Circulating
+2022/10/18 19:41:20 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2022/10/18 19:41:20 User: admin  Item Deleted: Bath mat
+2022/10/18 19:41:21 User: admin   Cart #9996 cancelled
+Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2022/10/18 19:41:44 User: admin  [Next Item] button programatically clicked
+
+2022/10/18 19:42:27 User: admin  Cart Packer program closed------------------------------------------------------
+
+2022/10/18 19:44:33 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2022/10/18 19:44:35 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,12 @@
+2023/06/02 14:00:02 User: admin  Cart ID#2312 From Test Customer 1 To <Plant> SR-163378
+2023/06/08 23:32:36 User: admin  Cart ID#2346 From Test Customer 1 To <Plant> SR-164297
+2023/06/08 23:40:25 User: admin  Cart ID#2378 From Langham To <Plant> SR-164298
+2023/06/09 10:51:38 User: admin  Cart ID#2346 From Test Customer 1 To <Plant> SR-164299
+2023/06/09 10:58:32 User: admin  Cart ID#2345 From Test Customer 1 To <Plant> SR-164299
+2023/06/09 13:43:27 User: admin  Cart ID#2349 From Test Customer 1 To <Plant> SR-164299
+2023/06/09 17:12:57 User: admin  Cart ID#2340 From Test Customer 1 To <Plant> SR-164300
+2023/06/09 23:14:24 User: admin  Cart ID#2314 From Test Customer 1 To <Plant> SR-164301
+2023/06/13 09:38:52 User: admin  Cart ID#2314 From Test Customer 1 To <Plant> SR-164302
+2023/06/13 09:50:10 User: admin  Cart ID#2318 From Test Customer 1 To <Plant> SR-164303
+2023/06/14 08:08:35 User: admin  Cart ID#9998 From <Plant> To Test Customer 1 DM-258023
+2023/06/26 17:09:09 User: admin  Hyatt West Loop  Cart ID#2307    CCT Printed: 713723  From <Plant> To Pending Manifest for Hyatt West Loop

@@ -1,0 +1,22 @@
+04/17/2023 09:43:49  User : admin  User Login
+04/17/2023 09:43:53  User : admin  System\Settings
+04/17/2023 09:43:57  User : admin  Customers\Cost Centers
+04/17/2023 09:44:00  User : admin  Customers\Editor
+04/17/2023 09:44:47  User : admin  Customers\Editor
+04/17/2023 10:35:05  User : admin  User Login
+04/17/2023 10:35:07  User : admin  Customers\Editor
+04/17/2023 10:50:32  User : admin  User Login
+04/17/2023 10:50:34  User : admin  Customers\Editor
+04/17/2023 11:09:21  User : admin  User Login
+04/17/2023 11:09:24  User : admin  Customers\Editor
+04/17/2023 12:18:28  User : admin  User Login
+04/17/2023 12:18:42  User : admin  System\Settings
+04/17/2023 12:37:11  User : admin  User Login
+04/17/2023 12:40:12  User : admin  Service Requests\Service Requests
+04/17/2023 19:52:30  User : admin  User Login
+04/17/2023 19:54:52  User : admin  Service Requests\Service Requests
+04/17/2023 20:01:52  User : admin  User Login
+04/17/2023 20:01:58  User : admin  Customer Contacts Mail\Customer Contacts Mail
+04/17/2023 20:15:38  User : admin  User Login
+04/17/2023 20:15:42  User : admin  Customer Contacts Mail\Customer Contacts Mail
+04/17/2023 20:18:13  User : admin  Carts\Reports\Cart Tracking

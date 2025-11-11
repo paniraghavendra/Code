@@ -1,0 +1,30 @@
+
+2025/07/25 14:26:00 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/25 14:26:01 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/25 14:26:21 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-1142276
+2025/07/25 14:26:22 User: admin  [Next Item] button programatically clicked
+2025/07/25 14:26:25 User: admin  Item selected> Bath mat    ACPW: 0.95 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/07/25 14:26:30 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 143 lbs.    Actual net: 7 lbs.    Quantity (Estimated): 7
+2025/07/25 14:27:08 User: admin  [Next Item ] button clicked> 
+2025/07/25 14:27:12 User: admin  Item selected> Blanket    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/25 14:27:15 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/07/25 14:27:18 User: admin  Cart weighed> Gross: 180 lbs.  Prev. Gross: 150    Actual net: 30 lbs.    % Diff: 0 %
+2025/07/25 14:28:44 User: admin  [Next Cart] button clicked> Cart ID#2377    Cart Gross: 180 lbs.    Cart Net: 37 lbs.    CCT Printed: 970234
+
+2025/07/25 14:29:14 User: admin  AC Chicago Hotel  Cart ID kbd#2377    CCT Printed: 970234   From <Plant> To AC Chicago Hotel
+
+2025/07/25 14:29:16 User: admin  Cart Packer program continued~~~~~~Customer: AC Chicago Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/07/25 14:33:24 User: admin  Customer selected> AC Chicago Hotel
+2025/07/25 14:33:24 User: admin  Cost center selected> Rooms
+2025/07/25 14:33:22 User: admin  Cart identified> #1379  Tare: 120 lbs.  Record: CS-1142276
+2025/07/25 14:33:24 User: admin  [Next Item] button programatically clicked
+2025/07/25 14:33:35 User: admin  Item selected> Duvet Covers (Double)    ACPW: 2.10 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/25 14:33:38 User: admin  Quantity (Physical count): 10    Calc. net: 21.0 lbs.
+2025/07/25 14:33:45 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 120 lbs.    Actual net: 30 lbs.    % Diff: 43 %
+2025/07/25 14:35:21 User: admin  [Next Cart] button clicked> Cart ID#1379    Cart Gross: 150 lbs.    Cart Net: 30 lbs.    CCT Printed: 970235
+
+2025/07/25 14:44:52 User: admin  AC Chicago Hotel  Cart ID kbd#1379    CCT Printed: 970235   From <Plant> To AC Chicago Hotel
+
+2025/07/25 14:44:52 User: admin  Cart Packer program continued~~~~~~Customer: AC Chicago Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/07/25 14:46:18 User: admin  Cart Packer program closed------------------------------------------------------

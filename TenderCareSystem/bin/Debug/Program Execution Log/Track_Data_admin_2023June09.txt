@@ -1,0 +1,41 @@
+06/09/2023 06:53:24  User : admin  User Login
+06/09/2023 06:53:30  User : admin  System\Settings
+06/09/2023 06:53:41  User : admin  Service Requests\Service Requests
+06/09/2023 07:01:49  User : admin  Service Requests\Service Requests
+06/09/2023 10:50:47  User : admin  User Login
+06/09/2023 10:50:50  User : admin  Production\Soil Receiving\Carts
+06/09/2023 12:26:42  User : admin  User Login
+06/09/2023 12:26:45  User : admin  Customers\Cost Centers
+06/09/2023 12:26:48  User : admin  Customers\Editor
+06/09/2023 12:28:40  User : admin  User Login
+06/09/2023 12:28:43  User : admin  Customers\Editor
+06/09/2023 13:42:48  User : admin  User Login
+06/09/2023 13:42:51  User : admin  Production\Soil Receiving\Carts
+06/09/2023 14:07:48  User : admin  LogOut
+06/09/2023 16:22:33  User : admin  User Login
+06/09/2023 16:22:36  User : admin  System\Settings
+06/09/2023 17:09:24  User : admin  User Login
+06/09/2023 17:09:28  User : admin  System\Settings
+06/09/2023 17:09:52  User : admin  Email Settings\Email Settings
+06/09/2023 17:09:58  User : admin  System\Settings
+06/09/2023 17:10:57  User : admin  Production\Delivery Manifests
+06/09/2023 17:12:29  User : admin  Production\Soil Receiving\Carts
+06/09/2023 17:13:52  User : admin  User Login
+06/09/2023 17:13:56  User : admin  System\Settings
+06/09/2023 17:14:03  User : admin  Service Requests\Service Requests
+06/09/2023 17:14:53  User : admin  System\Settings
+06/09/2023 22:35:53  User : admin  User Login
+06/09/2023 22:35:58  User : admin  System\Settings
+06/09/2023 22:37:25  User : admin  Production\Clean Shipping
+06/09/2023 22:37:28  User : admin  Production\Delivery Manifests
+06/09/2023 22:42:48  User : admin  User Login
+06/09/2023 22:43:46  User : admin  Production\Delivery Manifests
+06/09/2023 23:07:01  User : admin  LogOut
+06/09/2023 23:10:02  User : admin  User Login
+06/09/2023 23:10:05  User : admin  Production\Delivery Manifests
+06/09/2023 23:10:52  User : admin  System\Settings
+06/09/2023 23:11:44  User : admin  Production\Delivery Manifests
+06/09/2023 23:12:50  User : admin  System\Settings
+06/09/2023 23:13:06  User : admin  System\Settings
+06/09/2023 23:13:12  User : admin  Production\Delivery Manifests
+06/09/2023 23:13:53  User : admin  Production\Soil Receiving\Carts

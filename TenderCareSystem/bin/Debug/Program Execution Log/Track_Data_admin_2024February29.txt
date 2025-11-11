@@ -1,0 +1,13 @@
+02/29/2024 18:05:55  User : admin  User Login
+02/29/2024 18:06:03  User : admin  Hanger Bar\Hanger Bar
+02/29/2024 18:25:48  User : admin  User Login
+02/29/2024 18:26:00  User : admin  Production\Reports\Clean Shipping
+02/29/2024 18:30:09  User : admin  Production\Reports\Production by Linen Item Category
+02/29/2024 18:51:23  User : admin  Hanger Bar\Hanger Bar
+02/29/2024 19:12:36  User : admin  Production\Delivery Manifests
+02/29/2024 19:38:48  User : admin  LogOut
+02/29/2024 19:50:21  User : admin  User Login
+02/29/2024 19:50:28  User : admin  Hanger Bar\Hanger Bar
+02/29/2024 19:53:05  User : admin  Production\Reports\Clean Shipping
+02/29/2024 19:53:35  User : admin  Production\Delivery Manifests
+02/29/2024 20:19:51  User : admin  LogOut

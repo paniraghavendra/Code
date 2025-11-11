@@ -1,0 +1,12 @@
+07/23/2022 12:00:44  User : admin  User Login
+07/23/2022 12:01:00  User : admin  Production\Soil Receiving\Carts
+07/23/2022 12:32:13  User : admin  Production\Cart Packer
+07/23/2022 12:37:32  User : admin  Production\Soil Receiving\Carts
+07/23/2022 14:55:46  User : admin  User Login
+07/23/2022 14:56:07  User : admin  Production\Soil Receiving\Carts
+07/23/2022 15:33:20  User : admin  User Login
+07/23/2022 15:33:25  User : admin  Production\Soil Receiving\Carts
+07/23/2022 15:49:01  User : admin  Production\Cart Packer
+07/23/2022 15:49:10  User : admin  Production\Clean Shipping
+07/23/2022 15:56:58  User : admin  User Login
+07/23/2022 15:57:04  User : admin  Production\Soil Receiving\Carts

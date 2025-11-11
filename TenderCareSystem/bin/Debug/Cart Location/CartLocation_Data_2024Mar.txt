@@ -1,0 +1,70 @@
+2024/03/04 04:47:12 User: admin  Hyatt Regency McCormick Place  Cart ID#9541    CCT Printed: 793441  From <Plant> To Pending Manifest for Hyatt Regency McCormick Place
+2024/03/04 04:51:49 User: admin  Cart ID#9541 From <Plant> To Hyatt Regency McCormick Place DM-272671
+2024/03/05 05:27:37 User: admin  Hyatt MM  Cart ID#9994    CCT Printed: 793442  From <Plant> To Pending Manifest for Hyatt MM
+2024/03/05 14:20:39 User: admin  Four Seasons  Cart ID#9996    CCT Printed: 793443  From <Plant> To Pending Manifest for Four Seasons
+2024/03/05 14:26:14 User: admin  Four Seasons  Cart ID#9995    CCT Printed: 793444  From <Plant> To Pending Manifest for Four Seasons
+2024/03/05 18:40:40 User: admin  Test Customer 1  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2024/03/05 18:53:00 User: admin  Test Customer 1  Cart ID#-2    BCT Printed: 793446  From <Plant> To Pending Manifest for Test Customer 1
+2024/03/05 18:56:44 User: admin  Graduate Evanston  Cart ID#-1    BCT Printed: 793447  From <Plant> To Pending Manifest for Graduate Evanston
+2024/03/05 20:13:01 User: admin  Hyatt MM  Cart ID#-1    BCT Printed: 793448  From <Plant> To Pending Manifest for Hyatt MM
+2024/03/05 20:41:56 User: admin  Chicago Athletic Club  Cart ID#-1    BCT Printed: 793449  From <Plant> To Pending Manifest for Chicago Athletic Club
+2024/03/07 20:22:22 User: admin  The St. Regis Chicago  Cart ID#-1    BCT Printed: 793450  From <Plant> To Pending Manifest for The St. Regis Chicago
+2024/03/08 10:00:13 User: admin  Trump  Cart ID#1818    CCT Printed: 793451  From <Plant> To Pending Manifest for Trump
+2024/03/08 15:14:19 User: admin  Test Customer 1  Cart ID#9996    CCT Printed: 793452  From <Plant> To Pending Manifest for Test Customer 1
+2024/03/11 14:41:28 User: admin  Test Customer 1  Cart ID#9997    CCT Printed: 796348  From <Plant> To Pending Manifest for Test Customer 1
+2024/03/12 21:52:23 User: admin  Cart ID#9995 From Test Customer 1 To <Plant> SR-175033
+2024/03/14 09:14:14 User: admin  Cart ID#9996 From Test Customer 1 To <Plant> SR-175034
+2024/03/14 19:22:56 User: admin  Cart ID#9994 From Test Customer 1 To <Plant> SR-175035
+2024/03/14 20:00:47 User: admin  Cart ID#9998 From Test Customer 1 To <Plant> SR-175036
+2024/03/15 17:09:00 User: admin  Cart ID#9995 From Test Customer 1 To <Plant> SR-175037
+2024/03/15 22:31:08 User: admin  Cart ID#9996 From Test Customer 1 To <Plant> SR-175038
+2024/03/15 22:33:36 User: admin  Cart ID#9992 From Test Customer 1 To <Plant> SR-175039
+2024/03/15 22:43:43 User: admin  Cart ID#2346 From Test Customer 1 To <Plant> SR-175040
+2024/03/15 23:00:15 User: admin  Cart ID#2347 From Test Customer 1 To <Plant> SR-175041
+2024/03/15 23:01:30 User: admin  Cart ID#2358 From Test Customer 1 To <Plant> SR-175042
+2024/03/15 23:07:09 User: admin  Cart ID#2349 From Test Customer 1 To <Plant> SR-175043
+2024/03/15 23:32:08 User: admin  Cart ID#2343 From Test Customer 1 To <Plant> SR-175044
+2024/03/29 20:43:01 User: admin  Hyatt MM  Cart ID#9995    CCT Printed: 796349  From <Plant> To Pending Manifest for Hyatt MM
+2024/03/29 23:24:38 User: admin  Hyatt MM  Cart ID#9996    CCT Printed: 796350  From <Plant> To Pending Manifest for Hyatt MM
+2024/03/30 00:06:14 User: admin  Graduate Evanston  Cart ID#9994    CCT Printed: 796351  From <Plant> To Pending Manifest for Graduate Evanston
+2024/03/30 03:41:28 User: admin  Sheraton Grand Chicago  Cart ID#-1    BCT Printed: 796352  From <Plant> To Pending Manifest for Sheraton Grand Chicago
+2024/03/30 03:43:45 User: admin  Sheraton Grand Chicago  Cart ID#2345    CCT Printed: 796353  From <Plant> To Pending Manifest for Sheraton Grand Chicago
+2024/03/30 16:24:41 User: admin  Cart ID#9993 From Test Customer 1 To <Plant> SR-175045
+2024/03/30 16:35:23 User: admin  Cart ID#2343 From Test Customer 1 To <Plant> SR-175038
+2024/03/30 22:43:34 User: admin  Heart-O-Chicago  Cart ID#-1    BCT Printed: 796354  From <Plant> To Pending Manifest for Heart-O-Chicago
+2024/03/30 22:44:37 User: admin  Cart ID#2346 From Test Customer 1 To <Plant> SR-175039
+2024/05/20 06:29:31 User: admin  Cart ID#9993 From Hampton Inn && Suites / Homewood Suites To <Plant> SR-195654
+2024/05/20 06:42:32 User: admin  Cart ID#9992 From Hampton Inn && Suites / Homewood Suites To <Plant> SR-195655
+2024/05/20 07:05:18 User: admin  Cart ID#9995 From Test Customer 1 To <Plant> SR-195656
+2024/05/20 07:14:42 User: admin  Cart ID#9998 From Test Customer 1 To <Plant> SR-195657
+2024/05/20 07:15:42 User: admin  Cart ID#2344 From Test Customer 1 To <Plant> SR-195658
+2024/05/20 07:21:07 User: admin  Cart ID#2349 From Test Customer 1 To <Plant> SR-195659
+2024/05/20 07:25:34 User: admin  Cart ID#9992 From Test Customer 1 To <Plant> SR-195660
+2024/05/20 10:25:45 User: admin  Cart ID#2356 From Hyatt Regency McCormick Place To <Plant> SR-195661
+2024/05/20 10:34:18 User: admin  Cart ID#2347 From Test Customer 1 To <Plant> SR-195662
+2024/05/21 08:11:05 User: admin  Cart ID#9993 From Test Customer 1 To <Plant> SR-195662
+2024/05/21 08:34:36 User: admin  Cart ID#9997 From Test Customer 1 To <Plant> SR-195663
+2024/05/21 08:41:07 User: admin  Cart ID#9994 From Test Customer 2 To <Plant> SR-195664
+2024/05/21 09:39:19 User: admin  Cart ID#9992 From Test Customer 1 To <Plant> SR-195665
+2024/05/21 13:49:55 User: admin  Test Customer 1  Cart ID#9995    CCT Printed: 818723  From <Plant> To Pending Manifest for Test Customer 1
+2024/05/21 15:13:10 User: admin  JW Marriott  Cart ID#2349    CCT Printed: 818724  From <Plant> To Pending Manifest for JW Marriott
+2024/05/21 15:31:02 User: admin  Hyatt West Loop  Cart ID#9993    CCT Printed: 818725  From <Plant> To Pending Manifest for Hyatt West Loop
+2024/05/21 15:35:28 User: admin  Hyatt West Loop  Cart ID#2349    CCT Printed: 818726  From <Plant> To Pending Manifest for Hyatt West Loop
+2024/05/21 18:54:06 User: admin  Cart ID#9992 From Test Customer 1 To <Plant> SR-195666
+2024/05/24 17:01:49 User: admin  Cart ID#9997 From Test Customer 1 To <Plant> SR-198883
+2024/05/24 17:13:38 User: admin  Cart ID#9993 From Test Customer 1 To <Plant> SR-198884
+2024/05/24 23:51:34 User: admin  Cart ID#9995 From Test Customer 1 To <Plant> SR-198885
+2024/05/25 03:50:05 User: admin  Cart ID#9993 From Test Customer 1 To <Plant> SR-198886
+2024/05/25 03:57:42 User: admin  Cart ID#9994 From Test Customer 1 To <Plant> SR-198887
+2024/05/27 04:50:07 User: admin  Cart ID#9994 From Test Customer 1 To <Plant> SR-198888
+2024/05/27 05:17:35 User: admin  Cart ID#9998 From Test Customer 1 To <Plant> SR-198889
+2024/05/27 05:30:12 User: admin  Cart ID#9993 From Test Customer 1 To <Plant> SR-198890
+2024/05/27 05:54:51 User: admin  Cart ID#9993 From Test Customer 1 To <Plant> SR-198891
+2024/05/29 05:42:15 User: admin  Test Customer 1  Cart ID#9993    CCT Printed: 822036  From <Plant> To Pending Manifest for Test Customer 1
+2024/05/29 05:43:09 User: admin  Cart ID#9993 From <Plant> To Test Customer 1 DM-277440
+2024/05/29 06:21:18 User: admin  Test Customer 1  Cart ID#9997    CCT Printed: 824242  From <Plant> To Pending Manifest for Test Customer 1
+2024/05/29 06:22:10 User: admin  Cart ID#9997 From <Plant> To Test Customer 1 DM-277798
+2024/09/09 15:19:48 User: admin  Graduate Evanston  Cart ID#2994    CCT Printed: 862595  From <Plant> To Pending Manifest for Graduate Evanston
+2024/09/18 17:43:38 User: admin  Test Customer 1  Cart ID#9996    CCT Printed: 862593  From <Plant> To Pending Manifest for Test Customer 1
+2024/09/18 17:48:37 User: admin  Cart ID#9996 From <Plant> To Test Customer 1 DM-283673
+2024/09/18 17:53:19 User: admin  Cart ID#9996 From Test Customer 1 To <Plant> SR-236628

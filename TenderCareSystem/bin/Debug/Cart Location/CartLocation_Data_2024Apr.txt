@@ -1,0 +1,19 @@
+2024/04/01 18:08:22 User: admin  Graduate Evanston  Cart ID#9995    CCT Printed: 796355  From <Plant> To Pending Manifest for Graduate Evanston
+2024/04/01 21:16:26 User: admin  Graduate Evanston  Cart ID#9996    CCT Printed: 796356  From <Plant> To Pending Manifest for Graduate Evanston
+2024/04/01 21:21:54 User: admin  Cart ID#9994 From <Plant> To Graduate Evanston DM-273156
+2024/04/01 21:21:54 User: admin  Cart ID#9995 From <Plant> To Graduate Evanston DM-273156
+2024/04/01 21:25:49 User: admin  Cart ID#9996 From Four Seasons To <Plant> SR-175040
+2024/04/04 11:34:22 User: admin  Graduate Evanston  Cart ID#9997    CCT Printed: 796357  From <Plant> To Pending Manifest for Graduate Evanston
+2024/04/04 13:20:16 User: admin  Cart ID#9996 From <Plant> To Graduate Evanston DM-273157
+2024/04/04 13:20:16 User: admin  Cart ID#9997 From <Plant> To Graduate Evanston DM-273157
+2024/04/04 13:32:02 User: admin  Cart ID#2345 From Four Seasons To <Plant> SR-175041
+2024/04/16 00:29:50 User: admin  Cart ID#2345 From Test Customer 1 To <Plant> SR-185415
+2024/04/20 08:36:58 User: admin  Cart ID#2345 From Four Seasons To <Plant> SR-185416
+2024/04/21 05:49:19 User: admin  JW Marriott  Cart ID#2347    CCT Printed: 807563  From <Plant> To Pending Manifest for JW Marriott
+2024/04/21 19:38:50 User: admin  Test Customer 1  Cart ID#2343    CCT Printed: 807564  From <Plant> To Pending Manifest for Test Customer 1
+2024/04/21 19:53:11 User: admin  Hyatt MM  Cart ID#2345    CCT Printed: 807565  From <Plant> To Pending Manifest for Hyatt MM
+2024/04/22 10:36:56 User: admin  Cart ID#2346 From Test Customer 1 To <Plant> SR-185417
+2024/04/26 16:58:15 User: admin  Cart ID#2346 From Test Customer 1 To <Plant> SR-185418
+2024/04/26 17:05:36 User: admin  Cart ID#2358 From Test Customer 1 To <Plant> SR-185419
+2024/04/29 05:40:51 User: admin  Cart ID#2345 From <Plant> To Hyatt MM DM-275029
+2024/04/29 05:56:37 User: admin  Cart ID#9996 From Test Customer 1 To <Plant> SR-185420

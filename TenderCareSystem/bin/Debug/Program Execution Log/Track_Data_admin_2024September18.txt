@@ -1,0 +1,50 @@
+09/18/2024 16:27:57  User : admin  User Login
+09/18/2024 16:28:08  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 16:31:50  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 16:46:23  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 16:54:11  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 16:56:10  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 16:57:29  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 16:57:48  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 17:13:24  User : admin  User Login
+09/18/2024 17:13:27  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 17:15:37  User : admin  User Login
+09/18/2024 17:15:44  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 17:16:22  User : admin  Exit
+09/18/2024 17:18:24  User : admin  User Login
+09/18/2024 17:20:51  User : admin  User Login
+09/18/2024 17:22:45  User : admin  System\Users
+09/18/2024 17:23:31  User : admin  System\Change Password
+09/18/2024 17:23:39  User : admin  System\Settings
+09/18/2024 17:25:58  User : admin  System\Logs\Email Log
+09/18/2024 17:27:05  User : admin  Carts && Hanger BarsCart Audit Log
+09/18/2024 17:27:14  User : admin  Carts && Hanger Bars\Cart Colors Editor
+09/18/2024 17:27:49  User : admin  Carts && Hanger Bars\Direct Transfer
+09/18/2024 17:28:40  User : admin  Carts && Hanger Bars\Carts Editor
+09/18/2024 17:31:13  User : admin  Carts && Hanger Bars\Maintenance
+09/18/2024 17:31:21  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+09/18/2024 17:32:22  User : admin  Carts && Hanger Bars\Reports\Cart History
+09/18/2024 17:33:32  User : admin  Hanger Bar Tracking\Hanger Bar Tracking
+09/18/2024 17:34:17  User : admin  Hanger Bar History \Hanger Bar History 
+09/18/2024 17:34:38  User : admin  Hanger Bar Editor\Hanger Bar Editor
+09/18/2024 17:35:00  User : admin  Carts && Hanger Bars\Size
+09/18/2024 17:35:18  User : admin  Customers\Cost Centers
+09/18/2024 17:35:46  User : admin  Customers\Editor
+09/18/2024 17:38:53  User : admin  Service Requests\Service Requests
+09/18/2024 17:40:31  User : admin  Linen Items\Editor
+09/18/2024 17:41:19  User : admin  Linen Items\Initial Scan
+09/18/2024 17:41:55  User : admin  Linen Items\Linen Item Categories
+09/18/2024 17:42:20  User : admin  Production\Cart Packer
+09/18/2024 17:45:52  User : admin  Production\Clean Shipping
+09/18/2024 17:47:34  User : admin  Production\Delivery Manifests
+09/18/2024 17:49:45  User : admin  User Login
+09/18/2024 17:49:56  User : admin  Production\Reports\Clean Shipping
+09/18/2024 17:50:56  User : admin  Labor Projection Report\Reports\Labor Projection Report
+09/18/2024 17:52:46  User : admin  Production\Soil Receiving\Carts
+09/18/2024 17:55:03  User : admin  User Login
+09/18/2024 17:55:23  User : admin  Help\About
+09/18/2024 17:56:09  User : admin  LogOut
+09/18/2024 17:56:17  User : admin  User Login
+09/18/2024 17:56:31  User : admin  Exit
+09/18/2024 17:56:39  User : admin  User Login
+09/18/2024 18:22:39  User : admin  LogOut

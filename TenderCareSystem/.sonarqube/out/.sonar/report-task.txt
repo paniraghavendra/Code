@@ -1,0 +1,6 @@
+projectKey=Spie-TenderCareSystem
+serverUrl=http://pdcsonarqube.clariontechnologies.co.in:9000
+serverVersion=8.0.0.29455
+dashboardUrl=http://pdcsonarqube.clariontechnologies.co.in:9000/dashboard?id=Spie-TenderCareSystem
+ceTaskId=AYZORZl6pW8z-2EgQshp
+ceTaskUrl=http://pdcsonarqube.clariontechnologies.co.in:9000/api/ce/task?id=AYZORZl6pW8z-2EgQshp

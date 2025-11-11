@@ -1,0 +1,42 @@
+
+2025/02/12 03:45:49 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/02/12 03:46:54 User: admin  Customer selected> Test Customer 1
+2025/02/12 03:46:54 User: admin  Cost center selected> Rooms
+2025/02/12 03:46:54 User: admin  Cart identified> #9998    Tare: 100 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230196
+     Pick-up date: 02/12/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/12 03:46:54 User: admin  [Next Item ] button clicked>
+2025/02/12 03:46:54 User: admin  Customer selected> Test Customer 1
+2025/02/12 03:46:54 User: admin  Cost center selected> Rooms
+2025/02/12 03:46:54 User: admin  Cart identified> #2343    Tare: 142 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230196
+     Pick-up date: 02/12/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/12 03:59:46 User: admin  [Next Item ] button clicked>
+2025/02/12 03:46:54 User: admin  Customer selected> Test Customer 1
+2025/02/12 03:46:54 User: admin  Cost center selected> Rooms
+2025/02/12 03:46:54 User: admin  Cart identified> #2365    Tare: 144 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230196
+     Pick-up date: 02/12/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/12 04:02:04 User: admin  [Next Item ] button clicked>
+2025/02/12 03:46:54 User: admin  Customer selected> Test Customer 1
+2025/02/12 03:46:54 User: admin  Cost center selected> Rooms
+2025/02/12 03:46:54 User: admin  Cart identified> #2377    Tare: 143 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230196
+     Pick-up date: 02/12/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/12 04:08:14 User: admin  [Next Item ] button clicked>

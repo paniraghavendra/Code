@@ -1,0 +1,27 @@
+07/16/2024 07:22:36  User : admin  User Login
+07/16/2024 07:22:57  User : admin  Production\Cart Packer
+07/16/2024 07:30:24  User : admin  User Login
+07/16/2024 07:30:30  User : admin  Production\Cart Packer
+07/16/2024 07:39:47  User : admin  User Login
+07/16/2024 07:39:54  User : admin  Production\Cart Packer
+07/16/2024 07:48:09  User : admin  User Login
+07/16/2024 07:48:16  User : admin  Production\Cart Packer
+07/16/2024 09:28:01  User : admin  User Login
+07/16/2024 09:28:04  User : admin  Production\Cart Packer
+07/16/2024 16:00:25  User : admin  User Login
+07/16/2024 16:00:29  User : admin  Production\Cart Packer
+07/16/2024 16:15:12  User : admin  User Login
+07/16/2024 16:15:47  User : admin  Production\Cart Packer
+07/16/2024 16:19:48  User : admin  User Login
+07/16/2024 16:19:52  User : admin  Production\Cart Packer
+07/16/2024 16:55:42  User : admin  User Login
+07/16/2024 16:55:49  User : admin  System\Logs\Email Log
+07/16/2024 17:07:33  User : admin  User Login
+07/16/2024 17:07:39  User : admin  System\Logs\Email Log
+07/16/2024 17:34:03  User : admin  LogOut
+07/16/2024 19:21:16  User : admin  User Login
+07/16/2024 19:21:23  User : admin  Carts && Hanger Bars\Cart Editor
+07/16/2024 20:02:10  User : admin  User Login
+07/16/2024 20:02:14  User : admin  Carts && Hanger Bars\Carts Editor
+07/16/2024 20:18:13  User : admin  User Login
+07/16/2024 20:18:20  User : admin  Hanger Bar Tracking\Hanger Bar Tracking

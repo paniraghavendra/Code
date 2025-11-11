@@ -1,0 +1,42 @@
+05/23/2022 10:13:57  User : admin  User Login
+05/23/2022 10:23:07  User : admin  Carts\Reports\Cart Tracking
+05/23/2022 13:54:35  User : admin  User Login
+05/23/2022 13:54:43  User : admin  System\Settings
+05/23/2022 13:59:02  User : admin  User Login
+05/23/2022 13:59:05  User : admin  System\Settings
+05/23/2022 14:20:02  User : admin  User Login
+05/23/2022 14:20:04  User : admin  System\Settings
+05/23/2022 14:21:18  User : admin  System\Customer Users
+05/23/2022 14:21:25  User : admin  Carts\Maintenance
+05/23/2022 14:21:30  User : admin  Carts\Editor
+05/23/2022 14:22:58  User : admin  CartsCart Audit Log
+05/23/2022 14:35:34  User : admin  User Login
+05/23/2022 14:35:36  User : admin  System\Settings
+05/23/2022 15:45:03  User : admin  User Login
+05/23/2022 15:45:05  User : admin  System\Settings
+05/23/2022 15:54:02  User : admin  User Login
+05/23/2022 15:54:04  User : admin  System\Settings
+05/23/2022 16:29:40  User : admin  User Login
+05/23/2022 16:29:43  User : admin  System\Settings
+05/23/2022 16:31:18  User : admin  System\Settings
+05/23/2022 16:31:38  User : admin  System\Settings
+05/23/2022 16:57:20  User : admin  User Login
+05/23/2022 16:57:23  User : admin  System\Settings
+05/23/2022 16:59:22  User : admin  User Login
+05/23/2022 16:59:25  User : admin  System\Settings
+05/23/2022 16:59:59  User : admin  System\Settings
+05/23/2022 17:01:45  User : admin  System\Settings
+05/23/2022 17:01:52  User : admin  System\Settings
+05/23/2022 17:10:22  User : admin  System\Settings
+05/23/2022 17:14:14  User : admin  User Login
+05/23/2022 17:14:18  User : admin  System\Users
+05/23/2022 17:15:15  User : admin  System\Customer Users
+05/23/2022 17:15:28  User : admin  System\Customer Users
+05/23/2022 17:25:10  User : admin  System\Settings
+05/23/2022 17:25:28  User : admin  Carts\Editor
+05/23/2022 17:59:35  User : admin  Customers\Editor
+05/23/2022 20:26:13  User : admin  User Login
+05/23/2022 20:26:17  User : admin  System\Settings
+05/23/2022 20:29:55  User : admin  User Login
+05/23/2022 20:30:06  User : admin  System\Settings
+05/23/2022 20:33:15  User : admin  System\Settings

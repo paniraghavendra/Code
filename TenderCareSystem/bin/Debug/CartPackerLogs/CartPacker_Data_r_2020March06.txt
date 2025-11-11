@@ -1,0 +1,6 @@
+
+2020/03/06 14:09:43 User: r  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/06 14:09:45 User: r  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/06 14:09:51 User: r  Cart identified> #1010  Tare: 125 lbs.  Record: CS-586876
+2020/03/06 14:09:52 User: r  [Next Item] button programatically clicked
+2020/03/06 14:10:09 User: r   Cart #1010 cancelled

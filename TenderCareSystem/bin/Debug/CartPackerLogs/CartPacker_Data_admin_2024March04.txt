@@ -1,0 +1,23 @@
+
+2024/03/04 04:43:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/04 04:43:50 User: admin  Customer selected> Hyatt Regency McCormick Place    Default cost center: Rooms    Default linen stage: Circulating
+2024/03/04 04:44:16 User: admin  Cart identified> #9541  Tare: 120 lbs.  Record: CS-965483
+2024/03/04 04:44:16 User: admin  [Next Item] button programatically clicked
+2024/03/04 04:44:38 User: admin  Item selected> Flat sheet (Eucalyptus Double)    ACPW: 2.10 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/03/04 04:45:10 User: admin  Cart weighed> Gross: 271 lbs.  Tare: 120 lbs.    Actual net: 151 lbs.    Quantity (Estimated): 72
+2024/03/04 04:45:27 User: admin  [Next Item ] button clicked> 
+2024/03/04 04:45:29 User: admin  Item selected> Flat sheet (Eucalyptus King)    ACPW: 2.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/03/04 04:45:48 User: admin  Cart weighed> Gross: 390 lbs.  Prev. Gross: 271    Actual net: 119 lbs.    Quantity (Estimated): 51
+2024/03/04 04:46:01 User: admin  [Next Item ] button clicked> 
+2024/03/04 04:46:05 User: admin  Item selected> Flat sheet (Top Double)    ACPW: 2.17 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/03/04 04:46:19 User: admin  Cart weighed> Gross: 422 lbs.  Prev. Gross: 390    Actual net: 32 lbs.    Quantity (Estimated): 15
+2024/03/04 04:46:25 User: admin  [Next Item ] button clicked> 
+2024/03/04 04:46:35 User: admin  Item selected> Flat sheet (Top King)    ACPW: 2.33 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/03/04 04:46:41 User: admin  Cart weighed> Gross: 425 lbs.  Prev. Gross: 422    Actual net: 3 lbs.    Quantity (Estimated): 1
+2024/03/04 04:46:57 User: admin  [Next Cart] button clicked> Cart ID#9541    Cart Gross: 425 lbs.    Cart Net: 305 lbs.    CCT Printed: 793441
+
+2024/03/04 04:47:12 User: admin  Hyatt Regency McCormick Place  Cart ID#9541    CCT Printed: 793441   From <Plant> To Hyatt Regency McCormick Place
+
+2024/03/04 04:47:12 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency McCormick Place~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/03/04 04:50:18 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,5 @@
+
+2024/07/10 19:16:06 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/07/10 19:17:41 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2024/07/10 19:17:55 User: admin  Cart identified> #2014  Tare: 145 lbs.  Record: CS-1010665
+2024/07/10 19:18:28 User: admin  [Next Item] button programatically clicked

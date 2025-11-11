@@ -1,0 +1,18 @@
+
+2024/10/17 22:51:53 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/10/17 22:51:54 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/10/17 22:51:58 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/10/17 22:51:59 User: admin  Customer selected> Hyatt Regency Chicago East Tower    Default cost center: Rooms    Default linen stage: Circulating
+2024/10/17 22:52:17 User: admin  Cart identified> #9990  Tare: 45 lbs.  Record: CS-1048476
+2024/10/17 22:52:17 User: admin  [Next Item] button programatically clicked
+2024/10/17 22:52:20 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/10/17 22:52:23 User: admin  Cart weighed> Gross: 60 lbs.  Tare: 45 lbs.    Actual net: 15 lbs.    Quantity (Estimated): 21
+2024/10/17 22:52:31 User: admin  [Next Cart] button clicked> Cart ID#9990    Cart Gross: 60 lbs.    Cart Net: 15 lbs.    CCT Printed: 876434
+
+2024/10/17 22:52:40 User: admin  Hyatt Regency Chicago East Tower  Cart ID kbd#9990    CCT Printed: 876434   From <Plant> To Hyatt Regency Chicago East Tower
+
+2024/10/17 22:52:40 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency Chicago East Tower~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/10/17 22:52:43 User: admin  Cart Packer program closed------------------------------------------------------

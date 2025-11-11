@@ -1,0 +1,36 @@
+
+2022/10/17 12:50:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/10/17 12:50:28 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2022/10/17 12:50:50 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-807965
+2022/10/17 12:50:51 User: admin  [Next Item] button programatically clicked
+2022/10/17 12:52:03 User: admin   Cart #9997 cancelled
+2022/10/17 12:52:10 User: admin   Cart #9997 cancelled
+2022/10/17 12:52:16 User: admin   Cart #9997 cancelled
+
+2022/10/17 12:53:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2022/10/17 13:21:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/10/17 13:21:19 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2022/10/17 13:24:09 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-807965
+2022/10/17 13:24:21 User: admin  [Next Item] button programatically clicked
+Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2022/10/17 13:25:17 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-807965
+2022/10/17 13:25:20 User: admin  [Next Item] button programatically clicked
+
+2022/10/17 13:26:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2022/10/17 19:43:32 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/10/17 19:43:33 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2022/10/17 19:43:42 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-807965
+2022/10/17 19:43:43 User: admin  [Next Item] button programatically clicked
+
+2022/10/17 19:44:49 User: admin  Cart Packer program closed------------------------------------------------------
+
+2022/10/17 19:57:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/10/17 19:57:48 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2022/10/17 19:57:56 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-807965
+2022/10/17 19:57:56 User: admin  [Next Item] button programatically clicked
+
+2022/10/17 19:58:55 User: admin  Cart Packer program closed------------------------------------------------------
+
+2022/10/17 19:59:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

@@ -1,0 +1,15 @@
+
+2019/05/10 19:17:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/10 19:17:16 User: admin  Customer selected> Ace Hotel  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/10 19:17:31 User: admin  Cart identified> #3742  Tare: 119 lbs.  Record: CS-586755
+2019/05/10 19:17:35 User: admin  [Next Item] button programatically clicked
+2019/05/10 19:17:39 User: admin  Item selected> Duvet cover (King)  ACPW: 2.5000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/10 19:17:43 User: admin  Quantity physical count> 63  Calc. net: 157.5 lbs.
+2019/05/10 19:17:49 User: admin  Cart weighed> Gross: 338 lbs.  Actual net: 219 lbs.  % Diff: 39.0 %
+2019/05/10 19:19:15 User: admin  [Next Item ] button clicked> 
+2019/05/10 19:19:19 User: admin  Item selected> Duvet cover (Double)  ACPW: 2.5000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/10 19:19:32 User: admin  Quantity physical count> 28  Calc. net: 70.0 lbs.
+2019/05/10 19:19:38 User: admin  Cart weighed> Gross: 438 lbs.  Actual net: 100 lbs.  % Diff: 42.9 %
+2019/05/10 19:23:04 User: admin  [Next Item ] button clicked> 
+2019/05/10 19:23:04 User: admin  Item Deleted: Duvet cover (Double)
+2019/05/10 19:23:09 User: admin  Item Deleted: Duvet cover (King)

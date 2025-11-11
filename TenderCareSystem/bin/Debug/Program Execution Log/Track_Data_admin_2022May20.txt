@@ -1,0 +1,31 @@
+05/20/2022 11:06:23  User : admin  User Login
+05/20/2022 11:06:33  User : admin  Production\Delivery Manifests
+05/20/2022 11:07:14  User : admin  Production\Delivery Manifests
+05/20/2022 11:26:32  User : admin  Carts\Reports\Cart Tracking
+05/20/2022 11:46:20  User : admin  User Login
+05/20/2022 11:46:24  User : admin  Carts\Reports\Cart Tracking
+05/20/2022 11:48:18  User : admin  User Login
+05/20/2022 11:48:22  User : admin  Carts\Reports\Cart Tracking
+05/20/2022 11:54:07  User : admin  Carts\Reports\Cart History
+05/20/2022 11:57:38  User : admin  Carts\Reports\Cart Scanner For DM's
+05/20/2022 11:58:02  User : admin  Carts\Reports\By Location Aging Summary
+05/20/2022 11:59:20  User : admin  Carts\Reports\Manual Transfer Report
+05/20/2022 11:59:48  User : admin  Linen Items\Reports\% Avg. Representation
+05/20/2022 12:00:23  User : admin  Production\Reports\Carts Having Combined Departments
+05/20/2022 12:30:43  User : admin  User Login
+05/20/2022 12:30:58  User : admin  Production\Reports\Carts Having Combined Departments
+05/20/2022 12:34:12  User : admin  Production\Reports\Clean Shipping
+05/20/2022 12:34:22  User : admin  Production\Reports\Delivery Volume by Net Weight
+05/20/2022 12:34:31  User : admin  Production\Reports\Discards Report - Abused
+05/20/2022 12:35:36  User : admin  Production\Reports\Soil Receiving
+05/20/2022 12:41:17  User : admin  Production\Reports\Soil Receiving
+05/20/2022 12:42:11  User : admin  Production\Soil Receiving\Carts
+05/20/2022 12:43:48  User : admin  User Login
+05/20/2022 12:43:55  User : admin  Production\Reports\Soil Receiving
+05/20/2022 12:58:57  User : admin  Production\Soil Receiving\Tracked Items
+05/20/2022 12:59:05  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+05/20/2022 12:59:12  User : admin  Production\Reports\Soil Receiving
+05/20/2022 13:00:43  User : admin  Production\Clean Shipping
+05/20/2022 13:01:45  User : admin  Production\Soil Receiving\Carts
+05/20/2022 15:17:52  User : admin  User Login
+05/20/2022 15:17:58  User : admin  System\Settings

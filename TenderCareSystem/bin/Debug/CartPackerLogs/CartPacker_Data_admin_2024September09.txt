@@ -1,0 +1,22 @@
+
+2024/09/09 13:56:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/09/09 14:27:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/09/09 14:28:40 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/09/09 15:18:49 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/09/09 15:18:54 User: admin  Customer selected> Graduate Evanston    Default cost center: Rooms    Default linen stage: Circulating
+2024/09/09 15:19:09 User: admin  Cart identified> #2994  Tare: 134 lbs.  Record: CS-1034637
+2024/09/09 15:19:09 User: admin  [Next Item] button programatically clicked
+2024/09/09 15:19:19 User: admin  Item selected> Bath towel    ACPW: 1.50 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/09/09 15:19:21 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 134 lbs.    Actual net: 16 lbs.    Quantity (Estimated): 11
+2024/09/09 15:19:38 User: admin  [Next Cart] button clicked> Cart ID#2994    Cart Gross: 150 lbs.    Cart Net: 16 lbs.    CCT Printed: 862595
+
+2024/09/09 15:19:48 User: admin  Graduate Evanston  Cart ID kbd#2994    CCT Printed: 862595   From <Plant> To Graduate Evanston
+
+2024/09/09 15:19:48 User: admin  Cart Packer program continued~~~~~~Customer: Graduate Evanston~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/09/09 15:19:56 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/09/09 15:20:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

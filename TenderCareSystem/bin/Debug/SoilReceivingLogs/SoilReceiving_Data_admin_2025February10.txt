@@ -1,0 +1,324 @@
+
+2025/02/10 15:30:52 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/02/10 15:31:42 User: admin  Customer selected> Test Customer 1
+2025/02/10 15:31:42 User: admin  Cost center selected> Rooms
+2025/02/10 15:31:42 User: admin  Cart identified> #9998    Tare: 100 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 15:31:42 User: admin  [Next Item ] button clicked>
+
+2025/02/10 18:58:54 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #9997    Tare: 100 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:00:02 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2378    Tare: 135 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:01:05 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #9996    Tare: 100 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:02:05 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2376    Tare: 156 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:02:42 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2375    Tare: 144 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:03:08 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2374    Tare: 142 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:03:39 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2373    Tare: 135 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:05:02 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2372    Tare: 158 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:06:02 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2369    Tare: 156 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:06:35 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2368    Tare: 145 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:06:55 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2367    Tare: 143 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:07:34 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2365    Tare: 144 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:08:12 User: admin  [Next Item ] button clicked>
+2025/02/10 19:00:02 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:00:02 User: admin  Cost center selected> Rooms
+2025/02/10 19:00:02 User: admin  Cart identified> #2364    Tare: 131 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230193
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:08:55 User: admin  [Next Item ] button clicked>
+
+2025/02/10 19:30:11 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/02/10 19:30:58 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:30:58 User: admin  Cost center selected> Rooms
+2025/02/10 19:30:58 User: admin  Cart identified> #2365    Tare: 144 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230194
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:30:58 User: admin  [Next Item ] button clicked>
+2025/02/10 19:30:58 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:30:58 User: admin  Cost center selected> Rooms
+2025/02/10 19:30:58 User: admin  Cart identified> #2377    Tare: 143 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230194
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:34:22 User: admin  [Next Item ] button clicked>
+2025/02/10 19:30:58 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:30:58 User: admin  Cost center selected> Rooms
+2025/02/10 19:30:58 User: admin  Cart identified> #2378    Tare: 135 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230194
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:34:56 User: admin  [Next Item ] button clicked>
+2025/02/10 19:30:58 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:30:58 User: admin  Cost center selected> Rooms
+2025/02/10 19:30:58 User: admin  Cart identified> #2387    Tare: 143 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230194
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:35:22 User: admin  [Next Item ] button clicked>
+2025/02/10 19:30:58 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:30:58 User: admin  Cost center selected> Rooms
+2025/02/10 19:30:58 User: admin  Cart identified> #2389    Tare: 129 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230194
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:35:50 User: admin  [Next Item ] button clicked>
+2025/02/10 19:30:58 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:30:58 User: admin  Cost center selected> Rooms
+2025/02/10 19:30:58 User: admin  Cart identified> #2399    Tare: 154 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230194
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:36:14 User: admin  [Next Item ] button clicked>
+2025/02/10 19:30:58 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:30:58 User: admin  Cost center selected> Rooms
+2025/02/10 19:30:58 User: admin  Cart identified> #2386    Tare: 130 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230194
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:36:38 User: admin  [Next Item ] button clicked>
+2025/02/10 19:30:58 User: admin  Customer selected> Test Customer 1
+2025/02/10 19:30:58 User: admin  Cost center selected> Rooms
+2025/02/10 19:30:58 User: admin  Cart identified> #2395    Tare: 151 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230194
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 19:37:04 User: admin  [Next Item ] button clicked>
+
+2025/02/10 20:24:03 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/02/10 20:26:29 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/02/10 22:24:59 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/02/10 22:28:43 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/02/10 22:31:44 User: admin  Customer selected> Test Customer 1
+2025/02/10 22:31:44 User: admin  Cost center selected> Rooms
+2025/02/10 22:31:44 User: admin  Cart identified> #2399    Tare: 154 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230195
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 22:31:44 User: admin  [Next Item ] button clicked>
+2025/02/10 22:31:44 User: admin  Customer selected> Test Customer 1
+2025/02/10 22:31:44 User: admin  Cost center selected> Rooms
+2025/02/10 22:31:44 User: admin  Cart identified> #2390    Tare: 132 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230195
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 22:32:14 User: admin  [Next Item ] button clicked>
+2025/02/10 22:31:44 User: admin  Customer selected> Test Customer 1
+2025/02/10 22:31:44 User: admin  Cost center selected> Rooms
+2025/02/10 22:31:44 User: admin  Cart identified> #2376    Tare: 156 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230195
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 22:33:45 User: admin  [Next Item ] button clicked>
+2025/02/10 22:31:44 User: admin  Customer selected> Test Customer 1
+2025/02/10 22:31:44 User: admin  Cost center selected> Rooms
+2025/02/10 22:31:44 User: admin  Cart identified> #2367    Tare: 143 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230195
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 22:34:09 User: admin  [Next Item ] button clicked>
+2025/02/10 22:31:44 User: admin  Customer selected> Test Customer 1
+2025/02/10 22:31:44 User: admin  Cost center selected> Rooms
+2025/02/10 22:31:44 User: admin  Cart identified> #2309    Tare: 145 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230195
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 22:34:40 User: admin  [Next Item ] button clicked>
+2025/02/10 22:31:44 User: admin  Customer selected> Test Customer 1
+2025/02/10 22:31:44 User: admin  Cost center selected> Rooms
+2025/02/10 22:31:44 User: admin  Cart identified> #2363    Tare: 138 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230195
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 22:35:07 User: admin  [Next Item ] button clicked>
+2025/02/10 22:31:44 User: admin  Customer selected> Test Customer 1
+2025/02/10 22:31:44 User: admin  Cost center selected> Rooms
+2025/02/10 22:31:44 User: admin  Cart identified> #2344    Tare: 133 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230195
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 22:35:27 User: admin  [Next Item ] button clicked>
+2025/02/10 22:31:44 User: admin  Customer selected> Test Customer 1
+2025/02/10 22:31:44 User: admin  Cost center selected> Rooms
+2025/02/10 22:31:44 User: admin  Cart identified> #2369    Tare: 156 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230195
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 22:36:09 User: admin  [Next Item ] button clicked>
+2025/02/10 22:31:44 User: admin  Customer selected> Test Customer 1
+2025/02/10 22:31:44 User: admin  Cost center selected> Rooms
+2025/02/10 22:31:44 User: admin  Cart identified> #2382    Tare: 133 lbs.    Total Hanger Weight: 
+
+     Record: PU - 230195
+     Pick-up date: 02/10/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/02/10 22:36:34 User: admin  [Next Item ] button clicked>

@@ -1,0 +1,23 @@
+2/7/2025 12:34:13 PM  User : admin  User Login
+2/7/2025 12:34:22 PM  User : admin  Production\Delivery Manifests
+2/7/2025 3:12:23 PM  User : admin  User Login
+2/7/2025 3:16:58 PM  User : admin  Plant Efficiency\Utilities\Editor
+2/7/2025 3:18:46 PM  User : admin  Plant Efficiency\Utilities\Editor
+2/7/2025 3:21:44 PM  User : admin  System\Users
+2/7/2025 3:47:53 PM  User : admin  LogOut
+2/7/2025 8:29:37 PM  User : admin  User Login
+2/7/2025 8:29:42 PM  User : admin  Production\Delivery Manifests
+2/7/2025 8:54:54 PM  User : admin  User Login
+2/7/2025 8:54:57 PM  User : admin  System\Users
+2/7/2025 8:55:22 PM  User : admin  System\Customer Users
+2/7/2025 8:55:28 PM  User : admin  System\Change Password
+2/7/2025 8:55:38 PM  User : admin  System\Logs\Email Log
+2/7/2025 8:55:44 PM  User : admin  System\Logs\Event Log
+2/7/2025 8:55:50 PM  User : admin  System\Logs\Error Log
+2/7/2025 8:55:56 PM  User : admin  System\Logs\Pickup Email Log
+2/7/2025 8:56:06 PM  User : admin  Billing\Ancillary Charges Editor
+2/7/2025 9:44:13 PM  User : admin  User Login
+2/7/2025 9:44:19 PM  User : admin  Billing\Ancillary Charges Editor
+2/7/2025 9:46:15 PM  User : admin  Billing\Ancillary Charges Editor
+2/7/2025 9:46:44 PM  User : admin  Billing\Ancillary Charges Editor
+2/7/2025 9:47:21 PM  User : admin  Billing\Ancillary Charges Applier

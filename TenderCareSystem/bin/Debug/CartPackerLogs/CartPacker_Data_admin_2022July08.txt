@@ -1,0 +1,5 @@
+
+2022/07/08 13:42:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/07/08 13:42:38 User: admin  Customer selected> Heart-O-Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2022/07/08 13:42:58 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-775834
+2022/07/08 13:43:00 User: admin  [Next Item] button programatically clicked

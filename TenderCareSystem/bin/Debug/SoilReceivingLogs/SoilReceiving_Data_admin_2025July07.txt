@@ -1,0 +1,86 @@
+
+2025/07/07 13:58:21 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/07 14:52:56 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/07 14:54:43 User: admin  Customer selected> 21C Museum Hotel
+2025/07/07 14:54:43 User: admin  Cost center selected> Rooms
+2025/07/07 14:54:43 User: admin  Cart identified> #2377    Tare: 143 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237657
+     Pick-up date: 07/07/2025
+     Weightmaster: Richard Spielman
+     Driver: Richard Spielman
+     Truck: 10
+2025/07/07 14:54:43 User: admin  [Next Item ] button clicked>
+2025/07/07 14:54:43 User: admin  Customer selected> 21C Museum Hotel
+2025/07/07 14:54:43 User: admin  Cost center selected> Rooms
+2025/07/07 14:54:43 User: admin  Cart identified> #3621    Tare: 121 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237657
+     Pick-up date: 07/07/2025
+     Weightmaster: Richard Spielman
+     Driver: Richard Spielman
+     Truck: 10
+2025/07/07 14:56:55 User: admin  [Next Item ] button clicked>
+
+2025/07/07 15:05:00 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/07 15:13:04 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/07 15:29:19 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/07 16:27:01 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/07 16:40:22 User: admin  Customer selected> AC Chicago Hotel
+2025/07/07 16:40:22 User: admin  Cost center selected> Rooms
+2025/07/07 16:40:22 User: admin  Cart identified> #3691    Tare: 117 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237658
+     Pick-up date: 07/07/2025
+     Weightmaster: Richard Spielman
+     Driver: Miguel Once
+     Truck: 20
+2025/07/07 16:40:22 User: admin  [Next Item ] button clicked>
+2025/07/07 16:40:22 User: admin  Customer selected> AC Chicago Hotel
+2025/07/07 16:40:22 User: admin  Cost center selected> Rooms
+2025/07/07 16:40:22 User: admin  Cart identified> #2388    Tare: 133 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237658
+     Pick-up date: 07/07/2025
+     Weightmaster: Richard Spielman
+     Driver: Miguel Once
+     Truck: 20
+2025/07/07 16:41:58 User: admin  [Next Item ] button clicked>
+
+2025/07/07 18:48:02 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/07 18:49:53 User: admin  Customer selected> 21C Museum Hotel
+2025/07/07 18:49:53 User: admin  Cost center selected> Rooms
+2025/07/07 18:49:53 User: admin  Cart identified> #2377    Tare: 143 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237659
+     Pick-up date: 07/07/2025
+     Weightmaster: Alex Guerra
+     Driver: Silverio Hernandez
+     Truck: 20
+2025/07/07 18:49:53 User: admin  [Next Item ] button clicked>
+2025/07/07 18:49:53 User: admin  Customer selected> 21C Museum Hotel
+2025/07/07 18:49:53 User: admin  Cost center selected> Rooms
+2025/07/07 18:49:53 User: admin  Cart identified> #3691    Tare: 117 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237659
+     Pick-up date: 07/07/2025
+     Weightmaster: Alex Guerra
+     Driver: Silverio Hernandez
+     Truck: 20
+2025/07/07 18:52:37 User: admin  [Next Item ] button clicked>
+2025/07/07 18:49:53 User: admin  Customer selected> 21C Museum Hotel
+2025/07/07 18:49:53 User: admin  Cost center selected> Rooms
+2025/07/07 18:49:53 User: admin  Cart identified> #2877    Tare: 126 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237659
+     Pick-up date: 07/07/2025
+     Weightmaster: Alex Guerra
+     Driver: Silverio Hernandez
+     Truck: 20
+2025/07/07 19:00:27 User: admin  [Next Item ] button clicked>
+
+2025/07/07 19:06:09 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

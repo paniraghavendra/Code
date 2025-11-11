@@ -1,0 +1,13 @@
+2023/02/12 11:52:35 User: admin  Test Customer 1  Cart ID#9997    CCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2023/02/12 12:09:03 User: admin  Test Customer 1  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2023/02/13 12:19:47 User: admin  Test Customer 1  Cart ID#9997    CCT Printed: 666440  From <Plant> To Pending Manifest for Test Customer 1
+2023/02/15 08:46:01 User: admin  Test Customer 1  Cart ID#9996    CCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2023/02/16 14:39:29 User: admin  Test Customer 1  Cart ID#9996    CCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2023/02/16 14:43:16 User: admin  Test Customer 1  Cart ID#9996    CCT Printed: 666441  From <Plant> To Pending Manifest for Test Customer 1
+2023/02/16 14:51:21 User: admin  Test Customer 1  Cart ID#9998    CCT Printed: 666441  From <Plant> To Pending Manifest for Test Customer 1
+2023/02/16 14:55:04 User: admin  Test Customer 1  Cart ID#9996    CCT Printed: 666441  From <Plant> To Pending Manifest for Test Customer 1
+2023/02/16 15:07:57 User: admin  Test Customer 1  Cart ID#9995    CCT Printed: 666442  From <Plant> To Pending Manifest for Test Customer 1
+2023/02/16 15:11:22 User: admin  Test Customer 1  Cart ID#2345    CCT Printed: 666442  From <Plant> To Pending Manifest for Test Customer 1
+2023/02/26 17:07:17 User: admin  Test Customer 1  Cart ID#9996    CCT Printed: 666454  From <Plant> To Pending Manifest for Test Customer 1
+2023/02/26 17:53:27 User: admin  Test Customer 1  Cart ID#2323    CCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2023/02/26 20:49:20 User: admin  Test Customer 1  Cart ID#2342    CCT Printed:   From <Plant> To Pending Manifest for Test Customer 1

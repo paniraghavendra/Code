@@ -1,0 +1,26 @@
+
+2025/07/09 14:55:30 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/09 14:55:32 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/09 14:55:58 User: admin  Cart identified> #3834  Tare: 119 lbs.  Record: CS-1142274
+2025/07/09 14:56:00 User: admin  [Next Item] button programatically clicked
+2025/07/09 14:56:06 User: admin  Item selected> Duvet cover (Geo Double)    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/09 14:56:09 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/07/09 14:56:19 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 119 lbs.    Actual net: 31 lbs.    % Diff: 3 %
+2025/07/09 14:56:40 User: admin  [Next Cart] button clicked> Cart ID#3834    Cart Gross: 150 lbs.    Cart Net: 31 lbs.    CCT Printed: 970232
+
+2025/07/09 14:56:56 User: admin  JW Marriott  Cart ID kbd#3834    CCT Printed: 970232   From <Plant> To JW Marriott
+
+2025/07/09 14:56:56 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/07/09 14:57:39 User: admin  Item selected> Bath towel    ACPW: 1.45 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/09 14:57:39 User: admin  Quantity (Physical count): 2    Calc. net: 2.9 lbs.
+2025/07/09 14:57:49 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2025/07/09 14:58:18 User: admin  [Next Item ] button clicked> 
+2025/07/09 14:58:30 User: admin  Item selected> Sub Total    ACPW: 0 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/07/09 14:58:37 User: admin  Cart weighed> Gross: 20 lbs.  Prev. Gross: 20    Actual net: 20 lbs.    Quantity (Estimated): 
+2025/07/09 14:59:12 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 20 lbs.    Cart Net: 20 lbs.    BCT Printed: 970232
+
+2025/07/09 14:59:14 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 970232   From <Plant> To JW Marriott
+
+2025/07/09 14:59:14 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/07/09 15:25:41 User: admin  Cart Packer program closed------------------------------------------------------

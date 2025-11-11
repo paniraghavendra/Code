@@ -1,0 +1,28 @@
+01/31/2023 09:11:44  User : admin  User Login
+01/31/2023 09:11:53  User : admin  Production\Reports\Clean Shipping
+01/31/2023 09:21:12  User : admin  Production\Reports\Delivery Volume by Net Weight
+01/31/2023 09:22:15  User : admin  Production\Reports\Discards Report - Abused
+01/31/2023 09:23:23  User : admin  Production\Reports\Discards Report - Wear-out
+01/31/2023 09:24:12  User : admin  Labor Projection Report\Reports\Labor Projection Report
+01/31/2023 09:25:01  User : admin  Production\Reports\Percentile Report
+01/31/2023 09:27:41  User : admin  Production\Reports\Production by Linen Item
+01/31/2023 09:28:22  User : admin  Production\Reports\Production by Linen Item Category
+01/31/2023 14:37:32  User : admin  User Login
+01/31/2023 14:37:41  User : admin  Production\Reports\Production by Linen Item Category
+01/31/2023 14:38:07  User : admin  Production\Reports\Production Level Report
+01/31/2023 14:38:29  User : admin  Production\Reports\Production Level Report Hourly
+01/31/2023 14:38:51  User : admin  Production\Reports\Production Level Report Hourly
+01/31/2023 14:41:06  User : admin  User Login
+01/31/2023 14:41:56  User : admin  Production\Reports\Production Level Report Hourly
+01/31/2023 15:46:00  User : admin  Production\Reports\Production of Key Linen Items by Linen Item Category
+01/31/2023 15:46:22  User : admin  Production\Reports\Production Statistics 2
+01/31/2023 15:50:45  User : admin  Production\Reports\Production Statistics 2
+01/31/2023 15:50:50  User : admin  Production\Reports\Soil Receiving
+01/31/2023 15:59:16  User : admin  User Login
+01/31/2023 15:59:20  User : admin  Production\Reports\Soil Receiving
+01/31/2023 16:04:50  User : admin  User Login
+01/31/2023 16:04:57  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+01/31/2023 16:05:31  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+01/31/2023 16:05:53  User : admin  Production\Reports\Special Linen Production
+01/31/2023 16:06:15  User : admin  Production\Reports\Tracked Items\Tracked Items Batch Status
+01/31/2023 16:06:59  User : admin  LogOut

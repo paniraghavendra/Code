@@ -1,0 +1,13 @@
+
+2024/01/03 15:25:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/03 15:25:57 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/03 15:26:44 User: admin  Cart identified> #2344  Tare: 133 lbs.  Record: CS-946368
+2024/01/03 15:26:45 User: admin  [Next Item] button programatically clicked
+
+2024/01/03 15:40:08 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/03 15:40:09 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/03 15:40:22 User: admin  Cart identified> #2344  Tare: 133 lbs.  Record: CS-946368
+2024/01/03 15:40:22 User: admin  [Next Item] button programatically clicked
+2024/01/03 15:40:36 User: admin   Hanger bar added to cart - Gross Wt. = 7
+
+2024/01/03 15:41:11 User: admin  Cart Packer program closed------------------------------------------------------

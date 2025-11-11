@@ -1,0 +1,670 @@
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe.config
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.pdb
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\BarcodeLib.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.exe
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.pdb
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.pdb
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.pdb
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.xml
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csprojResolveAssemblyReference.cache
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.CartTrackingReportExport.resources
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.Properties.Resources.resources
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.ReportViewer.resources
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csproj.GenerateResource.Cache
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.exe
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.pdb
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\EnvDTE.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\stdole.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.MSXML.dll
+E:\Tender Care GITLAB\TCIS\Code\ReportAutomationScheduler\bin\Debug\EnvDTE.xml
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe.config
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\BarcodeLib.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.exe
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.xml
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csprojResolveAssemblyReference.cache
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.CartTrackingReportExport.resources
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.Properties.Resources.resources
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.ReportViewer.resources
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csproj.GenerateResource.Cache
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.exe
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\EnvDTE.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\stdole.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.MSXML.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\ReportAutomationScheduler\bin\Debug\EnvDTE.xml
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe.config
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\BarcodeLib.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.exe
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.xml
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csprojResolveAssemblyReference.cache
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.CartTrackingReportExport.resources
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.Properties.Resources.resources
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.ReportViewer.resources
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csproj.GenerateResource.Cache
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.exe
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\obj\Debug\RdlCompile.cache
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\ReportAutomationScheduler\obj\Debug\RdlCompile.compiled
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe.config
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\BarcodeLib.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.exe
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\EnvDTE.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\stdole.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.MSXML.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.xml
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.xml
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\EnvDTE.xml
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csprojResolveAssemblyReference.cache
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.CartTrackingReportExport.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.Properties.Resources.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.ReportViewer.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csproj.GenerateResource.Cache
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.exe
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe.config
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\BarcodeLib.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Common.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Design.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.exe
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csprojResolveAssemblyReference.cache
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.CartTrackingReportExport.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.Properties.Resources.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.ReportViewer.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csproj.GenerateResource.Cache
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.exe
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\EnvDTE.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\stdole.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.MSXML.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\ReportAutomationScheduler\bin\Debug\EnvDTE.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe.config
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\BarcodeLib.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.exe
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csprojResolveAssemblyReference.cache
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.CartTrackingReportExport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.Properties.Resources.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.ReportViewer.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csproj.GenerateResource.Cache
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.exe
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\EnvDTE.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\stdole.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.MSXML.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe.config
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\BarcodeLib.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.exe
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csprojResolveAssemblyReference.cache
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.CartTrackingReportExport.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.Properties.Resources.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.ReportViewer.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csproj.GenerateResource.Cache
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\RdlCompile.cache
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\RdlCompile.compiled
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.exe
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe.config
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.exe
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ReportAutomationScheduler.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\BarcodeLib.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.exe
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\EPPlus.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\CustomControls.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Entities.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\TCIS.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\Newtonsoft.Json.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\bin\Debug\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csprojResolveAssemblyReference.cache
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.CartTrackingReportExport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.Properties.Resources.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.ReportViewer.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.csproj.GenerateResource.Cache
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\RdlCompile.cache
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\RdlCompile.compiled
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.exe
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\ReportAutomationScheduler\obj\Debug\ReportAutomationScheduler.pdb

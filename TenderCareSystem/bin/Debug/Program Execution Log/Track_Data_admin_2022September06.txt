@@ -1,0 +1,35 @@
+09/06/2022 10:24:04  User : admin  User Login
+09/06/2022 10:24:08  User : admin  Production\Clean Shipping
+09/06/2022 10:24:23  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 10:28:35  User : admin  User Login
+09/06/2022 10:28:40  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 11:49:15  User : admin  User Login
+09/06/2022 11:49:19  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 11:50:23  User : admin  Production\Reports\Clean Shipping
+09/06/2022 11:50:43  User : admin  Production\Clean Shipping
+09/06/2022 11:52:37  User : admin  Production\Reports\Production by Linen Item Category
+09/06/2022 12:17:38  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 12:56:14  User : admin  User Login
+09/06/2022 12:56:17  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 13:07:46  User : admin  User Login
+09/06/2022 13:07:49  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 13:17:18  User : admin  User Login
+09/06/2022 13:17:28  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 13:17:55  User : admin  Production\Reports\Production by Linen Item Category
+09/06/2022 15:09:31  User : admin  User Login
+09/06/2022 15:09:35  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 15:28:58  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 15:41:22  User : admin  Production\Reports\Production by Linen Item Category
+09/06/2022 15:42:31  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 15:51:31  User : admin  User Login
+09/06/2022 15:51:35  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 16:01:42  User : admin  User Login
+09/06/2022 16:01:46  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 16:09:34  User : admin  User Login
+09/06/2022 16:09:37  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 16:16:06  User : admin  User Login
+09/06/2022 16:16:10  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 16:36:34  User : admin  User Login
+09/06/2022 16:36:37  User : admin  Production\Reports\Production Statistics 2
+09/06/2022 17:03:01  User : admin  User Login
+09/06/2022 17:03:06  User : admin  Production\Reports\Production Statistics 2

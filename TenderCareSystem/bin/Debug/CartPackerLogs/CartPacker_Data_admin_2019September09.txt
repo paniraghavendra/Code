@@ -1,0 +1,98 @@
+
+2019/09/09 15:52:45 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/09/09 15:52:50 User: admin  Linen type selected> Circulating
+2019/09/09 15:52:51 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 15:52:58 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586848
+2019/09/09 15:52:58 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 15:53:15 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586848
+2019/09/09 15:53:15 User: admin  [Next Item] button programatically clicked
+2019/09/09 15:53:15 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 
+
+2019/09/09 15:53:19 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2019/09/09 15:53:36 User: admin  Customer selected> Test Customer
+2019/09/09 15:53:36 User: admin  Cost center selected> Rooms
+2019/09/09 15:53:35 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586848
+2019/09/09 15:53:36 User: admin  [Next Item] button programatically clicked
+2019/09/09 15:53:38 User: admin  Customer selected> Test Customer
+2019/09/09 15:53:38 User: admin  Cost center selected> Rooms
+2019/09/09 15:53:38 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586848
+2019/09/09 15:53:38 User: admin  [Next Item] button programatically clicked
+2019/09/09 15:53:38 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 
+
+2019/09/09 15:53:44 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/09/09 15:57:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/09/09 15:57:30 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 15:57:44 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586849
+2019/09/09 15:57:45 User: admin  [Next Item] button programatically clicked
+
+2019/09/09 16:05:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/09/09 16:05:28 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 16:05:36 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586849
+2019/09/09 16:05:36 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 16:05:45 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586849
+2019/09/09 16:05:45 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 16:05:53 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586849
+2019/09/09 16:05:53 User: admin  [Next Item] button programatically clicked
+2019/09/09 16:05:56 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/09/09 16:07:45 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2019/09/09 16:07:45 User: admin  Item Deleted: Bath towel (Test)
+2019/09/09 16:09:00 User: admin   Cart # cancelled
+
+2019/09/09 16:09:01 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/09/09 16:09:03 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/09/09 16:13:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/09/09 16:13:05 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 16:13:32 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586849
+2019/09/09 16:13:33 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 16:13:41 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586849
+2019/09/09 16:13:41 User: admin  [Next Item] button programatically clicked
+2019/09/09 16:13:41 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 
+
+2019/09/09 16:14:04 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2019/09/09 16:14:07 User: admin  Customer selected> Test Customer
+2019/09/09 16:14:07 User: admin  Cost center selected> Rooms
+2019/09/09 16:14:07 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586849
+2019/09/09 16:14:07 User: admin  [Next Item] button programatically clicked
+2019/09/09 16:14:11 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/09/09 16:14:12 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2019/09/09 16:14:12 User: admin  Item Deleted: Bath towel (Test)
+
+2019/09/09 16:18:06 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/09/09 16:18:37 User: admin  [Next Cart] button clicked> Cart ID#    Cart Gross: 0 lbs.    Cart Net: 0 lbs.2019/09/09 16:18:07 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 16:18:45 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-586849
+2019/09/09 16:18:47 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 16:18:53 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-586849
+2019/09/09 16:18:53 User: admin  [Next Item] button programatically clicked
+2019/09/09 16:18:54 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/09/09 16:18:56 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2019/09/09 16:18:56 User: admin  Item Deleted: Bath towel (Test)
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 16:21:43 User: admin  [Next Item] button programatically clicked
+2019/09/09 16:21:43 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 
+
+2019/09/09 16:22:05 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2019/09/09 16:22:38 User: admin  Customer selected> Test Customer
+2019/09/09 16:22:38 User: admin  Cost center selected> Rooms
+2019/09/09 16:22:35 User: admin  Cart identified> #-2  Tare: 0 lbs.  Record: CS-586849
+2019/09/09 16:22:38 User: admin  [Next Item] button programatically clicked
+
+2019/09/09 17:32:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/09/09 17:32:30 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/09 17:32:34 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586850
+2019/09/09 17:32:35 User: admin  [Next Item] button programatically clicked
+
+2019/09/09 17:34:19 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/09/09 17:34:43 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/09/09 17:41:40 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/09/09 17:44:57 User: admin  Cart Packer program closed------------------------------------------------------

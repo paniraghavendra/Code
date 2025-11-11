@@ -1,0 +1,39 @@
+
+2025/09/21 02:27:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/09/21 02:28:28 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/21 17:30:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/21 17:30:51 User: admin  Customer selected> Chicago Green    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/21 17:31:07 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-1142301
+2025/09/21 17:31:10 User: admin  [Next Item] button programatically clicked
+
+2025/09/21 17:31:37 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/21 17:31:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/21 17:32:04 User: admin  Item selected> Hotel Property    ACPW: 10 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/21 17:32:04 User: admin  Quantity (Physical count): 2    Calc. net: 20 lbs.
+2025/09/21 17:32:08 User: admin  Cart weighed> Gross: 10 lbs.  Tare: 0 lbs.    Actual net: 10 lbs.    % Diff: 0 %
+2025/09/21 17:32:08 User: admin  [Discard Item ] button clicked> 
+2025/09/21 17:32:16 User: admin  Item selected> Guest Property    ACPW: 30 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/21 17:32:16 User: admin  Quantity (Physical count): 3    Calc. net: 90 lbs.
+2025/09/21 17:32:45 User: admin  Cart weighed> Gross: 30 lbs.  Prev. Gross: 10    Actual net: 20 lbs.    % Diff: 0 %
+2025/09/21 17:32:45 User: admin  [Next Cart] button clicked> Cart ID#-3    Cart Gross: 30 lbs.    Cart Net: 30 lbs.    BCT Printed: 970259
+
+2025/09/21 17:32:53 User: admin  Chicago Athletic Club  Cart ID#-3    BCT Printed: 970259   From <Plant> To Chicago Athletic Club
+
+2025/09/21 17:32:53 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/09/21 17:34:53 User: admin  Item selected> Guest Property    ACPW: 50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/21 17:34:53 User: admin  Quantity (Physical count): 5    Calc. net: 250 lbs.
+2025/09/21 17:34:57 User: admin  Cart weighed> Gross: 50 lbs.  Tare: 0 lbs.    Actual net: 50 lbs.    % Diff: 0 %
+2025/09/21 17:34:57 User: admin  [Discard Item ] button clicked> 
+2025/09/21 17:35:11 User: admin  Item selected> Hotel Property    ACPW: 60 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/21 17:35:11 User: admin  Quantity (Physical count): 5    Calc. net: 300 lbs.
+2025/09/21 17:35:43 User: admin  Cart weighed> Gross: 60 lbs.    Actual net: 10 lbs.    % Diff: 0 %
+2025/09/21 17:35:43 User: admin  Item Deleted: Hotel Property
+2025/09/21 17:35:11 User: admin  Item selected> Guest Property    ACPW: 50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/21 17:35:11 User: admin  Quantity (Physical count): 5    Calc. net: 300 lbs.
+2025/09/21 17:35:44 User: admin  Cart weighed> Gross: 50 lbs. Tare: 0 lbs.    Actual net: 50 lbs.    % Diff: 0 %
+2025/09/21 17:35:44 User: admin  Item Deleted: Guest Property
+
+2025/09/21 17:35:46 User: admin  Cart Packer program closed------------------------------------------------------

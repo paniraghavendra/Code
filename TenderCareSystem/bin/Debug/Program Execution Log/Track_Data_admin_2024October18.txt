@@ -1,0 +1,12 @@
+10/18/2024 8:43:40 AM  User : admin  User Login
+10/18/2024 8:43:46 AM  User : admin  Production\Delivery Manifests
+10/18/2024 8:48:34 AM  User : admin  User Login
+10/18/2024 8:48:38 AM  User : admin  Production\Delivery Manifests
+10/18/2024 9:05:36 AM  User : admin  User Login
+10/18/2024 9:05:39 AM  User : admin  Production\Delivery Manifests
+10/18/2024 9:06:38 AM  User : admin  Production\Clean Shipping
+10/18/2024 9:06:48 AM  User : admin  Production\Delivery Manifests
+10/18/2024 10:03:43 AM  User : admin  User Login
+10/18/2024 10:17:12 AM  User : admin  User Login
+10/18/2024 10:25:43 AM  User : admin  Production\Reports\Soil Receiving
+10/18/2024 10:28:22 AM  User : admin  Production\Reports\Soil Receiving

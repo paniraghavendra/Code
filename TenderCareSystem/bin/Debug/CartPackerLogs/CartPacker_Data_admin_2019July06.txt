@@ -1,0 +1,31 @@
+
+2019/07/06 11:26:31 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/07/06 11:26:48 User: admin  Customer selected> Trump    Default cost center: Rooms    Default linen stage: Circulating
+2019/07/06 11:26:58 User: admin  Cart identified> #2370  Tare: 150 lbs.  Record: CS-586831
+2019/07/06 11:27:04 User: admin  [Next Item] button programatically clicked
+2019/07/06 11:27:31 User: admin  Item selected> Duvet cover (King)    ACPW: 4.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/07/06 11:27:42 User: admin  Quantity (Physical count): 46    Calc. net: 184.0 lbs.
+2019/07/06 11:27:51 User: admin  Cart weighed> Gross: 319 lbs.  Tare: 150 lbs.    Actual net: 169 lbs.    % Diff: -8 %
+2019/07/06 11:28:19 User: admin  [Next Item ] button clicked> 
+2019/07/06 11:27:31 User: admin  Item selected> Duvet cover (King)    ACPW: 4.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/07/06 11:29:04 User: admin  Quantity (Physical count): 46    Calc. net: 184.0 lbs.
+2019/07/06 11:27:51 User: admin  Cart weighed> Gross: 319 lbs. Tare: 150 lbs.    Actual net: 169 lbs.    % Diff: -8 %
+2019/07/06 11:29:15 User: admin  Item Deleted: Duvet cover (King)
+
+2019/07/06 11:29:22 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/07/06 11:32:46 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/07/06 11:32:47 User: admin  Customer selected> Trump    Default cost center: Rooms    Default linen stage: Circulating
+2019/07/06 11:33:06 User: admin  Cart identified> #2370  Tare: 150 lbs.  Record: CS-586831
+2019/07/06 11:33:11 User: admin  [Next Item] button programatically clicked
+
+2019/07/06 12:48:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/07/06 12:48:06 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/07/06 12:48:53 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-586831
+2019/07/06 12:48:59 User: admin  [Next Item] button programatically clicked
+2019/07/06 12:49:06 User: admin  Item selected> Pillows slip (King)    ACPW: 0.36 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/07/06 12:49:22 User: admin  Cart weighed> Gross: 66 lbs.  Tare: 0 lbs.    Actual net: 66 lbs.    Quantity (Estimated): 183
+2019/07/06 12:50:04 User: admin  [Next Item ] button clicked> 
+2019/07/06 12:50:08 User: admin  Item selected> Pillow slip (Double)    ACPW: 0.28 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/07/06 12:50:25 User: admin  Cart weighed> Gross: 21 lbs.    Actual net: -45 lbs.    Quantity (Estimated): -161
+2019/07/06 12:51:08 User: admin  Item Deleted: Pillow slip (Double)

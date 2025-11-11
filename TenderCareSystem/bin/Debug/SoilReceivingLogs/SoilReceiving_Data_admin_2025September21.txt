@@ -1,0 +1,98 @@
+
+2025/09/21 02:04:32 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/21 02:06:00 User: admin  Customer selected> 21C Museum Hotel
+2025/09/21 02:06:00 User: admin  Cost center selected> Rooms
+2025/09/21 02:06:00 User: admin  Cart identified> #1829    Tare: 153 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237665
+     Pick-up date: 09/21/2025
+     Weightmaster: admin
+     Driver: Richard Spielman
+     Truck: 10
+2025/09/21 02:06:00 User: admin  [Next Item ] button clicked>
+2025/09/21 02:06:00 User: admin  Customer selected> 21C Museum Hotel
+2025/09/21 02:06:00 User: admin  Cost center selected> Rooms
+2025/09/21 02:06:00 User: admin  Cart identified> #3821    Tare: 124 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237665
+     Pick-up date: 09/21/2025
+     Weightmaster: admin
+     Driver: Richard Spielman
+     Truck: 10
+2025/09/21 02:06:33 User: admin  [Next Item ] button clicked>
+2025/09/21 02:06:00 User: admin  Customer selected> 21C Museum Hotel
+2025/09/21 02:06:00 User: admin  Cost center selected> Rooms
+2025/09/21 02:06:00 User: admin  Cart identified> #3824    Tare: 123 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237665
+     Pick-up date: 09/21/2025
+     Weightmaster: admin
+     Driver: Richard Spielman
+     Truck: 10
+2025/09/21 02:07:19 User: admin  [Next Item ] button clicked>
+
+2025/09/21 02:13:34 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/09/21 02:28:58 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/21 02:30:18 User: admin  Customer selected> AC Chicago Hotel
+2025/09/21 02:30:18 User: admin  Cost center selected> Rooms
+2025/09/21 02:30:18 User: admin  Cart identified> #1829    Tare: 153 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237666
+     Pick-up date: 09/21/2025
+     Weightmaster: Rolando Jiminez
+     Driver: Beth Spielman
+     Truck: 20
+2025/09/21 02:30:18 User: admin  [Next Item ] button clicked>
+2025/09/21 02:30:18 User: admin  Customer selected> AC Chicago Hotel
+2025/09/21 02:30:18 User: admin  Cost center selected> Rooms
+2025/09/21 02:30:18 User: admin  Cart identified> #3821    Tare: 124 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237666
+     Pick-up date: 09/21/2025
+     Weightmaster: Rolando Jiminez
+     Driver: Beth Spielman
+     Truck: 20
+2025/09/21 02:31:13 User: admin  [Next Item ] button clicked>
+2025/09/21 02:30:18 User: admin  Customer selected> AC Chicago Hotel
+2025/09/21 02:30:18 User: admin  Cost center selected> Rooms
+2025/09/21 02:30:18 User: admin  Cart identified> #3823    Tare: 122 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237666
+     Pick-up date: 09/21/2025
+     Weightmaster: Rolando Jiminez
+     Driver: Beth Spielman
+     Truck: 20
+2025/09/21 02:33:04 User: admin  [Next Item ] button clicked>
+2025/09/21 02:30:18 User: admin  Customer selected> AC Chicago Hotel
+2025/09/21 02:30:18 User: admin  Cost center selected> Rooms
+2025/09/21 02:30:18 User: admin  Cart identified> #3820    Tare: 124 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237666
+     Pick-up date: 09/21/2025
+     Weightmaster: Rolando Jiminez
+     Driver: Beth Spielman
+     Truck: 20
+2025/09/21 02:34:25 User: admin  [Next Item ] button clicked>
+
+2025/09/21 15:11:27 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/21 15:12:52 User: admin  Customer selected> EcoBrite
+2025/09/21 15:12:52 User: admin  Cost center selected> Rooms
+2025/09/21 15:12:52 User: admin  Cart identified> #1829    Tare: 153 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237666
+     Pick-up date: 09/21/2025
+     Weightmaster: Alejandro Guevara
+     Driver: Beth Spielman
+     Truck: 30
+2025/09/21 15:12:52 User: admin  [Next Item ] button clicked>
+2025/09/21 15:12:52 User: admin  Customer selected> EcoBrite
+2025/09/21 15:12:52 User: admin  Cost center selected> Rooms
+2025/09/21 15:12:52 User: admin  Cart identified> #3821    Tare: 124 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237666
+     Pick-up date: 09/21/2025
+     Weightmaster: Alejandro Guevara
+     Driver: Beth Spielman
+     Truck: 30
+2025/09/21 15:13:36 User: admin  [Next Item ] button clicked>

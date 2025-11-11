@@ -1,0 +1,27 @@
+11/9/2019 9:33:54 AM  User : admin  User Login
+11/9/2019 9:34:22 AM  User : admin  Production\Clean Shipping
+11/9/2019 9:48:00 AM  User : admin  User Login
+11/9/2019 9:48:04 AM  User : admin  Exit
+11/9/2019 10:26:02 AM  User : admin  User Login
+11/9/2019 10:26:06 AM  User : admin  Production\Cart Packer
+11/9/2019 11:03:31 AM  User : admin  User Login
+11/9/2019 11:03:38 AM  User : admin  Production\Clean Shipping
+11/9/2019 11:03:49 AM  User : admin  Production\Cart Packer
+11/9/2019 11:07:03 AM  User : admin  Production\Clean Shipping
+11/9/2019 11:22:49 AM  User : admin  Production\Clean Shipping
+11/9/2019 11:23:31 AM  User : admin  Production\Clean Shipping
+11/9/2019 11:25:37 AM  User : admin  Production\Clean Shipping
+11/9/2019 11:35:22 AM  User : admin  Exit
+11/9/2019 1:08:10 PM  User : admin  User Login
+11/9/2019 1:08:14 PM  User : admin  Production\Clean Shipping
+11/9/2019 1:08:39 PM  User : admin  Production\Clean Shipping
+11/9/2019 1:10:20 PM  User : admin  Production\Clean Shipping
+11/9/2019 1:11:09 PM  User : admin  Production\Clean Shipping
+11/9/2019 1:18:51 PM  User : admin  User Login
+11/9/2019 1:18:54 PM  User : admin  Production\Clean Shipping
+11/9/2019 1:19:20 PM  User : admin  Production\Delivery Manifests
+11/9/2019 1:19:36 PM  User : admin  Production\Delivery Manifests
+11/9/2019 1:21:39 PM  User : admin  Production\Cart Packer
+11/9/2019 1:22:03 PM  User : admin  Customers\Editor
+11/9/2019 1:27:11 PM  User : admin  User Login
+11/9/2019 1:35:09 PM  User : admin  Exit

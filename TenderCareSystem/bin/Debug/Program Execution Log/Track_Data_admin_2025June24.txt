@@ -1,0 +1,18 @@
+6/24/2025 1:35:15 AM  User : admin  User Login
+6/24/2025 1:35:41 AM  User : admin  Production\Delivery Manifests
+6/24/2025 4:20:18 PM  User : admin  User Login
+6/24/2025 4:31:08 PM  User : admin  Production\Delivery Manifests
+6/24/2025 4:57:18 PM  User : admin  LogOut
+6/24/2025 5:32:50 PM  User : admin  User Login
+6/24/2025 5:32:55 PM  User : admin  Production\Delivery Manifests
+6/24/2025 5:57:59 PM  User : admin  Production\Clean Shipping
+6/24/2025 6:09:59 PM  User : admin  Production\Cart Packer
+6/24/2025 6:18:43 PM  User : admin  Production\Cart Packer
+6/24/2025 6:26:56 PM  User : admin  User Login
+6/24/2025 6:27:59 PM  User : admin  Billing\Ancillary Charges Editor
+6/24/2025 6:28:18 PM  User : admin  Billing\Ancillary Charges Applier
+6/24/2025 6:28:51 PM  User : admin  Customers\Cost Centers
+6/24/2025 6:28:57 PM  User : admin  Customers\Editor
+6/24/2025 7:02:56 PM  User : admin  LogOut
+6/24/2025 9:50:42 PM  User : admin  User Login
+6/24/2025 9:50:50 PM  User : admin  Production\Delivery Manifests

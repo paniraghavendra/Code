@@ -1,0 +1,66 @@
+10/11/2023 12:04:59  User : admin  User Login
+10/11/2023 12:09:04  User : admin  System\Users
+10/11/2023 12:09:50  User : admin  System\Customer Users
+10/11/2023 12:10:47  User : admin  System\Settings
+10/11/2023 12:11:32  User : admin  System\Logs\Email Log
+10/11/2023 12:12:20  User : admin  System\Logs\Event Log
+10/11/2023 12:12:47  User : admin  System\Logs\Error Log
+10/11/2023 12:13:13  User : admin  System\Logs\Pickup Email Log
+10/11/2023 12:13:59  User : admin  Carts\Editor
+10/11/2023 12:16:32  User : admin  Carts\Maintenance
+10/11/2023 12:16:50  User : admin  Carts\Size
+10/11/2023 12:17:11  User : admin  Carts\Cart Colors Editor
+10/11/2023 12:18:10  User : admin  Carts\Reports\Cart Tracking
+10/11/2023 12:21:36  User : admin  CartsCart Audit Log
+10/11/2023 12:24:24  User : admin  Customers\Cost Centers
+10/11/2023 12:24:47  User : admin  Customers\Editor
+10/11/2023 12:26:48  User : admin  Service Requests\Service Requests
+10/11/2023 12:27:34  User : admin  Linen Items\Editor
+10/11/2023 12:28:54  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+10/11/2023 12:29:51  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+10/11/2023 12:31:57  User : admin  Linen Items\Data Change Tracking
+10/11/2023 12:44:20  User : admin  Linen Items\Initial Scan
+10/11/2023 12:45:14  User : admin  Linen Items\Linen Item Categories
+10/11/2023 12:45:47  User : admin  Linen Items\New Linen &Inventory On Hand
+10/11/2023 13:06:59  User : admin  LogOut
+10/11/2023 14:02:39  User : admin  User Login
+10/11/2023 14:02:55  User : admin  Linen Items\Reports\% Avg. Representation
+10/11/2023 14:09:56  User : admin  Linen Items\Tracked Items Editor
+10/11/2023 14:11:33  User : admin  Production\Cart Packer
+10/11/2023 14:12:29  User : admin  Production\Clean Shipping
+10/11/2023 14:13:33  User : admin  Production\Delivery Manifests
+10/11/2023 14:15:22  User : admin  Production\Reports\Clean Shipping
+10/11/2023 14:16:52  User : admin  Production\Reports\Discards Report - Abused
+10/11/2023 14:28:27  User : admin  Production\Soil Receiving\Carts
+10/11/2023 14:29:17  User : admin  Production\Soil Receiving\Tracked Items
+10/11/2023 14:30:32  User : admin  Production\&Inspection
+10/11/2023 14:32:31  User : admin  Invoicing\Ancillary Charges Editor
+10/11/2023 14:32:57  User : admin  Invoicing\Ancillary Charges Applier
+10/11/2023 14:34:34  User : admin  Plant Efficiency\Supplies\Editor
+10/11/2023 14:35:06  User : admin  Plant Efficiency\Supplies\Inventory Level
+10/11/2023 14:35:41  User : admin  Plant Efficiency\Utilities\Editor
+10/11/2023 14:36:05  User : admin  Plant Efficiency\Utilities\Meter Readings
+10/11/2023 14:36:42  User : admin  Plant Efficiency\Labor\Daily Values
+10/11/2023 14:37:06  User : admin  Plant Efficiency\Parking Lot
+10/11/2023 14:37:35  User : admin  Plant Maintenance\Assets
+10/11/2023 14:38:57  User : admin  Plant Maintenance\Vendor
+10/11/2023 14:39:37  User : admin  Plant Maintenance\Asset Group
+10/11/2023 14:39:58  User : admin  Plant Maintenance\Category
+10/11/2023 14:40:17  User : admin  Plant Maintenance\Type
+10/11/2023 14:40:34  User : admin  Plant Maintenance\Subassembly
+10/11/2023 14:40:51  User : admin  Plant Maintenance\Designation
+10/11/2023 14:41:12  User : admin  Help\About
+10/11/2023 14:41:42  User : admin  Help\Diagnostics\Serial Communications
+10/11/2023 15:03:09  User : admin  LogOut
+10/11/2023 18:03:23  User : admin  User Login
+10/11/2023 18:24:23  User : admin  LogOut
+10/11/2023 18:24:35  User : admin  User Login
+10/11/2023 18:24:40  User : admin  System\Logs\Email Log
+10/11/2023 18:24:55  User : admin  Production\Reports\Clean Shipping
+10/11/2023 18:27:03  User : admin  Customers\Cost Centers
+10/11/2023 18:28:46  User : admin  System\Settings
+10/11/2023 18:50:05  User : admin  LogOut
+10/11/2023 22:49:58  User : admin  User Login
+10/11/2023 22:50:06  User : admin  Production\Delivery Manifests
+10/11/2023 22:51:01  User : admin  Production\Cart Packer
+10/11/2023 23:12:28  User : admin  LogOut

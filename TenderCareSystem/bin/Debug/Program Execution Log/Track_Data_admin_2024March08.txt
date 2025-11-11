@@ -1,0 +1,46 @@
+03/08/2024 04:31:29  User : admin  User Login
+03/08/2024 04:31:32  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 04:57:59  User : admin  LogOut
+03/08/2024 05:03:57  User : admin  User Login
+03/08/2024 05:04:03  User : admin  Production\Reports\Production by Linen Item Category
+03/08/2024 05:20:59  User : admin  User Login
+03/08/2024 05:21:04  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 05:47:29  User : admin  LogOut
+03/08/2024 05:49:24  User : admin  User Login
+03/08/2024 05:49:28  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 06:15:54  User : admin  LogOut
+03/08/2024 07:18:15  User : admin  User Login
+03/08/2024 07:18:22  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 07:29:06  User : admin  User Login
+03/08/2024 07:29:18  User : admin  Production\Reports\Production by Linen Item Category
+03/08/2024 07:42:50  User : admin  User Login
+03/08/2024 07:42:57  User : admin  Production\Reports\Production by Linen Item Category
+03/08/2024 07:45:26  User : admin  Production\Reports\Clean Shipping
+03/08/2024 07:49:00  User : admin  Production\Reports\Production by Linen Item Category
+03/08/2024 07:58:49  User : admin  User Login
+03/08/2024 07:58:56  User : admin  Production\Reports\Production by Linen Item Category
+03/08/2024 08:03:14  User : admin  User Login
+03/08/2024 08:06:14  User : admin  Production\Reports\Production by Linen Item Category
+03/08/2024 08:09:06  User : admin  Production\Reports\Clean Shipping
+03/08/2024 08:10:48  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 08:14:14  User : admin  User Login
+03/08/2024 08:14:18  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 08:27:51  User : admin  User Login
+03/08/2024 08:27:56  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 09:02:34  User : admin  User Login
+03/08/2024 09:02:39  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 09:05:40  User : admin  User Login
+03/08/2024 09:05:44  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 09:59:16  User : admin  User Login
+03/08/2024 09:59:19  User : admin  Production\Cart Packer
+03/08/2024 10:00:20  User : admin  Production\Clean Shipping
+03/08/2024 13:51:20  User : admin  User Login
+03/08/2024 14:24:00  User : admin  User Login
+03/08/2024 14:24:06  User : admin  Hanger Bar\Hanger Bar
+03/08/2024 14:48:12  User : admin  Labor Projection Report\Reports\Labor Projection Report
+03/08/2024 14:50:41  User : admin  Labor Projection Report\Reports\Labor Projection Report
+03/08/2024 14:57:40  User : admin  Production\Cart Packer
+03/08/2024 15:07:55  User : admin  Production\Soil Receiving\Carts
+03/08/2024 15:11:39  User : admin  Production\Cart Packer
+03/08/2024 15:13:15  User : admin  Production\Cart Packer
+03/08/2024 15:35:53  User : admin  Production\Reports\Clean Shipping

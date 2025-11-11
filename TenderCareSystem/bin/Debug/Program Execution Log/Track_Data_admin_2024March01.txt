@@ -1,0 +1,20 @@
+03/01/2024 09:58:07  User : admin  User Login
+03/01/2024 10:24:07  User : admin  LogOut
+03/01/2024 10:49:56  User : admin  User Login
+03/01/2024 10:51:26  User : admin  Production\Delivery Manifests
+03/01/2024 11:17:26  User : admin  LogOut
+03/01/2024 11:46:30  User : admin  User Login
+03/01/2024 11:46:34  User : admin  Production\Delivery Manifests
+03/01/2024 11:58:28  User : admin  Production\Delivery Manifests
+03/01/2024 12:01:44  User : admin  Email Settings\Email Settings
+03/01/2024 12:01:52  User : admin  System\Settings
+03/01/2024 12:02:19  User : admin  Production\Delivery Manifests
+03/01/2024 12:10:09  User : admin  User Login
+03/01/2024 12:10:15  User : admin  Production\Delivery Manifests
+03/01/2024 12:36:39  User : admin  LogOut
+03/01/2024 16:12:13  User : admin  User Login
+03/01/2024 16:12:27  User : admin  Production\Reports\Clean Shipping
+03/01/2024 16:13:42  User : admin  Production\Reports\Production by Linen Item Category
+03/01/2024 16:15:37  User : admin  Hanger Bar\Hanger Bar
+03/01/2024 16:20:09  User : admin  Production\Reports\Clean Shipping
+03/01/2024 16:21:46  User : admin  Production\Reports\Production by Linen Item Category

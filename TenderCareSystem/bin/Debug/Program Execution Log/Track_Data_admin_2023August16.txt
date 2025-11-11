@@ -1,0 +1,15 @@
+08/16/2023 10:04:14  User : admin  User Login
+08/16/2023 10:04:20  User : admin  Production\Soil Receiving\Carts
+08/16/2023 11:25:09  User : admin  User Login
+08/16/2023 11:25:35  User : admin  Production\Soil Receiving\Carts
+08/16/2023 11:46:58  User : admin  User Login
+08/16/2023 11:47:09  User : admin  Production\Soil Receiving\Carts
+08/16/2023 12:04:36  User : admin  User Login
+08/16/2023 12:04:41  User : admin  Production\Soil Receiving\Carts
+08/16/2023 12:52:05  User : admin  LogOut
+08/16/2023 15:26:22  User : admin  User Login
+08/16/2023 15:26:29  User : admin  Production\Soil Receiving\Carts
+08/16/2023 18:55:20  User : admin  User Login
+08/16/2023 18:57:40  User : admin  Production\Soil Receiving\Carts
+08/16/2023 20:00:43  User : admin  User Login
+08/16/2023 20:00:53  User : admin  Production\Soil Receiving\Carts

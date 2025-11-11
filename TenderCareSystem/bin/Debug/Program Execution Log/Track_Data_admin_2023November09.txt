@@ -1,0 +1,10 @@
+11/09/2023 11:44:14  User : admin  User Login
+11/09/2023 11:44:31  User : admin  Carts\Direct Transfer
+11/09/2023 12:20:53  User : admin  User Login
+11/09/2023 12:20:59  User : admin  Production\Soil Receiving\Carts
+11/09/2023 12:42:23  User : admin  LogOut
+11/09/2023 13:14:25  User : admin  User Login
+11/09/2023 13:14:35  User : admin  Production\Soil Receiving\Carts
+11/09/2023 13:28:57  User : admin  User Login
+11/09/2023 16:52:57  User : admin  User Login
+11/09/2023 16:53:19  User : admin  Labor Projection Report\Reports\Labor Projection Report

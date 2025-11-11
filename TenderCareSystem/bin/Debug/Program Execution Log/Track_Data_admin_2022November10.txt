@@ -1,0 +1,29 @@
+11/10/2022 00:11:58  User : admin  User Login
+11/10/2022 00:12:01  User : admin  Customers\Editor
+11/10/2022 00:15:56  User : admin  User Login
+11/10/2022 00:16:04  User : admin  Carts\Reports\Cart Tracking
+11/10/2022 00:27:09  User : admin  User Login
+11/10/2022 00:27:12  User : admin  Production\Reports\Soil Receiving
+11/10/2022 00:29:58  User : admin  Production\Reports\Clean Shipping
+11/10/2022 00:34:56  User : admin  User Login
+11/10/2022 00:35:00  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+11/10/2022 00:39:50  User : admin  User Login
+11/10/2022 00:39:53  User : admin  Production\Delivery Manifests
+11/10/2022 00:42:45  User : admin  User Login
+11/10/2022 00:42:50  User : admin  Carts\Reports\Cart Tracking
+11/10/2022 00:43:24  User : admin  Production\Reports\Clean Shipping
+11/10/2022 00:44:29  User : admin  Production\Reports\Soil Receiving
+11/10/2022 00:45:32  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+11/10/2022 00:46:00  User : admin  Production\Delivery Manifests
+11/10/2022 16:57:23  User : admin  User Login
+11/10/2022 17:00:38  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+11/10/2022 17:29:01  User : admin  User Login
+11/10/2022 17:29:10  User : admin  Carts\Reports\Cart Tracking
+11/10/2022 17:30:05  User : admin  Customers\Editor
+11/10/2022 17:30:19  User : admin  Carts\Reports\Cart Tracking
+11/10/2022 17:46:13  User : admin  User Login
+11/10/2022 17:46:16  User : admin  Customers\Editor
+11/10/2022 20:52:34  User : admin  User Login
+11/10/2022 20:52:40  User : admin  Customers\Editor
+11/10/2022 21:05:43  User : admin  User Login
+11/10/2022 21:05:47  User : admin  Customers\Editor

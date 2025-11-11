@@ -1,0 +1,76 @@
+
+2023/04/10 12:12:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/10 12:13:04 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/10 12:13:04 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2023/04/10 12:13:08 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/04/10 12:13:08 User: admin  [Next Cart] button clicked> Cart ID#-3    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 676313
+
+2023/04/10 12:13:17 User: admin  Test Customer 1  Cart ID#-3    BCT Printed: 676313   From <Plant> To Test Customer 1
+
+2023/04/10 12:13:17 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/04/10 12:14:38 User: admin  Customer selected> Test Customer 1
+2023/04/10 12:14:38 User: admin  Cost center selected> Rooms
+2023/04/10 12:14:38 User: admin  Cart identified> #2321  Tare: 138 lbs.  Record: CS-848356
+2023/04/10 12:14:38 User: admin  [Next Item] button programatically clicked
+2023/04/10 12:14:53 User: admin  Item selected> Hotel Property    ACPW: 140 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/10 12:14:53 User: admin  Quantity (Physical count): 3    Calc. net: 420 lbs.
+2023/04/10 12:15:28 User: admin  Cart weighed> Gross: 140 lbs. Tare: 138 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/04/10 12:15:28 User: admin  Item Deleted: Hotel Property
+2023/04/10 12:15:35 User: admin  Item selected> Hotel Property    ACPW: 140 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/10 12:15:35 User: admin  Quantity (Physical count): 3    Calc. net: 420 lbs.
+2023/04/10 12:16:33 User: admin  Cart weighed> Gross: 140 lbs. Tare: 138 lbs.    Actual net: 140 lbs.    % Diff: 0 %
+2023/04/10 12:16:33 User: admin  Item Deleted: Hotel Property
+2023/04/10 12:46:59 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/10 12:46:59 User: admin  Quantity (Physical count): 10    Calc. net: 10.0 lbs.
+2023/04/10 12:47:05 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/04/10 12:47:05 User: admin  Item Deleted: Bath towel (Test)
+2023/04/10 12:47:19 User: admin  Item selected> Hotel Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/10 12:47:21 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2023/04/10 12:47:09 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/04/10 12:47:34 User: admin  [Next Cart] button clicked> Cart ID#-4    Cart Gross: 2 lbs.    Cart Net: 2 lbs.    BCT Printed: 676314
+
+2023/04/10 12:47:42 User: admin  Test Customer 1  Cart ID#-4    BCT Printed: 676314   From <Plant> To Test Customer 1
+
+2023/04/10 12:47:42 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/04/10 15:19:23 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/10 17:10:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/04/10 17:14:31 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/10 17:25:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/10 17:25:58 User: admin  Item selected> Hotel Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/10 17:26:00 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2023/04/10 17:26:09 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/04/10 17:26:15 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 2 lbs.    Cart Net: 2 lbs.    BCT Printed: 676315
+
+2023/04/10 17:26:23 User: admin  Hyatt Regency Chicago West Tower  Cart ID#-1    BCT Printed: 676315   From <Plant> To Hyatt Regency Chicago West Tower
+
+2023/04/10 17:26:23 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency Chicago West Tower~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/04/10 17:26:54 User: admin  Item selected> Hotel Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/10 17:26:56 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2023/04/10 17:27:09 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/04/10 17:27:09 User: admin  Item Deleted: Hotel Property
+
+2023/04/10 17:27:10 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/10 17:27:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/10 17:31:19 User: admin  Item selected> Hotel Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/10 17:32:19 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2023/04/10 17:32:23 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/04/10 17:33:37 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 2 lbs.    Cart Net: 2 lbs.    BCT Printed: 676316
+
+2023/04/10 17:35:58 User: admin  Hyatt Regency Chicago West Tower  Cart ID#-2    BCT Printed: 676316   From <Plant> To Hyatt Regency Chicago West Tower
+
+2023/04/10 17:35:58 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency Chicago West Tower~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/04/10 17:36:13 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/10 17:36:17 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2023/04/10 17:36:20 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/04/10 17:36:47 User: admin  [Next Cart] button clicked> Cart ID#-3    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 676317
+
+2023/04/10 17:54:26 User: admin  Hyatt Regency Chicago West Tower  Cart ID#-3    BCT Printed: 676317   From <Plant> To Hyatt Regency Chicago West Tower
+
+2023/04/10 17:54:26 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency Chicago West Tower~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/04/10 17:54:27 User: admin  Cart Packer program closed------------------------------------------------------

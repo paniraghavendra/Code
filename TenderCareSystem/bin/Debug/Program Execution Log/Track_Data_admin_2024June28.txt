@@ -1,0 +1,40 @@
+06/28/2024 10:54:31  User : admin  User Login
+06/28/2024 10:54:41  User : admin  Service Requests\Service Requests
+06/28/2024 11:21:01  User : admin  LogOut
+06/28/2024 11:36:52  User : admin  User Login
+06/28/2024 11:37:00  User : admin  Customers\Editor
+06/28/2024 13:50:44  User : admin  User Login
+06/28/2024 13:50:51  User : admin  Service Requests\Service Requests
+06/28/2024 14:25:47  User : admin  User Login
+06/28/2024 14:26:08  User : admin  Service Requests\Service Requests
+06/28/2024 14:41:19  User : admin  User Login
+06/28/2024 14:41:23  User : admin  Service Requests\Service Requests
+06/28/2024 14:52:51  User : admin  User Login
+06/28/2024 14:52:54  User : admin  Service Requests\Service Requests
+06/28/2024 15:00:07  User : admin  User Login
+06/28/2024 15:00:12  User : admin  Service Requests\Service Requests
+06/28/2024 15:19:41  User : admin  User Login
+06/28/2024 15:19:45  User : admin  Service Requests\Service Requests
+06/28/2024 15:59:08  User : admin  User Login
+06/28/2024 15:59:19  User : admin  Contracted Linen Items Report\Reports\Contracted Linen Items Report
+06/28/2024 16:00:33  User : admin  Customers\Editor
+06/28/2024 16:08:16  User : admin  Customers\Editor
+06/28/2024 16:10:35  User : admin  Service Requests\Service Requests
+06/28/2024 16:36:38  User : admin  LogOut
+06/28/2024 19:10:33  User : admin  User Login
+06/28/2024 19:10:40  User : admin  Service Requests\Service Requests
+06/28/2024 19:37:03  User : admin  LogOut
+06/28/2024 19:42:01  User : admin  User Login
+06/28/2024 19:42:05  User : admin  Service Requests\Service Requests
+06/28/2024 19:53:46  User : admin  User Login
+06/28/2024 19:53:52  User : admin  Service Requests\Service Requests
+06/28/2024 20:13:24  User : admin  User Login
+06/28/2024 20:13:28  User : admin  Service Requests\Service Requests
+06/28/2024 20:20:53  User : admin  User Login
+06/28/2024 20:20:56  User : admin  Service Requests\Service Requests
+06/28/2024 20:39:13  User : admin  User Login
+06/28/2024 20:39:16  User : admin  Service Requests\Service Requests
+06/28/2024 20:46:39  User : admin  User Login
+06/28/2024 20:46:41  User : admin  Service Requests\Service Requests
+06/28/2024 20:47:32  User : admin  User Login
+06/28/2024 20:47:37  User : admin  Service Requests\Service Requests

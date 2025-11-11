@@ -1,0 +1,132 @@
+
+2025/09/15 18:05:35 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/15 18:06:39 User: admin  Item selected> Guest Property    ACPW: 6 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:06:39 User: admin  Quantity (Physical count): 2    Calc. net: 12 lbs.
+2025/09/15 18:06:45 User: admin  Cart weighed> Gross: 6 lbs.  Tare: 0 lbs.    Actual net: 6 lbs.    % Diff: 0 %
+2025/09/15 18:06:45 User: admin  [Next Item ] button clicked> 
+2025/09/15 18:10:34 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 6 lbs.    Cart Net: 6 lbs.    BCT Printed: 970242
+
+2025/09/15 18:11:01 User: admin  Langham  Cart ID#-2    BCT Printed: 970242   From <Plant> To Langham
+
+2025/09/15 18:11:01 User: admin  Cart Packer program continued~~~~~~Customer: Langham~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/09/15 18:12:12 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:12:12 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/15 18:13:27 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 18:13:27 User: admin  Item Deleted: Guest Property
+2025/09/15 18:13:45 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:13:45 User: admin  Quantity (Physical count): 1    Calc. net: 4 lbs.
+2025/09/15 18:13:51 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 18:13:51 User: admin  Item Deleted: Guest Property
+2025/09/15 18:14:22 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:14:22 User: admin  Quantity (Physical count): 2    Calc. net: 8 lbs.
+2025/09/15 18:14:31 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 18:14:31 User: admin  Item Deleted: Guest Property
+2025/09/15 18:14:53 User: admin  Item selected> Guest Property    ACPW: 6 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:14:53 User: admin  Quantity (Physical count): 2    Calc. net: 12 lbs.
+2025/09/15 18:14:57 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 18:14:57 User: admin  Item Deleted: Guest Property
+2025/09/15 18:15:13 User: admin  Item selected> Guest Property    ACPW: 6 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:15:13 User: admin  Quantity (Physical count): 2    Calc. net: 12 lbs.
+2025/09/15 18:15:25 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 18:15:25 User: admin  Item Deleted: Guest Property
+2025/09/15 18:15:45 User: admin  Item selected> Guest Property    ACPW: 7 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:15:45 User: admin  Quantity (Physical count): 5    Calc. net: 35 lbs.
+2025/09/15 18:15:51 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 18:15:51 User: admin  Item Deleted: Guest Property
+
+2025/09/15 18:15:53 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/15 18:15:58 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/15 18:16:25 User: admin  Item selected> Guest Property    ACPW: 6 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:16:25 User: admin  Quantity (Physical count): 2    Calc. net: 12 lbs.
+2025/09/15 18:16:39 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 18:16:39 User: admin  Item Deleted: Guest Property
+
+2025/09/15 18:16:42 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/15 18:18:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/09/15 18:28:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/15 18:29:30 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:32:21 User: admin  Quantity (Physical count): 2    Calc. net: 8 lbs.
+2025/09/15 18:35:44 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 18:35:44 User: admin  Item Deleted: Guest Property
+2025/09/15 18:36:19 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 18:37:12 User: admin  Quantity (Physical count): 2    Calc. net: 8 lbs.
+2025/09/15 18:47:10 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 18:47:10 User: admin  Item Deleted: Guest Property
+
+2025/09/15 18:47:13 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/15 19:39:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/15 19:40:05 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 19:40:05 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/15 19:46:50 User: admin  Cart weighed> Gross: 2 lbs. Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/09/15 19:46:50 User: admin  Item Deleted: Guest Property
+2025/09/15 19:47:46 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 19:47:46 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/15 19:53:32 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 19:53:32 User: admin  Item Deleted: Guest Property
+2025/09/15 19:54:05 User: admin   Cart #-3 cancelled
+
+2025/09/15 19:54:25 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/15 19:54:29 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/15 19:56:07 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 19:56:58 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/15 19:58:55 User: admin  Cart weighed> Gross: 2 lbs. Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/09/15 19:58:55 User: admin  Item Deleted: Guest Property
+
+2025/09/15 19:58:59 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/15 19:59:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/15 19:59:56 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 20:00:16 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/15 20:04:22 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 20:04:22 User: admin  Item Deleted: Guest Property
+2025/09/15 20:05:30 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 20:05:30 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/15 20:07:35 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/09/15 20:07:35 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 2 lbs.    Cart Net: 2 lbs.    BCT Printed: 970243
+
+2025/09/15 20:07:59 User: admin  Chicago Athletic Club  Cart ID#-1    BCT Printed: 970243   From <Plant> To Chicago Athletic Club
+
+2025/09/15 20:07:59 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/09/15 20:12:55 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 20:12:55 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/15 20:13:31 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/09/15 20:13:31 User: admin  Item Deleted: Guest Property
+
+2025/09/15 20:25:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/09/15 20:26:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/15 20:27:08 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 20:27:08 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/15 20:27:32 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/09/15 20:27:32 User: admin  [Discard Item ] button clicked> 
+2025/09/15 20:27:49 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 20:27:49 User: admin  Quantity (Physical count): 2    Calc. net: 8 lbs.
+2025/09/15 20:49:00 User: admin  Cart weighed> Gross: 4 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2025/09/15 20:49:00 User: admin  Item Deleted: Guest Property
+2025/09/15 20:27:49 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 20:27:49 User: admin  Quantity (Physical count): 1    Calc. net: 8 lbs.
+2025/09/15 20:49:02 User: admin  Cart weighed> Gross: 2 lbs. Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/09/15 20:49:02 User: admin  Item Deleted: Guest Property
+
+2025/09/15 20:49:03 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/15 20:49:08 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/15 20:49:45 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 20:49:45 User: admin  Quantity (Physical count): 2    Calc. net: 8 lbs.
+2025/09/15 20:50:00 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2025/09/15 20:50:00 User: admin  [Discard Item ] button clicked> 
+2025/09/15 20:50:30 User: admin  Item selected> Guest Property    ACPW: 6 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 20:50:30 User: admin  Quantity (Physical count): 1    Calc. net: 6 lbs.
+2025/09/15 20:51:17 User: admin  Cart weighed> Gross: 6 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/09/15 20:51:17 User: admin  Item Deleted: Guest Property
+2025/09/15 20:50:30 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/15 20:50:30 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2025/09/15 20:51:19 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2025/09/15 20:51:19 User: admin  Item Deleted: Guest Property
+
+2025/09/15 20:51:20 User: admin  Cart Packer program closed------------------------------------------------------

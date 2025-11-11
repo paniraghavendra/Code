@@ -1,0 +1,34 @@
+06/21/2024 07:16:36  User : admin  User Login
+06/21/2024 08:53:18  User : admin  User Login
+06/21/2024 08:53:26  User : admin  Production\Cart Packer
+06/21/2024 08:58:43  User : admin  Production\Soil Receiving\Carts
+06/21/2024 09:13:14  User : admin  User Login
+06/21/2024 09:13:20  User : admin  Hanger Bar History \Hanger Bar History 
+06/21/2024 09:15:11  User : admin  User Login
+06/21/2024 09:16:45  User : admin  Cart Error Logs\Cart Error Logs
+06/21/2024 09:18:06  User : admin  User Login
+06/21/2024 09:18:10  User : admin  Cart Error Logs\Cart Error Logs
+06/21/2024 09:20:23  User : admin  User Login
+06/21/2024 09:20:28  User : admin  Cart Error Logs\Cart Error Logs
+06/21/2024 09:21:54  User : admin  User Login
+06/21/2024 09:22:00  User : admin  Cart Error Logs\Cart Error Logs
+06/21/2024 10:03:08  User : admin  User Login
+06/21/2024 10:03:13  User : admin  Production\Soil Receiving\Carts
+06/21/2024 10:29:38  User : admin  LogOut
+06/21/2024 10:52:24  User : admin  User Login
+06/21/2024 10:52:44  User : admin  Production\Delivery Manifests
+06/21/2024 13:09:17  User : admin  User Login
+06/21/2024 13:09:21  User : admin  Production\Soil Receiving\Carts
+06/21/2024 13:12:48  User : admin  Production\Soil Receiving\Carts
+06/21/2024 13:19:09  User : admin  User Login
+06/21/2024 13:19:14  User : admin  Production\Soil Receiving\Carts
+06/21/2024 16:18:30  User : admin  User Login
+06/21/2024 16:19:12  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+06/21/2024 16:23:20  User : admin  Carts && Hanger Bars\Editor
+06/21/2024 16:27:37  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+06/21/2024 16:29:15  User : admin  Hanger Bar History \Hanger Bar History 
+06/21/2024 16:30:58  User : admin  Production\Delivery Manifests
+06/21/2024 16:31:57  User : admin  Production\Cart Packer
+06/21/2024 16:33:08  User : admin  Production\Soil Receiving\Carts
+06/21/2024 16:34:23  User : admin  Cart Error Logs\Cart Error Logs
+06/21/2024 17:00:30  User : admin  LogOut

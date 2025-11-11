@@ -1,0 +1,19 @@
+07/14/2023 11:12:41  User : admin  User Login
+07/14/2023 11:13:06  User : admin  User Login
+07/14/2023 11:14:48  User : admin  Production\Delivery Manifests
+07/14/2023 11:17:38  User : admin  Production\Soil Receiving\Carts
+07/14/2023 11:21:13  User : admin  Carts\Editor
+07/14/2023 18:59:22  User : admin  User Login
+07/14/2023 18:59:35  User : admin  Production\Delivery Manifests
+07/14/2023 19:20:52  User : admin  LogOut
+07/14/2023 19:22:06  User : admin  User Login
+07/14/2023 19:39:26  User : admin  Production\Delivery Manifests
+07/14/2023 19:59:04  User : admin  User Login
+07/14/2023 20:20:04  User : admin  LogOut
+07/14/2023 20:45:25  User : admin  User Login
+07/14/2023 22:11:04  User : admin  User Login
+07/14/2023 22:11:25  User : admin  Production\Delivery Manifests
+07/14/2023 22:30:40  User : admin  User Login
+07/14/2023 22:30:54  User : admin  Production\Delivery Manifests
+07/14/2023 22:33:14  User : admin  User Login
+07/14/2023 22:33:25  User : admin  Production\Delivery Manifests

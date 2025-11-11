@@ -1,0 +1,31 @@
+2023/12/15 09:50:10 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 774308  From <Plant> To Pending Manifest for JW Marriott
+2023/12/15 11:52:45 User: admin  The Gwen Hotel  Cart ID#-3    BCT Printed: 774309  From <Plant> To Pending Manifest for The Gwen Hotel
+2023/12/19 14:02:57 User: admin  Cart ID#9997 From Test Customer 1 To <Plant> SR-171503
+2023/12/19 16:14:09 User: admin  Heart-O-Chicago  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Heart-O-Chicago
+2023/12/19 18:22:44 User: admin  Marriott MM  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Marriott MM
+2023/12/20 12:10:09 User: admin  Hyatt MM  Cart ID#9997    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2023/12/20 20:40:39 User: admin  Hyatt MM  Cart ID#9998    CCT Printed: 774311  From <Plant> To Pending Manifest for Hyatt MM
+2023/12/20 20:56:16 User: admin  Hyatt Regency Chicago West Tower  Cart ID#9998    CCT Printed: 774312  From <Plant> To Pending Manifest for Hyatt Regency Chicago West Tower
+2023/12/21 12:09:59 User: admin  Hyatt Regency Chicago West Tower  Cart ID#9997    CCT Printed: 774313  From <Plant> To Pending Manifest for Hyatt Regency Chicago West Tower
+2023/12/21 22:15:23 User: admin  Heart-O-Chicago  Cart ID#9998    CCT Printed:   From <Plant> To Pending Manifest for Heart-O-Chicago
+2023/12/21 22:41:14 User: admin  21C Museum Hotel  Cart ID#9997    CCT Printed: 774317  From <Plant> To Pending Manifest for 21C Museum Hotel
+2023/12/21 22:43:27 User: admin  Chicago Athletic Club  Cart ID#9997    CCT Printed: 774318  From <Plant> To Pending Manifest for Chicago Athletic Club
+2023/12/21 22:46:50 User: admin  Heart-O-Chicago  Cart ID#9995    CCT Printed: 774319  From <Plant> To Pending Manifest for Heart-O-Chicago
+2023/12/21 23:04:22 User: admin  Langham  Cart ID#-1    BCT Printed: 774321  From <Plant> To Pending Manifest for Langham
+2023/12/21 23:28:10 User: admin  Graduate Evanston  Cart ID#-1    BCT Printed: 774322  From <Plant> To Pending Manifest for Graduate Evanston
+2023/12/22 12:48:06 User: admin  Hyatt MM  Cart ID#2346    CCT Printed: 774323  From <Plant> To Pending Manifest for Hyatt MM
+2023/12/22 12:49:15 User: admin  Cart ID#2631 From <Plant> To Hyatt MM DM-269089
+2023/12/22 12:49:15 User: admin  Cart ID#2681 From <Plant> To Hyatt MM DM-269089
+2023/12/22 12:49:15 User: admin  Cart ID#2517 From <Plant> To Hyatt MM DM-269089
+2023/12/22 12:49:15 User: admin  Cart ID#2926 From <Plant> To Hyatt MM DM-269089
+2023/12/22 12:49:15 User: admin  Cart ID#2346 From <Plant> To Hyatt MM DM-269089
+2023/12/22 12:49:15 User: admin  Cart ID#9998 From <Plant> To Hyatt MM DM-269089
+2023/12/22 12:49:15 User: admin  Cart ID#9997 From <Plant> To Hyatt MM DM-269089
+2023/12/22 12:49:15 User: admin  Cart ID#1827 From <Plant> To Hyatt MM DM-269089
+2023/12/22 12:49:15 User: admin  Cart ID#7326 From <Plant> To Hyatt MM DM-269089
+2023/12/22 12:49:15 User: admin  Cart ID#-1 From <Plant> To Hyatt MM DM-269089
+2023/12/22 13:26:54 User: admin  Hyatt MM  Cart ID#2345    CCT Printed: 774324  From <Plant> To Pending Manifest for Hyatt MM
+2023/12/22 13:27:44 User: admin  Cart ID#2345 From <Plant> To Hyatt MM DM-269090
+2023/12/22 16:12:32 User: admin  JW Marriott  Cart ID#9997    CCT Printed: 774325  From <Plant> To Pending Manifest for JW Marriott
+2023/12/22 16:13:17 User: admin  Cart ID#9997 From <Plant> To JW Marriott DM-269091
+2023/12/29 10:02:41 User: admin  Cart ID#9996 From Test Customer 1 To <Plant> SR-171503

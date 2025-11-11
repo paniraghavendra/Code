@@ -1,0 +1,62 @@
+
+2025/07/08 17:59:13 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/08 18:02:48 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/08 18:04:36 User: admin  Customer selected> EcoBrite
+2025/07/08 18:04:36 User: admin  Cost center selected> Rooms
+2025/07/08 18:04:36 User: admin  Cart identified> #1377    Tare: 120 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237660
+     Pick-up date: 07/08/2025
+     Weightmaster: Jaime Once
+     Driver: Richard Spielman
+     Truck: 10
+2025/07/08 18:04:36 User: admin  [Next Item ] button clicked>
+2025/07/08 18:04:36 User: admin  Customer selected> EcoBrite
+2025/07/08 18:04:36 User: admin  Cost center selected> Rooms
+2025/07/08 18:04:36 User: admin  Cart identified> #2388    Tare: 133 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237660
+     Pick-up date: 07/08/2025
+     Weightmaster: Jaime Once
+     Driver: Richard Spielman
+     Truck: 10
+2025/07/08 18:06:13 User: admin  [Next Item ] button clicked>
+
+2025/07/08 18:17:03 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/08 18:18:16 User: admin  Customer selected> 21C Museum Hotel
+2025/07/08 18:18:16 User: admin  Cost center selected> Rooms
+2025/07/08 18:18:16 User: admin  Cart identified> #2377    Tare: 143 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237661
+     Pick-up date: 07/08/2025
+     Weightmaster: Jaime Once
+     Driver: Julio Leal
+     Truck: 30
+2025/07/08 18:18:16 User: admin  [Next Item ] button clicked>
+
+2025/07/08 18:37:12 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/08 18:41:41 User: admin  Customer selected> 21C Museum Hotel
+2025/07/08 18:41:41 User: admin  Cost center selected> Rooms
+2025/07/08 18:41:41 User: admin  Cart identified> #3832    Tare: 121 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237661
+     Pick-up date: 07/08/2025
+     Weightmaster: Guadalupe Ruiz
+     Driver: Daniel Corona
+     Truck: 30
+2025/07/08 18:41:41 User: admin  [Next Item ] button clicked>
+
+2025/07/08 18:47:52 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/08 18:49:27 User: admin  Customer selected> Chicago Athletic Club
+2025/07/08 18:49:27 User: admin  Cost center selected> Rooms
+2025/07/08 18:49:27 User: admin  Cart identified> #3832    Tare: 121 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237662
+     Pick-up date: 07/08/2025
+     Weightmaster: Guadalupe Ruiz
+     Driver: Daniel Corona
+     Truck: 30
+2025/07/08 18:49:27 User: admin  [Next Item ] button clicked>
+
+2025/07/08 18:52:11 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

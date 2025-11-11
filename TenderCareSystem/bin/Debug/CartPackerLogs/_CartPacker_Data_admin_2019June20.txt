@@ -1,0 +1,24 @@
+
+2019/06/20 13:26:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 13:27:10 User: admin  Customer selected> Langham    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 13:27:35 User: admin  Cart identified> #2777  Tare: 124 lbs.  Record: CS-586794
+2019/06/20 13:27:38 User: admin  [Next Item] button programatically clicked
+2019/06/20 13:27:45 User: admin  Item selected> Pillow sham (King)    ACPW: 0.51 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 13:28:01 User: admin  Cart weighed> Gross: 169 lbs.  Tare: 124 lbs.    Actual net: 45 lbs.    Quantity (Estimated): 89
+2019/06/20 13:28:28 User: admin  [Next Item ] button clicked> 
+2019/06/20 13:28:37 User: admin  Item selected> Pillow sham (Double)    ACPW: 0.42 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 13:28:43 User: admin  Cart weighed> Gross: 258 lbs.    Prev. Gross: 169 lbs.    Actual net: 89 lbs.    Quantity (Estimated): 212
+2019/06/20 13:29:04 User: admin  [Next Cart] button clicked> Cart ID#2777    Cart Gross: 258 lbs.    Cart Net: 134 lbs.    CCT Printed: 414750
+
+2019/06/20 13:30:03 User: admin  Cart Packer program continued~~~~~~Customer: Langham~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2019/06/20 13:30:18 User: admin  Customer selected> Langham
+2019/06/20 13:30:18 User: admin  Cost center selected> Rooms
+2019/06/20 13:30:16 User: admin  Cart identified> #2432  Tare: 147 lbs.  Record: CS-586794
+2019/06/20 13:30:18 User: admin  [Next Item] button programatically clicked
+2019/06/20 13:30:41 User: admin   Hanger bar added to cart - Tare Wt. = 154
+2019/06/20 13:30:32 User: admin  Item selected> Bathrobe    ACPW: 3.33 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/20 13:30:36 User: admin  Quantity (Physical count): 30    Calc. net: 100.0 lbs.
+2019/06/20 13:31:22 User: admin  Cart weighed> Gross: 255 lbs.  Tare: 154 lbs.    Actual net: 101 lbs.    % Diff: 1 %
+2019/06/20 13:40:48 User: admin  [Next Cart] button clicked> Cart ID#2432    Cart Gross: 255 lbs.    Cart Net: 101 lbs.    CCT Printed: 414751
+
+2019/06/20 13:41:04 User: admin  Cart Packer program continued~~~~~~Customer: Langham~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~

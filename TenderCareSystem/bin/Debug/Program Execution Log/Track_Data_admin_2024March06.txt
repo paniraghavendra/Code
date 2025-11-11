@@ -1,0 +1,86 @@
+03/06/2024 01:25:13  User : admin  User Login
+03/06/2024 01:25:18  User : admin  Hanger Bar\Hanger Bar
+03/06/2024 01:39:17  User : admin  User Login
+03/06/2024 01:39:21  User : admin  Hanger Bar\Hanger Bar
+03/06/2024 01:41:54  User : admin  Production\Reports\Clean Shipping
+03/06/2024 01:44:59  User : admin  Production\Reports\Production by Linen Item Category
+03/06/2024 01:59:15  User : admin  Hanger Bar\Hanger Bar
+03/06/2024 02:03:56  User : admin  Production\Reports\Clean Shipping
+03/06/2024 02:04:40  User : admin  Production\Reports\Production by Linen Item Category
+03/06/2024 02:05:16  User : admin  Hanger Bar\Hanger Bar
+03/06/2024 02:15:22  User : admin  User Login
+03/06/2024 02:15:27  User : admin  Hanger Bar\Hanger Bar
+03/06/2024 02:41:53  User : admin  LogOut
+03/06/2024 11:17:40  User : admin  User Login
+03/06/2024 11:43:40  User : admin  LogOut
+03/06/2024 14:15:53  User : admin  User Login
+03/06/2024 14:15:57  User : admin  Production\Cart Packer
+03/06/2024 14:16:57  User : admin  Production\Cart Packer
+03/06/2024 14:17:38  User : admin  Production\Cart Packer
+03/06/2024 14:20:41  User : admin  Production\Cart Packer
+03/06/2024 14:54:27  User : admin  Linen Items\Editor
+03/06/2024 14:57:47  User : admin  Production\Cart Packer
+03/06/2024 14:59:43  User : admin  Linen Items\Editor
+03/06/2024 15:00:06  User : admin  Production\Cart Packer
+03/06/2024 15:27:53  User : admin  LogOut
+03/06/2024 15:28:23  User : admin  LogOut
+03/06/2024 15:28:53  User : admin  LogOut
+03/06/2024 15:29:23  User : admin  LogOut
+03/06/2024 15:29:53  User : admin  LogOut
+03/06/2024 15:30:23  User : admin  LogOut
+03/06/2024 15:30:53  User : admin  LogOut
+03/06/2024 15:31:23  User : admin  LogOut
+03/06/2024 15:31:53  User : admin  LogOut
+03/06/2024 15:32:23  User : admin  LogOut
+03/06/2024 15:32:53  User : admin  LogOut
+03/06/2024 15:33:23  User : admin  LogOut
+03/06/2024 15:33:53  User : admin  LogOut
+03/06/2024 15:34:23  User : admin  LogOut
+03/06/2024 15:34:53  User : admin  LogOut
+03/06/2024 15:35:23  User : admin  LogOut
+03/06/2024 15:35:53  User : admin  LogOut
+03/06/2024 15:36:23  User : admin  LogOut
+03/06/2024 15:36:53  User : admin  LogOut
+03/06/2024 15:37:23  User : admin  LogOut
+03/06/2024 15:37:53  User : admin  LogOut
+03/06/2024 15:38:23  User : admin  LogOut
+03/06/2024 15:38:53  User : admin  LogOut
+03/06/2024 15:39:23  User : admin  LogOut
+03/06/2024 15:39:53  User : admin  LogOut
+03/06/2024 15:40:23  User : admin  LogOut
+03/06/2024 15:40:53  User : admin  LogOut
+03/06/2024 15:41:23  User : admin  LogOut
+03/06/2024 15:41:53  User : admin  LogOut
+03/06/2024 15:42:23  User : admin  LogOut
+03/06/2024 15:42:53  User : admin  LogOut
+03/06/2024 15:43:23  User : admin  LogOut
+03/06/2024 15:43:53  User : admin  LogOut
+03/06/2024 15:44:23  User : admin  LogOut
+03/06/2024 15:44:53  User : admin  LogOut
+03/06/2024 15:45:23  User : admin  LogOut
+03/06/2024 15:45:53  User : admin  LogOut
+03/06/2024 15:46:23  User : admin  LogOut
+03/06/2024 15:46:53  User : admin  LogOut
+03/06/2024 15:47:23  User : admin  LogOut
+03/06/2024 15:47:53  User : admin  LogOut
+03/06/2024 15:48:23  User : admin  LogOut
+03/06/2024 15:48:53  User : admin  LogOut
+03/06/2024 15:49:23  User : admin  LogOut
+03/06/2024 15:49:53  User : admin  LogOut
+03/06/2024 15:50:23  User : admin  LogOut
+03/06/2024 15:50:55  User : admin  LogOut
+03/06/2024 15:51:23  User : admin  LogOut
+03/06/2024 15:51:53  User : admin  LogOut
+03/06/2024 15:52:23  User : admin  LogOut
+03/06/2024 15:52:53  User : admin  LogOut
+03/06/2024 15:53:23  User : admin  LogOut
+03/06/2024 15:53:53  User : admin  LogOut
+03/06/2024 15:54:02  User : admin  Production\Cart Packer
+03/06/2024 16:20:23  User : admin  LogOut
+03/06/2024 16:20:53  User : admin  LogOut
+03/06/2024 16:21:23  User : admin  LogOut
+03/06/2024 16:21:53  User : admin  LogOut
+03/06/2024 16:22:23  User : admin  LogOut
+03/06/2024 16:22:53  User : admin  LogOut
+03/06/2024 16:46:44  User : admin  User Login
+03/06/2024 17:12:44  User : admin  LogOut

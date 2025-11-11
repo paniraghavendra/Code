@@ -1,0 +1,10 @@
+2020/12/05 19:15:55 User: admin  Cart ID#  Cart ID#2323    CCT Printed: 497204 From <Plant> To Conrad Chicago 
+2020/12/05 19:22:07 User: admin  Cart ID#9999    CCT Printed: 497205 From <Plant> To Conrad Chicago 
+2020/12/06 16:38:34 User: admin  Test Customer  Cart ID#2323    CCT Printed: 497206  From <Plant> To Pending Manifest for Test Customer
+2020/12/19 13:14:28 User: admin  Chicago Athletic Club  Cart ID#9999    CCT Printed: 497207  From <Plant> To Pending Manifest for Chicago Athletic Club
+2020/12/19 13:27:42 User: admin  Hotel Lincoln  Cart ID#3063    CCT Printed: 497208  From <Plant> To Pending Manifest for Hotel Lincoln
+2020/12/19 13:28:57 User: admin  Hotel Lincoln  Cart ID#9999    CCT Printed: 497209  From <Plant> To Pending Manifest for Hotel Lincoln
+2020/12/25 12:36:20 User: admin  Conrad Chicago  Cart ID#9999    CCT Printed: 497210  From <Plant> To Pending Manifest for Conrad Chicago
+2020/12/25 12:40:58 User: admin  Four Seasons  Cart ID#6232    CCT Printed: 497211  From <Plant> To Pending Manifest for Four Seasons
+2020/12/25 13:00:51 User: admin  Chicago Athletic Club  Cart ID#9999    CCT Printed: 497212  From <Plant> To Pending Manifest for Chicago Athletic Club
+2020/12/25 13:01:44 User: admin  Chicago Athletic Club  Cart ID#6232    CCT Printed: 497213  From <Plant> To Pending Manifest for Chicago Athletic Club

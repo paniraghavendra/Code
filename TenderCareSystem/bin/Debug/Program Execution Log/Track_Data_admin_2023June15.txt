@@ -1,0 +1,10 @@
+06/15/2023 13:00:52  User : admin  User Login
+06/15/2023 13:01:01  User : admin  Production\Reports\Production Statistics
+06/15/2023 13:22:22  User : admin  LogOut
+06/15/2023 15:34:39  User : admin  User Login
+06/15/2023 15:35:26  User : admin  Customers\Editor
+06/15/2023 16:02:51  User : admin  User Login
+06/15/2023 16:03:05  User : admin  Customers\Editor
+06/15/2023 16:09:14  User : admin  Email by Contacts\Email by Contacts
+06/15/2023 21:41:51  User : admin  User Login
+06/15/2023 21:42:08  User : admin  Customers\Editor

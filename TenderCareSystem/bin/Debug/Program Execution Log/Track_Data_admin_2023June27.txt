@@ -1,0 +1,20 @@
+06/27/2023 11:58:30  User : admin  User Login
+06/27/2023 12:02:47  User : admin  Production\Delivery Manifests
+06/27/2023 12:46:59  User : admin  User Login
+06/27/2023 12:47:27  User : admin  Help\About
+06/27/2023 12:47:45  User : admin  Help\User Guide\Emails
+06/27/2023 12:47:54  User : admin  Help\Diagnostics\Serial Communications
+06/27/2023 12:48:05  User : admin  Help\About
+06/27/2023 13:09:29  User : admin  LogOut
+06/27/2023 19:55:10  User : admin  User Login
+06/27/2023 19:55:16  User : admin  What's New\What's New
+06/27/2023 19:59:03  User : admin  User Login
+06/27/2023 20:00:29  User : admin  What's New\What's New
+06/27/2023 20:11:53  User : admin  User Login
+06/27/2023 20:11:56  User : admin  What's New\What's New
+06/27/2023 20:19:24  User : admin  User Login
+06/27/2023 20:19:31  User : admin  What's New\What's New
+06/27/2023 20:21:21  User : admin  User Login
+06/27/2023 20:21:26  User : admin  What's New\What's New
+06/27/2023 20:27:09  User : admin  User Login
+06/27/2023 20:27:18  User : admin  What's New\What's New

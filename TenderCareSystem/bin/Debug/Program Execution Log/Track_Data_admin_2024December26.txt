@@ -1,0 +1,16 @@
+12/26/2024 7:29:11 PM  User : admin  User Login
+12/26/2024 7:29:18 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/26/2024 7:38:03 PM  User : admin  Production\Soil Receiving\Carts
+12/26/2024 7:38:27 PM  User : admin  Production\Soil Receiving\Carts
+12/26/2024 7:49:12 PM  User : admin  User Login
+12/26/2024 7:55:08 PM  User : admin  User Login
+12/26/2024 8:21:09 PM  User : admin  LogOut
+12/26/2024 8:59:25 PM  User : admin  User Login
+12/26/2024 8:59:55 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/26/2024 9:02:04 PM  User : admin  User Login
+12/26/2024 9:02:10 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/26/2024 9:02:34 PM  User : admin  System\Settings
+12/26/2024 9:03:02 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/26/2024 9:03:38 PM  User : admin  Production\Soil Receiving\Carts
+12/26/2024 10:27:58 PM  User : admin  User Login
+12/26/2024 10:56:52 PM  User : admin  User Login

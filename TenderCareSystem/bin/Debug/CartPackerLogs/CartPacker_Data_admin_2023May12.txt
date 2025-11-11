@@ -1,0 +1,119 @@
+
+2023/05/12 15:29:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 15:29:18 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 15:29:29 User: admin  Cart identified> #2367  Tare: 143 lbs.  Record: CS-848394
+2023/05/12 15:29:30 User: admin  [Next Item] button programatically clicked
+2023/05/12 15:29:32 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/05/12 15:29:33 User: admin  Cart weighed> Gross: 144 lbs.  Tare: 143 lbs.    Actual net: 1 lbs.    Quantity (Estimated): 1
+2023/05/12 15:29:37 User: admin  [Next Cart] button clicked> Cart ID#2367    Cart Gross: 144 lbs.    Cart Net: 1 lbs.    CCT Printed: 676351
+
+2023/05/12 15:30:17 User: admin  Test Customer 1  Cart ID kbd#2367    CCT Printed: 676351   From <Plant> To Test Customer 1
+
+2023/05/12 15:30:17 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/05/12 15:31:16 User: admin  Customer selected> Test Customer 1
+2023/05/12 15:31:16 User: admin  Cost center selected> Rooms
+2023/05/12 15:31:15 User: admin  Cart identified> #2349  Tare: 134 lbs.  Record: CS-848394
+2023/05/12 15:31:16 User: admin  [Next Item] button programatically clicked
+2023/05/12 15:31:36 User: admin  Customer selected> Test Customer 1
+2023/05/12 15:31:36 User: admin  Cost center selected> Rooms
+2023/05/12 15:31:36 User: admin  Cart identified> #2340  Tare: 135 lbs.  Record: CS-848395
+2023/05/12 15:31:36 User: admin  [Next Item] button programatically clicked
+
+2023/05/12 15:31:51 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/12 15:31:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 15:31:55 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 15:32:08 User: admin  Cart identified> #2341  Tare: 141 lbs.  Record: CS-848397
+2023/05/12 15:32:08 User: admin  [Next Item] button programatically clicked
+
+2023/05/12 15:32:14 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/12 15:37:15 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 15:37:16 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 15:37:28 User: admin  Cart identified> #2309  Tare: 145 lbs.  Record: CS-848398
+2023/05/12 15:37:28 User: admin  [Next Item] button programatically clicked
+2023/05/12 15:37:30 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/05/12 15:37:32 User: admin  Cart weighed> Gross: 146 lbs.  Tare: 145 lbs.    Actual net: 1 lbs.    Quantity (Estimated): 1
+2023/05/12 15:37:38 User: admin  [Next Cart] button clicked> Cart ID#2309    Cart Gross: 146 lbs.    Cart Net: 1 lbs.    CCT Printed: 676355
+
+2023/05/12 15:37:47 User: admin  Test Customer 1  Cart ID kbd#2309    CCT Printed: 676355   From <Plant> To Test Customer 1
+
+2023/05/12 15:37:47 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/05/12 15:39:52 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/12 15:39:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 15:39:55 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 15:40:14 User: admin  Cart identified> #2315  Tare: 133 lbs.  Record: CS-848399
+2023/05/12 15:40:14 User: admin  [Next Item] button programatically clicked
+
+2023/05/12 15:40:34 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/12 15:40:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 15:40:37 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 15:40:49 User: admin  Cart identified> #2316  Tare: 146 lbs.  Record: CS-848400
+2023/05/12 15:40:50 User: admin  [Next Item] button programatically clicked
+2023/05/12 15:42:59 User: admin  [Next Cart] button clicked> Cart ID#    Cart Gross: 0 lbs.    Cart Net: 0 lbs.Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 15:43:07 User: admin  Cart identified> #2198  Tare: 133 lbs.  Record: CS-848400
+2023/05/12 15:43:08 User: admin  [Next Item] button programatically clicked
+
+2023/05/12 21:26:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 21:26:25 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 21:26:45 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-848401
+2023/05/12 21:26:46 User: admin  [Next Item] button programatically clicked
+
+2023/05/12 21:27:46 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/12 21:38:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 21:38:28 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 21:38:46 User: admin  Cart identified> #2357  Tare: 157 lbs.  Record: CS-848401
+2023/05/12 21:38:46 User: admin  [Next Item] button programatically clicked
+
+2023/05/12 21:39:59 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/12 21:58:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 21:58:56 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 21:59:09 User: admin  Cart identified> #2386  Tare: 130 lbs.  Record: CS-848401
+2023/05/12 21:59:10 User: admin  [Next Item] button programatically clicked
+
+2023/05/12 21:59:13 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/12 22:04:06 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 22:04:07 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 22:04:20 User: admin  Cart identified> #2365  Tare: 144 lbs.  Record: CS-848401
+2023/05/12 22:04:21 User: admin  [Next Item] button programatically clicked
+
+2023/05/12 22:06:09 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 22:06:49 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 22:07:03 User: admin  Cart identified> #2321  Tare: 138 lbs.  Record: CS-848401
+2023/05/12 22:07:03 User: admin  [Next Item] button programatically clicked
+
+2023/05/12 22:07:51 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/12 22:13:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 22:13:18 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 22:13:28 User: admin  Cart identified> #2356  Tare: 152 lbs.  Record: CS-848401
+2023/05/12 22:13:29 User: admin  [Next Item] button programatically clicked
+2023/05/12 22:13:32 User: admin  Item selected> Bath mat    ACPW: 0.71 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/05/12 22:13:34 User: admin  Cart weighed> Gross: 153 lbs.  Tare: 152 lbs.    Actual net: 1 lbs.    Quantity (Estimated): 1
+2023/05/12 22:13:38 User: admin  [Next Cart] button clicked> Cart ID#2356    Cart Gross: 153 lbs.    Cart Net: 1 lbs.    CCT Printed: 676358
+
+2023/05/12 22:13:48 User: admin  Hyatt MM  Cart ID kbd#2356    CCT Printed: 676358   From <Plant> To Hyatt MM
+
+2023/05/12 22:13:48 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/05/12 22:13:55 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/12 22:15:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/12 22:15:29 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/12 22:15:37 User: admin  Cart identified> #2357  Tare: 157 lbs.  Record: CS-848402
+2023/05/12 22:15:38 User: admin  [Next Item] button programatically clicked
+2023/05/12 22:15:40 User: admin  Item selected> Bath mat    ACPW: 0.71 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/05/12 22:15:42 User: admin  Cart weighed> Gross: 158 lbs.  Tare: 157 lbs.    Actual net: 1 lbs.    Quantity (Estimated): 1
+2023/05/12 22:15:47 User: admin  [Next Cart] button clicked> Cart ID#2357    Cart Gross: 158 lbs.    Cart Net: 1 lbs.    CCT Printed: 676359
+
+2023/05/12 22:15:56 User: admin  Hyatt MM  Cart ID kbd#2357    CCT Printed: 676359   From <Plant> To Hyatt MM
+
+2023/05/12 22:15:56 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/05/12 22:27:35 User: admin  Cart Packer program closed------------------------------------------------------

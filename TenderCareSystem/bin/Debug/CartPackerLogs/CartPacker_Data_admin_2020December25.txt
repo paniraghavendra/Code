@@ -1,0 +1,47 @@
+
+2020/12/25 12:35:11 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/25 12:35:13 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/25 12:35:48 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669253
+2020/12/25 12:35:49 User: admin  [Next Item] button programatically clicked
+2020/12/25 12:35:52 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/25 12:35:57 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 100 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 25
+2020/12/25 12:36:03 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 120 lbs.    Cart Net: 20 lbs.    CCT Printed: 497210
+
+2020/12/25 12:36:20 User: admin  Conrad Chicago  Cart ID kbd#99999999    CCT Printed: 497210   From <Plant> To Conrad Chicago
+
+2020/12/25 12:36:20 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/12/25 12:39:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/25 12:39:07 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/25 12:40:26 User: admin  Cart identified> #6232  Tare: 130 lbs.  Record: CS-669254
+2020/12/25 12:40:26 User: admin  [Next Item] button programatically clicked
+2020/12/25 12:40:31 User: admin  Item selected> Bath mat    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/25 12:40:33 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 130 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 20
+2020/12/25 12:40:42 User: admin  [Next Cart] button clicked> Cart ID#6232    Cart Gross: 150 lbs.    Cart Net: 20 lbs.    CCT Printed: 497211
+
+2020/12/25 12:40:58 User: admin  Four Seasons  Cart ID kbd#6232    CCT Printed: 497211   From <Plant> To Four Seasons
+
+2020/12/25 12:40:58 User: admin  Cart Packer program continued~~~~~~Customer: Four Seasons~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/12/25 13:00:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/25 13:00:05 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/25 13:00:21 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669255
+2020/12/25 13:00:22 User: admin  [Next Item] button programatically clicked
+2020/12/25 13:00:25 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/25 13:00:28 User: admin  Cart weighed> Gross: 125 lbs.  Tare: 100 lbs.    Actual net: 25 lbs.    Quantity (Estimated): 34
+2020/12/25 13:00:33 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 125 lbs.    Cart Net: 25 lbs.    CCT Printed: 497212
+
+2020/12/25 13:00:51 User: admin  Chicago Athletic Club  Cart ID kbd#9999    CCT Printed: 497212   From <Plant> To Chicago Athletic Club
+
+2020/12/25 13:00:51 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2020/12/25 13:01:17 User: admin  Customer selected> Chicago Athletic Club
+2020/12/25 13:01:17 User: admin  Cost center selected> Rooms
+2020/12/25 13:01:17 User: admin  Cart identified> #6232  Tare: 130 lbs.  Record: CS-669255
+2020/12/25 13:01:17 User: admin  [Next Item] button programatically clicked
+2020/12/25 13:01:20 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/25 13:01:23 User: admin  Cart weighed> Gross: 155 lbs.  Tare: 130 lbs.    Actual net: 25 lbs.    Quantity (Estimated): 34
+2020/12/25 13:01:28 User: admin  [Next Cart] button clicked> Cart ID#6232    Cart Gross: 155 lbs.    Cart Net: 25 lbs.    CCT Printed: 497213
+
+2020/12/25 13:01:44 User: admin  Chicago Athletic Club  Cart ID#6232    CCT Printed: 497213   From <Plant> To Chicago Athletic Club
+
+2020/12/25 13:01:44 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~

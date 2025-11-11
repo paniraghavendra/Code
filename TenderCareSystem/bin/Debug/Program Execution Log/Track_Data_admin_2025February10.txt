@@ -1,0 +1,79 @@
+2/10/2025 8:52:26 AM  User : admin  User Login
+2/10/2025 8:52:29 AM  User : admin  Carts && Hanger BarsCart Audit Log
+2/10/2025 8:52:36 AM  User : admin  Carts && Hanger Bars\Cart Colors Editor
+2/10/2025 8:52:40 AM  User : admin  Carts && Hanger Bars\Direct Transfer
+2/10/2025 8:52:46 AM  User : admin  Carts && Hanger Bars\Carts Editor
+2/10/2025 8:53:36 AM  User : admin  Carts && Hanger Bars\Maintenance
+2/10/2025 8:53:48 AM  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+2/10/2025 8:54:14 AM  User : admin  Plant2\ Umesh'PC\Carts && Hanger BarsReports
+2/10/2025 8:54:34 AM  User : admin  Carts && Hanger Bars\Reports\Cart Scanner for DM's
+2/10/2025 8:54:41 AM  User : admin  Carts && Hanger Bars\Reports\By Location Aging Summary
+2/10/2025 8:54:47 AM  User : admin  Carts && Hanger Bars\Reports\Manual Transfer Report
+2/10/2025 8:54:53 AM  User : admin  Hanger Bar Tracking\Hanger Bar Tracking
+2/10/2025 8:55:00 AM  User : admin  Hanger Bar History \Hanger Bar History 
+2/10/2025 8:55:06 AM  User : admin  Cart Error Logs\Cart Error Logs
+2/10/2025 8:55:10 AM  User : admin  Carts && Hanger Bars\Size
+2/10/2025 8:55:15 AM  User : admin  Hanger Bar Editor\Hanger Bar Editor
+2/10/2025 8:55:42 AM  User : admin  Customers\Cost Centers
+2/10/2025 8:56:24 AM  User : admin  Customers\Cost Centers
+2/10/2025 8:56:30 AM  User : admin  Customers\Editor
+2/10/2025 8:57:23 AM  User : admin  Customers\Editor
+2/10/2025 8:57:41 AM  User : admin  Customers\Editor
+2/10/2025 8:59:43 AM  User : admin  Customers\Editor
+2/10/2025 9:03:57 AM  User : admin  Customers\Editor
+2/10/2025 9:05:19 AM  User : admin  Customers\Editor
+2/10/2025 9:13:31 AM  User : admin  User Login
+2/10/2025 9:13:46 AM  User : admin  Customers\Cost Centers
+2/10/2025 9:13:54 AM  User : admin  Customers\Editor
+2/10/2025 9:15:18 AM  User : admin  User Login
+2/10/2025 9:15:36 AM  User : admin  Service Requests\Service Requests
+2/10/2025 9:15:48 AM  User : admin  Customers\Editor
+2/10/2025 9:15:54 AM  User : admin  Linen Items\Editor
+2/10/2025 9:17:04 AM  User : admin  Linen Items\Editor
+2/10/2025 9:17:28 AM  User : admin  Linen Items\Editor
+2/10/2025 9:18:07 AM  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+2/10/2025 1:40:08 PM  User : admin  User Login
+2/10/2025 1:40:35 PM  User : admin  Linen Items\Editor
+2/10/2025 1:40:42 PM  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+2/10/2025 1:40:47 PM  User : admin  Linen Items\Data Change Tracking
+2/10/2025 1:41:00 PM  User : admin  Linen Items\Initial Scan
+2/10/2025 1:41:04 PM  User : admin  Linen Items\Linen Item Categories
+2/10/2025 1:41:39 PM  User : admin  Linen Items\Linen Item Categories
+2/10/2025 1:42:09 PM  User : admin  Linen Items\New Linen &Inventory On Hand
+2/10/2025 1:43:16 PM  User : admin  Linen Items\New Linen &Inventory On Hand
+2/10/2025 1:43:26 PM  User : admin  Linen Items\Reports\% Avg. Representation
+2/10/2025 1:44:24 PM  User : admin  Linen Items\Reports\% Avg. Representation
+2/10/2025 1:44:34 PM  User : admin  Linen Items\Reports\Key Items Evaluator
+2/10/2025 1:44:43 PM  User : admin  Contracted Linen Items Report\Reports\Contracted Linen Items Report
+2/10/2025 1:44:47 PM  User : admin  Linen Items\Tracked Items Editor
+2/10/2025 1:45:45 PM  User : admin  Linen Items\Tracked Items Editor
+2/10/2025 1:46:50 PM  User : admin  Linen Items\Tracked Items Editor
+2/10/2025 1:47:14 PM  User : admin  Production\Cart Packer
+2/10/2025 1:47:58 PM  User : admin  Production\Cart Packer
+2/10/2025 1:49:44 PM  User : admin  Production\Cart Packer
+2/10/2025 1:50:15 PM  User : admin  Production\Clean Shipping
+2/10/2025 1:51:10 PM  User : admin  Production\Delivery Manifests
+2/10/2025 1:53:43 PM  User : admin  Production\&Inspection
+2/10/2025 1:54:58 PM  User : admin  Cart Packer Other Items Report\Cart Packer Other Items Report
+2/10/2025 1:56:33 PM  User : admin  Cart Packer Other Items Report\Cart Packer Other Items Report
+2/10/2025 1:57:16 PM  User : admin  Production\Reports\Clean Shipping
+2/10/2025 1:57:41 PM  User : admin  Production\Reports\Clean Shipping
+2/10/2025 1:57:47 PM  User : admin  Driver Route Activity Report\Driver Route Activity Report
+2/10/2025 2:04:20 PM  User : admin  User Login
+2/10/2025 2:04:24 PM  User : admin  Production\Reports\Percentile Report
+2/10/2025 2:04:31 PM  User : admin  Production\Reports\Special Linen Production
+2/10/2025 3:30:02 PM  User : admin  User Login
+2/10/2025 3:30:07 PM  User : admin  Production\Soil Receiving\Carts
+2/10/2025 6:58:44 PM  User : admin  User Login
+2/10/2025 6:58:50 PM  User : admin  Production\Soil Receiving\Carts
+2/10/2025 7:30:02 PM  User : admin  User Login
+2/10/2025 7:30:07 PM  User : admin  Production\Soil Receiving\Carts
+2/10/2025 8:23:50 PM  User : admin  User Login
+2/10/2025 8:23:56 PM  User : admin  Production\Soil Receiving\Carts
+2/10/2025 8:26:17 PM  User : admin  User Login
+2/10/2025 8:26:25 PM  User : admin  Production\Soil Receiving\Carts
+2/10/2025 8:54:47 PM  User : admin  LogOut
+2/10/2025 10:24:51 PM  User : admin  User Login
+2/10/2025 10:24:55 PM  User : admin  Production\Soil Receiving\Carts
+2/10/2025 10:28:36 PM  User : admin  User Login
+2/10/2025 10:28:41 PM  User : admin  Production\Soil Receiving\Carts

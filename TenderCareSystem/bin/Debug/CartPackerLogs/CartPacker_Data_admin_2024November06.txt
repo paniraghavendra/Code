@@ -1,0 +1,10 @@
+
+2024/11/06 13:51:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/11/06 13:51:26 User: admin  Customer selected> Graduate Evanston    Default cost center: Rooms    Default linen stage: Circulating
+2024/11/06 13:51:47 User: admin  Cart identified> #9992  Tare: 140 lbs.  Record: CS-1048478
+2024/11/06 13:51:47 User: admin  [Next Item] button programatically clicked
+2024/11/06 13:51:53 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/11/06 13:52:02 User: admin  Cart weighed>  Tare: 140 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2024/11/06 13:52:02 User: admin  Item Deleted: Bath mat
+
+2024/11/06 13:52:04 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,14 @@
+04/13/2023 03:52:04  User : admin  User Login
+04/13/2023 03:52:07  User : admin  Test for Barcode\Test for Barcode
+04/13/2023 04:02:07  User : admin  User Login
+04/13/2023 04:02:17  User : admin  Customer Contacts Mail\Customer Contacts Mail
+04/13/2023 04:24:43  User : admin  User Login
+04/13/2023 04:24:46  User : admin  Customers\Editor
+04/13/2023 04:32:54  User : admin  User Login
+04/13/2023 04:32:57  User : admin  Customer Contacts Mail\Customer Contacts Mail
+04/13/2023 04:46:09  User : admin  User Login
+04/13/2023 04:46:12  User : admin  Customer Contacts Mail\Customer Contacts Mail
+04/13/2023 14:18:15  User : admin  User Login
+04/13/2023 14:18:19  User : admin  Customer Contacts Mail\Customer Contacts Mail
+04/13/2023 14:19:07  User : admin  Customers\Cost Centers
+04/13/2023 14:19:11  User : admin  Customers\Editor

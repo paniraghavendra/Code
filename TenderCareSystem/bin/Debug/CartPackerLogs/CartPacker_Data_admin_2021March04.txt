@@ -1,0 +1,64 @@
+
+2021/03/04 10:45:53 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2021/03/04 10:45:57 User: admin  Linen type selected> Circulating
+2021/03/04 10:45:58 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2021/03/04 10:46:13 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669260
+2021/03/04 10:46:15 User: admin  [Next Item] button programatically clicked
+2021/03/04 10:46:20 User: admin  Item selected> .    ACPW: 11111.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2021/03/04 10:46:23 User: admin  Quantity (Physical count): 7    Calc. net: 77777.0 lbs.
+2021/03/04 10:46:27 User: admin  Cart weighed> Gross: 150 lbs. Tare: 100 lbs.    Actual net: 50    % Diff: -100 %
+2021/03/04 10:46:32 User: admin  REASONABILITY TEST FAILED!!! -100% Diff. exceeds +/- 45% limit
+                                 Selected item: .    Quantity: 7    ACPW: 11111.00    Calc. Net Wt: 77777.0
+                                 Curr. Gross Wt: 150  Tare: 100 lbs.    Actual Net Wt: 50    % Diff: -100 %
+2021/03/04 10:46:33 User: admin  Item: . programmatically deleted
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2021/03/04 10:46:35 User: admin  [Next Item] button programatically clicked
+2021/03/04 10:46:36 User: admin  Item selected> .    ACPW: 11111.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2021/03/04 10:46:39 User: admin  Quantity (Physical count): 2    Calc. net: 22222.0 lbs.
+2021/03/04 10:46:42 User: admin  Cart weighed> Gross: 110 lbs. Tare: 100 lbs.    Actual net: 10    % Diff: -100 %
+2021/03/04 10:46:56 User: admin  REASONABILITY TEST FAILED!!! -100% Diff. exceeds +/- 45% limit
+                                 Selected item: .    Quantity: 2    ACPW: 11111.00    Calc. Net Wt: 22222.0
+                                 Curr. Gross Wt: 110  Tare: 100 lbs.    Actual Net Wt: 10    % Diff: -100 %
+2021/03/04 10:46:56 User: admin  Item: . programmatically deleted
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2021/03/04 10:47:14 User: admin  [Next Item] button programatically clicked
+2021/03/04 10:47:17 User: admin  Item selected> Bathrobe (Child)    ACPW: 1.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2021/03/04 10:47:19 User: admin  Quantity (Physical count): 4    Calc. net: 6.0 lbs.
+2021/03/04 10:47:21 User: admin  Cart weighed> Gross: 120 lbs. Tare: 0 lbs.    Actual net: 120    % Diff: 1900 %
+2021/03/04 10:47:45 User: admin  REASONABILITY TEST FAILED!!! 1900% Diff. exceeds +/- 45% limit
+                                 Selected item: Bathrobe (Child)    Quantity: 4    ACPW: 1.50    Calc. Net Wt: 6.0
+                                 Curr. Gross Wt: 120  Tare: 0 lbs.    Actual Net Wt: 120    % Diff: 1900 %
+2021/03/04 10:47:46 User: admin  Item: Bathrobe (Child) programmatically deleted
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2021/03/04 10:48:09 User: admin  [Next Item] button programatically clicked
+2021/03/04 10:48:11 User: admin  Item selected> Flat sheet (Double Test)    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2021/03/04 10:48:14 User: admin  Quantity (Physical count): 1    Calc. net: 1.8 lbs.
+2021/03/04 10:48:28 User: admin  Cart weighed> Gross: 1 lbs.  Tare: 0 lbs.    Actual net: 1 lbs.    % Diff: -43 %
+2021/03/04 10:48:35 User: admin  [Next Item ] button clicked> 
+2021/03/04 10:48:41 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 1 lbs.    Cart Net: 1 lbs.    BCT Printed: 497217
+
+2021/03/04 10:49:08 User: admin  Test Customer  Cart ID#-1    BCT Printed: 497217   From <Plant> To Test Customer
+
+2021/03/04 10:49:08 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2021/03/04 10:49:25 User: admin  Customer selected> Test Customer
+2021/03/04 10:49:25 User: admin  Cost center selected> Rooms
+2021/03/04 10:49:24 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669260
+2021/03/04 10:49:25 User: admin  [Next Item] button programatically clicked
+2021/03/04 10:49:31 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2021/03/04 10:49:33 User: admin  Quantity (Physical count): 2    Calc. net: 6.0 lbs.
+2021/03/04 10:49:38 User: admin  Cart weighed> Gross: 120 lbs. Tare: 100 lbs.    Actual net: 20    % Diff: 233 %
+2021/03/04 10:49:47 User: admin  REASONABILITY TEST FAILED!!! 233% Diff. exceeds +/- 45% limit
+                                 Selected item: Bathrobe    Quantity: 2    ACPW: 3.00    Calc. Net Wt: 6.0
+                                 Curr. Gross Wt: 120  Tare: 100 lbs.    Actual Net Wt: 20    % Diff: 233 %
+2021/03/04 10:49:47 User: admin  Item: Bathrobe programmatically deleted
+2021/03/04 10:51:31 User: admin  [Next Item] button programatically clicked
+2021/03/04 10:51:33 User: admin  Item selected> Flat sheet (Double Test)    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2021/03/04 10:51:35 User: admin  Quantity (Physical count): 1    Calc. net: 1.8 lbs.
+2021/03/04 10:51:41 User: admin  Cart weighed> Gross: 1 lbs.  Tare: 0 lbs.    Actual net: 1 lbs.    % Diff: -43 %
+2021/03/04 10:51:56 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 1 lbs.    Cart Net: 1 lbs.    CCT Printed: 497217
+
+2021/03/04 10:52:14 User: admin  Test Customer  Cart ID kbd#9999    CCT Printed: 497217   From <Plant> To Test Customer
+
+2021/03/04 10:52:14 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2021/03/04 11:37:56 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,104 @@
+
+2020/03/04 14:48:23 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/04 14:49:06 User: admin  Linen type selected> Hypoallergenic
+2020/03/04 14:49:09 User: admin  Customer selected> Hilton O'Hare    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/04 14:49:12 User: admin  Cost center selected> Rooms
+2020/03/04 14:49:24 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586874
+2020/03/04 14:49:26 User: admin  [Next Item] button programatically clicked
+2020/03/04 14:49:40 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Hypoallergenic
+2020/03/04 14:49:47 User: admin  Quantity (Physical count): 120    Calc. net: 360.0 lbs.
+2020/03/04 14:50:23 User: admin  Cart weighed> Gross: 480 lbs.  Tare: 100 lbs.    Actual net: 380 lbs.    % Diff: 6 %
+2020/03/04 14:50:40 User: admin  [Next Item ] button clicked> 
+2020/03/04 14:50:49 User: admin  Item selected> Drape    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Hypoallergenic
+2020/03/04 14:51:04 User: admin  Quantity (Physical count): 123    Calc. net: 246.0 lbs.
+2020/03/04 14:50:23 User: admin  Cart weighed> Gross: 480 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2020/03/04 14:51:15 User: admin  Item Deleted: Drape
+2020/03/04 14:51:17 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 480 lbs.    Cart Net: 380 lbs.    CCT Printed: 
+
+2020/03/04 14:51:20 User: admin  Cart Packer program continued~~~~~~Customer: Hilton O'Hare~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Hypoallergenic~~~~~~
+
+2020/03/04 14:51:29 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/04 14:55:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/04 14:55:22 User: admin  Customer selected> Heart-O-Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/04 14:55:30 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586874
+2020/03/04 14:55:32 User: admin  [Next Item] button programatically clicked
+Customer selected> Heart-O-Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/04 14:56:33 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586874
+2020/03/04 14:56:35 User: admin  [Next Item] button programatically clicked
+
+2020/03/04 16:27:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/04 16:30:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/04 16:31:12 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/04 16:33:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/04 16:39:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/04 18:11:45 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/04 18:11:47 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/04 18:11:54 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586874
+2020/03/04 18:12:03 User: admin  [Next Item] button programatically clicked
+2020/03/04 18:12:11 User: admin  Item selected> Bath towel    ACPW: 1.56 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/03/04 18:12:25 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 100 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 13
+2020/03/04 18:13:33 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 120 lbs.    Cart Net: 20 lbs.    CCT Printed: 414831
+
+2020/03/04 18:13:48 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2020/03/04 18:14:59 User: admin  Customer selected> Conrad Chicago
+2020/03/04 18:14:59 User: admin  Cost center selected> Rooms
+2020/03/04 18:14:58 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-586874
+2020/03/04 18:14:59 User: admin  [Next Item] button programatically clicked
+2020/03/04 18:15:03 User: admin  Item selected> Bath towel    ACPW: 1.56 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/03/04 18:15:36 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 100 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 13
+2020/03/04 18:15:59 User: admin  [Next Cart] button clicked> Cart ID#9997    Cart Gross: 120 lbs.    Cart Net: 20 lbs.    CCT Printed: 414832
+
+2020/03/04 18:16:10 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2020/03/04 18:17:14 User: admin  Customer selected> Conrad Chicago
+2020/03/04 18:17:14 User: admin  Cost center selected> Rooms
+2020/03/04 18:17:13 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586875
+2020/03/04 18:17:14 User: admin  [Next Item] button programatically clicked
+2020/03/04 18:17:18 User: admin  Item selected> Bathrobe    ACPW: 2.40 lbs.    Bill by: Quantity    Linen stage: Circulating
+2020/03/04 18:17:22 User: admin  Quantity (Physical count): 120    Calc. net: 288.0 lbs.
+2020/03/04 18:17:35 User: admin  Cart weighed> Gross: 140 lbs. Tare: 100 lbs.    Actual net: 40    % Diff: -86 %
+2020/03/04 18:17:42 User: admin  REASONABILITY TEST FAILED!!! -86% Diff. exceeds +/- 50% limit
+                                 Selected item: Bathrobe    Quantity: 120    ACPW: 2.40    Calc. Net Wt: 288.0
+                                 Curr. Gross Wt: 140  Tare: 100 lbs.    Actual Net Wt: 40    % Diff: -86 %
+2020/03/04 18:17:42 User: admin  Item: Bathrobe programmatically deleted
+2020/03/04 18:17:47 User: admin  [Next Item] button programatically clicked
+2020/03/04 18:17:47 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 414832
+
+2020/03/04 18:17:50 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2020/03/04 18:18:00 User: admin  Customer selected> Conrad Chicago
+2020/03/04 18:18:00 User: admin  Cost center selected> Rooms
+2020/03/04 18:18:00 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586875
+2020/03/04 18:18:00 User: admin  [Next Item] button programatically clicked
+2020/03/04 18:18:02 User: admin  Item selected> Bed pad    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2020/03/04 18:18:06 User: admin  Quantity (Physical count): 20    Calc. net: 20.0 lbs.
+2020/03/04 18:18:08 User: admin  Cart weighed> Gross: 160 lbs. Tare: 100 lbs.    Actual net: 60    % Diff: 200 %
+2020/03/04 18:18:16 User: admin  REASONABILITY TEST FAILED!!! 200% Diff. exceeds +/- 50% limit
+                                 Selected item: Bed pad    Quantity: 20    ACPW: 1.00    Calc. Net Wt: 20.0
+                                 Curr. Gross Wt: 160  Tare: 100 lbs.    Actual Net Wt: 60    % Diff: 200 %
+2020/03/04 18:18:16 User: admin  Item: Bed pad programmatically deleted
+2020/03/04 18:18:19 User: admin  [Next Item] button programatically clicked
+2020/03/04 18:18:24 User: admin  Item selected> Bathrobe    ACPW: 2.40 lbs.    Bill by: Quantity    Linen stage: Circulating
+2020/03/04 18:18:28 User: admin  Quantity (Physical count): 20    Calc. net: 48.0 lbs.
+2020/03/04 18:18:30 User: admin  Cart weighed> Gross: 120 lbs. Tare: 100 lbs.    Actual net: 20    % Diff: -58 %
+2020/03/04 18:18:35 User: admin  REASONABILITY TEST FAILED!!! -58% Diff. exceeds +/- 50% limit
+                                 Selected item: Bathrobe    Quantity: 20    ACPW: 2.40    Calc. Net Wt: 48.0
+                                 Curr. Gross Wt: 120  Tare: 100 lbs.    Actual Net Wt: 20    % Diff: -58 %
+2020/03/04 18:18:35 User: admin  Item: Bathrobe programmatically deleted
+
+2020/03/04 19:03:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/04 19:05:33 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/04 19:06:16 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/04 19:21:16 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/04 19:27:33 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/04 19:27:36 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/04 19:30:55 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586876
+2020/03/04 19:31:00 User: admin  [Next Item] button programatically clicked

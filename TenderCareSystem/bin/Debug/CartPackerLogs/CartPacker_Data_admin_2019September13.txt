@@ -1,0 +1,41 @@
+
+2019/09/13 11:23:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/09/13 11:23:55 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/13 11:24:16 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586850
+2019/09/13 11:24:17 User: admin  [Next Item] button programatically clicked
+2019/09/13 11:24:23 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/09/13 11:24:25 User: admin  Cart weighed> Gross: 300 lbs.  Tare: 100 lbs.    Actual net: 200 lbs.    Quantity (Estimated): 588
+2019/09/13 11:24:43 User: admin  [Next Item ] button clicked> 
+2019/09/13 11:24:46 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/09/13 11:24:48 User: admin  Cart weighed> Gross: 400 lbs.  Prev. Gross: 300    Actual net: 100 lbs.    Quantity (Estimated): 83
+2019/09/13 11:24:52 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 400 lbs.    Cart Net: 300 lbs.    CCT Printed: 414806
+
+2019/09/13 11:25:27 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/09/13 11:25:33 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/09/13 11:37:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/09/13 11:37:26 User: admin  Customer selected> Ace Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/13 11:37:31 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586851
+2019/09/13 11:37:32 User: admin  [Next Item] button programatically clicked
+2019/09/13 11:37:36 User: admin  Item selected> Hand towel    ACPW: 0.49 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/09/13 11:37:38 User: admin  Quantity (Physical count): 20    Calc. net: 9.9 lbs.
+2019/09/13 11:37:42 User: admin  Cart weighed> Gross: 120 lbs. Tare: 100 lbs.    Actual net: 20    % Diff: 102 %
+2019/09/13 11:37:46 User: admin  REASONABILITY TEST FAILED!!! 102% Diff. exceeds +/- 50% limit
+                                 Selected item: Hand towel    Quantity: 20    ACPW: 0.49    Calc. Net Wt: 9.9
+                                 Curr. Gross Wt: 120  Tare: 100 lbs.    Actual Net Wt: 20    % Diff: 102 %
+2019/09/13 11:37:46 User: admin  Item: Hand towel programmatically deleted
+Customer selected> Ace Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2019/09/13 11:37:47 User: admin  [Next Item] button programatically clicked
+2019/09/13 11:37:51 User: admin  Item selected> Hand towel    ACPW: 0.49 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/09/13 11:37:53 User: admin  Quantity (Physical count): 80    Calc. net: 39.4 lbs.
+2019/09/13 11:37:57 User: admin  Cart weighed> Gross: 140 lbs.  Tare: 100 lbs.    Actual net: 40 lbs.    % Diff: 1 %
+2019/09/13 11:38:02 User: admin  [Next Item ] button clicked> 
+2019/09/13 11:38:03 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/09/13 11:38:05 User: admin  Quantity (Physical count): 50    Calc. net: 45.0 lbs.
+2019/09/13 11:38:10 User: admin  Cart weighed> Gross: 190 lbs.  Prev. Gross: 140    Actual net: 50 lbs.    % Diff: 11 %
+2019/09/13 11:38:13 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 190 lbs.    Cart Net: 90 lbs.    CCT Printed: 414807
+
+2019/09/13 11:38:27 User: admin  Cart Packer program continued~~~~~~Customer: Ace Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/09/13 11:38:30 User: admin  Cart Packer program closed------------------------------------------------------

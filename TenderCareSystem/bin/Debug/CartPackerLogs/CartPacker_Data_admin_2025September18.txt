@@ -1,0 +1,131 @@
+
+2025/09/18 16:05:11 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/18 16:11:27 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:19:38 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/18 16:19:47 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/09/18 16:19:47 User: admin  [Discard Item ] button clicked> 
+
+2025/09/18 16:28:35 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/18 16:53:29 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:53:33 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/18 16:53:44 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/09/18 16:53:44 User: admin  [Discard Item ] button clicked> 
+2025/09/18 16:54:06 User: admin  Item selected> Hotel Property    ACPW: 6 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:54:12 User: admin  Quantity (Physical count): 3    Calc. net: 18 lbs.
+2025/09/18 16:54:26 User: admin  Cart weighed> Gross: 6 lbs.  Prev. Gross: 2    Actual net: 4 lbs.    % Diff: 0 %
+2025/09/18 16:54:26 User: admin  [Discard Item ] button clicked> 
+2025/09/18 16:55:03 User: admin  Item selected> Trash    ACPW: 7 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:55:09 User: admin  Quantity (Physical count): 0    Calc. net: 0 lbs.
+2025/09/18 16:55:20 User: admin  Cart weighed> Gross: 7 lbs.  Prev. Gross: 6    Actual net: 1 lbs.    % Diff: 0 %
+2025/09/18 16:55:20 User: admin  [Discard Item ] button clicked> 
+2025/09/18 16:55:48 User: admin  Item selected> Bath mat    ACPW: 0.62 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:55:51 User: admin  Quantity (Physical count): 3    Calc. net: 1.9 lbs.
+2025/09/18 16:55:58 User: admin  Cart weighed> Gross: 15 lbs.  Prev. Gross: 7    Actual net: 8 lbs.    % Diff: 327 %
+2025/09/18 16:56:26 User: admin  [Next Item ] button clicked> 
+2025/09/18 16:56:38 User: admin  Item selected> Duvet cover    ACPW: 3.20 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:56:43 User: admin  Quantity (Physical count): 5    Calc. net: 16.0 lbs.
+2025/09/18 16:56:45 User: admin  Cart weighed> Gross: 20 lbs.  Prev. Gross: 15    Actual net: 5    % Diff: -69 %
+2025/09/18 16:57:48 User: admin  REASONABILITY TEST FAILED!!! -69% Diff. exceeds +/- 50% limit
+                                 Selected item: Duvet cover    Quantity: 5    ACPW: 3.20    Calc. Net Wt: 16.0
+                                 Curr. Gross Wt: 20    Prev. Gross Wt: 15  Yogesh Prev. Gross: : 15    Actual Net Wt: 5    % Diff: -69 %
+2025/09/18 16:57:48 User: admin  Item: Duvet cover programmatically deleted
+2025/09/18 16:57:55 User: admin  Item selected> Bathrobe    ACPW: 1.62 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:57:59 User: admin  Quantity (Physical count): 2    Calc. net: 3.2 lbs.
+2025/09/18 16:58:01 User: admin  Cart weighed> Gross: 19 lbs.    Actual net: 4 lbs.    % Diff: 24 %
+2025/09/18 16:58:46 User: admin  Item Deleted: Bathrobe
+2025/09/18 16:57:55 User: admin  Item selected> Bath mat    ACPW: 0.62 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/09/18 16:58:01 User: admin  Cart weighed> Gross: 15 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 
+2025/09/18 16:59:22 User: admin  Item Deleted: Bath mat
+2025/09/18 16:57:55 User: admin  Item selected> Trash    ACPW: 7 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:57:59 User: admin  Quantity (Physical count): 0    Calc. net: 0 lbs.
+2025/09/18 16:58:01 User: admin  Cart weighed> Gross: 7 lbs.    Actual net: 1 lbs.    % Diff: -86 %
+2025/09/18 16:59:27 User: admin  Item Deleted: Trash
+2025/09/18 16:57:55 User: admin  Item selected> Hotel Property    ACPW: 6 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:57:59 User: admin  Quantity (Physical count): 3    Calc. net: 6 lbs.
+2025/09/18 16:58:01 User: admin  Cart weighed> Gross: 6 lbs.    Actual net: 4 lbs.    % Diff: -78 %
+2025/09/18 16:59:29 User: admin  Item Deleted: Hotel Property
+2025/09/18 16:57:55 User: admin  Item selected> Guest Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 16:57:59 User: admin  Quantity (Physical count): 1    Calc. net: 2 lbs.
+2025/09/18 16:58:01 User: admin  Cart weighed> Gross: 2 lbs. Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/09/18 16:59:30 User: admin  Item Deleted: Guest Property
+2025/09/18 17:00:05 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:00:22 User: admin  Quantity (Physical count): 2    Calc. net: 8 lbs.
+2025/09/18 16:58:01 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2025/09/18 17:01:57 User: admin  [Discard Item ] button clicked> 
+2025/09/18 17:02:13 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:02:20 User: admin  Quantity (Physical count): 2    Calc. net: 8 lbs.
+2025/09/18 16:58:01 User: admin  Cart weighed> Gross: 4 lbs.  Prev. Gross: 4    Actual net: 0    % Diff: 0 %
+2025/09/18 17:02:50 User: admin  [Discard Item ] button clicked> 
+2025/09/18 17:03:09 User: admin  Item selected> Bath mat    ACPW: 0.62 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:03:12 User: admin  Quantity (Physical count): 2    Calc. net: 1.2 lbs.
+2025/09/18 17:03:15 User: admin  Cart weighed> Gross: 10 lbs.  Prev. Gross: 4    Actual net: 6 lbs.    % Diff: 380 %
+2025/09/18 17:03:37 User: admin  [Next Item ] button clicked> 
+2025/09/18 17:03:46 User: admin  Item selected> Bath towel    ACPW: 1.30 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/09/18 17:03:51 User: admin  Cart weighed> Gross: 15 lbs.  Prev. Gross: 10    Actual net: 5 lbs.    Quantity (Estimated): 4
+2025/09/18 17:04:11 User: admin  [Next Item ] button clicked> 
+2025/09/18 17:04:16 User: admin  Item selected> Bathrobe    ACPW: 1.62 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:04:22 User: admin  Quantity (Physical count): 1    Calc. net: 1.6 lbs.
+2025/09/18 17:04:29 User: admin  Cart weighed> Gross: 17 lbs.  Prev. Gross: 15    Actual net: 2 lbs.    % Diff: 24 %
+2025/09/18 17:05:25 User: admin  [Next Cart] button clicked> Cart ID#-3    Cart Gross: 17 lbs.    Cart Net: 17 lbs.    BCT Printed: 970247
+
+2025/09/18 17:05:53 User: admin  Westin O'Hare Rosemont  Cart ID#-3    BCT Printed: 970247   From <Plant> To Westin O'Hare Rosemont
+
+2025/09/18 17:05:53 User: admin  Cart Packer program continued~~~~~~Customer: Westin O'Hare Rosemont~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/09/18 17:06:44 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/18 17:06:59 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-1142289
+2025/09/18 17:07:05 User: admin  [Next Item] button programatically clicked
+2025/09/18 17:07:17 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/09/18 17:07:26 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2025/09/18 17:07:26 User: admin  Item Deleted: Bath mat
+Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/18 17:07:32 User: admin  [Next Item] button programatically clicked
+2025/09/18 17:07:37 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:07:40 User: admin  Quantity (Physical count): 2    Calc. net: 6.0 lbs.
+2025/09/18 17:07:42 User: admin  Cart weighed> Gross: 5 lbs.  Tare: 0 lbs.    Actual net: 5 lbs.    % Diff: -17 %
+2025/09/18 17:07:56 User: admin  [Next Item ] button clicked> 
+2025/09/18 17:07:59 User: admin  Item selected> Bathrobe(Belt)    ACPW: 0.11 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:08:03 User: admin  Quantity (Physical count): 2    Calc. net: 0.2 lbs.
+2025/09/18 17:08:05 User: admin  Cart weighed> Gross: 9 lbs.  Prev. Gross: 5    Actual net: 4 lbs.    % Diff: 1700 %
+2025/09/18 17:08:28 User: admin  [Next Item ] button clicked> 
+2025/09/18 17:08:40 User: admin  Item selected> Blanket    ACPW: 5.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:08:47 User: admin  Quantity (Physical count): 3    Calc. net: 15.0 lbs.
+2025/09/18 17:08:50 User: admin  Cart weighed> Gross: 14 lbs.  Prev. Gross: 9    Actual net: 5    % Diff: -67 %
+2025/09/18 17:09:14 User: admin  REASONABILITY TEST FAILED!!! -67% Diff. exceeds +/- 50% limit
+                                 Selected item: Blanket    Quantity: 3    ACPW: 5.00    Calc. Net Wt: 15.0
+                                 Curr. Gross Wt: 14    Prev. Gross Wt: 9  Yogesh Prev. Gross: : 9    Actual Net Wt: 5    % Diff: -67 %
+2025/09/18 17:09:14 User: admin  Item: Blanket programmatically deleted
+2025/09/18 17:09:23 User: admin  Item selected> Bed skirt    ACPW: 3.59 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:09:26 User: admin  Quantity (Physical count): 2    Calc. net: 7.2 lbs.
+2025/09/18 17:09:29 User: admin  Cart weighed> Gross: 12 lbs.  Prev. Gross: 9    Actual net: 3    % Diff: -58 %
+2025/09/18 17:09:37 User: admin  REASONABILITY TEST FAILED!!! -58% Diff. exceeds +/- 50% limit
+                                 Selected item: Bed skirt    Quantity: 2    ACPW: 3.59    Calc. Net Wt: 7.2
+                                 Curr. Gross Wt: 12    Prev. Gross Wt: 9  Yogesh Prev. Gross: : 9    Actual Net Wt: 3    % Diff: -58 %
+2025/09/18 17:09:37 User: admin  Item: Bed skirt programmatically deleted
+2025/09/18 17:09:45 User: admin  Item selected> Bed skirt    ACPW: 3.59 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:09:48 User: admin  Quantity (Physical count): 1    Calc. net: 3.6 lbs.
+2025/09/18 17:09:51 User: admin  Cart weighed> Gross: 10 lbs.  Prev. Gross: 9    Actual net: 1 lbs.    % Diff: -72 %
+2025/09/18 17:10:10 User: admin  [Next Item ] button clicked> 
+2025/09/18 17:10:13 User: admin  Item selected> Blanket (Black)    ACPW: 6.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:10:17 User: admin  Quantity (Physical count): 1    Calc. net: 6.0 lbs.
+2025/09/18 17:10:21 User: admin  Cart weighed> Gross: 12 lbs.  Prev. Gross: 10    Actual net: 2    % Diff: -67 %
+2025/09/18 17:10:31 User: admin  REASONABILITY TEST FAILED!!! -67% Diff. exceeds +/- 50% limit
+                                 Selected item: Blanket (Black)    Quantity: 1    ACPW: 6.00    Calc. Net Wt: 6.0
+                                 Curr. Gross Wt: 12    Prev. Gross Wt: 10  Yogesh Prev. Gross: : 10    Actual Net Wt: 2    % Diff: -67 %
+2025/09/18 17:10:31 User: admin  Item: Blanket (Black) programmatically deleted
+2025/09/18 17:10:38 User: admin  Item selected> Blanket (Black)    ACPW: 6.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:10:40 User: admin  Quantity (Physical count): 1    Calc. net: 6.0 lbs.
+2025/09/18 17:10:44 User: admin  Cart weighed> Gross: 11 lbs.  Prev. Gross: 10    Actual net: 1    % Diff: -83 %
+2025/09/18 17:10:52 User: admin  REASONABILITY TEST FAILED!!! -83% Diff. exceeds +/- 50% limit
+                                 Selected item: Blanket (Black)    Quantity: 1    ACPW: 6.00    Calc. Net Wt: 6.0
+                                 Curr. Gross Wt: 11    Prev. Gross Wt: 10  Yogesh Prev. Gross: : 10    Actual Net Wt: 1    % Diff: -83 %
+2025/09/18 17:10:52 User: admin  Item: Blanket (Black) programmatically deleted
+2025/09/18 17:10:58 User: admin  Item selected> Duvet cover (King)    ACPW: 2.69 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/18 17:11:01 User: admin  Quantity (Physical count): 1    Calc. net: 2.7 lbs.
+2025/09/18 17:11:03 User: admin  Cart weighed> Gross: 15 lbs.  Prev. Gross: 10    Actual net: 5 lbs.    % Diff: 86 %
+2025/09/18 17:11:18 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 15 lbs.    Cart Net: 15 lbs.    BCT Printed: 970248
+
+2025/09/18 17:11:53 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 970248   From <Plant> To JW Marriott
+
+2025/09/18 17:11:53 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/09/18 17:30:05 User: admin  Cart Packer program closed------------------------------------------------------

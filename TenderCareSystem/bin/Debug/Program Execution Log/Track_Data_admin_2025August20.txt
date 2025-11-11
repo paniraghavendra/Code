@@ -1,0 +1,66 @@
+8/20/2025 12:07:50 PM  User : admin  User Login
+8/20/2025 12:07:56 PM  User : admin  System\Settings
+8/20/2025 12:08:21 PM  User : admin  System\Users
+8/20/2025 12:09:25 PM  User : admin  System\Customer Users
+8/20/2025 12:10:47 PM  User : admin  System\Change Password
+8/20/2025 12:10:59 PM  User : admin  System\Settings
+8/20/2025 12:15:03 PM  User : admin  System\Logs\Email Log
+8/20/2025 12:18:19 PM  User : admin  System\Logs\Event Log
+8/20/2025 12:20:07 PM  User : admin  System\Logs\Error Log
+8/20/2025 12:20:24 PM  User : admin  System\Logs\Error Log
+8/20/2025 12:20:38 PM  User : admin  System\Logs\Pickup Email Log
+8/20/2025 12:22:14 PM  User : admin  Billing\Ancillary Charges Editor
+8/20/2025 12:22:32 PM  User : admin  Billing\Ancillary Charges Applier
+8/20/2025 12:25:20 PM  User : admin  Carts && Hanger BarsCart Audit Log
+8/20/2025 12:25:31 PM  User : admin  Carts && Hanger Bars\Cart Colors Editor
+8/20/2025 12:25:41 PM  User : admin  Carts && Hanger Bars\Direct Transfer
+8/20/2025 12:25:55 PM  User : admin  Carts && Hanger Bars\Carts Editor
+8/20/2025 12:26:27 PM  User : admin  Carts && Hanger Bars\Carts Editor
+8/20/2025 12:26:54 PM  User : admin  Carts && Hanger Bars\Maintenance
+8/20/2025 12:27:07 PM  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+8/20/2025 12:27:17 PM  User : admin  Plant2\ Diganta's PC\Carts && Hanger BarsReports
+8/20/2025 12:27:28 PM  User : admin  Carts && Hanger Bars\Reports\Cart Scanner for DM's
+8/20/2025 12:27:37 PM  User : admin  Carts && Hanger Bars\Reports\By Location Aging Summary
+8/20/2025 12:27:47 PM  User : admin  Carts && Hanger Bars\Reports\Manual Transfer Report
+8/20/2025 12:27:56 PM  User : admin  Hanger Bar Tracking\Hanger Bar Tracking
+8/20/2025 12:28:13 PM  User : admin  Cart Error Logs\Cart Error Logs
+8/20/2025 12:28:27 PM  User : admin  Carts && Hanger Bars\Size
+8/20/2025 12:28:35 PM  User : admin  Hanger Bar Editor\Hanger Bar Editor
+8/20/2025 12:28:52 PM  User : admin  Customers\Cost Centers
+8/20/2025 12:28:59 PM  User : admin  Customers\Editor
+8/20/2025 12:29:40 PM  User : admin  Service Requests\Service Requests
+8/20/2025 12:29:51 PM  User : admin  Linen Items\Editor
+8/20/2025 12:30:06 PM  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+8/20/2025 12:30:12 PM  User : admin  Linen Items\Data Change Tracking
+8/20/2025 12:30:27 PM  User : admin  Linen Items\Initial Scan
+8/20/2025 12:30:37 PM  User : admin  Linen Items\Linen Item Categories
+8/20/2025 12:30:46 PM  User : admin  Linen Items\New Linen &Inventory On Hand
+8/20/2025 12:31:16 PM  User : admin  Linen Items\Reports\% Avg. Representation
+8/20/2025 12:31:24 PM  User : admin  Linen Items\Reports\Key Items Evaluator
+8/20/2025 12:31:30 PM  User : admin  Contracted Linen Items Report\Reports\Contracted Linen Items Report
+8/20/2025 12:31:36 PM  User : admin  Linen Items\Tracked Items Editor
+8/20/2025 12:32:32 PM  User : admin  Production\Cart Packer
+8/20/2025 12:34:13 PM  User : admin  Production\Cart Packer
+8/20/2025 12:34:49 PM  User : admin  Production\Clean Shipping
+8/20/2025 12:35:12 PM  User : admin  Production\Clean Shipping
+8/20/2025 12:35:44 PM  User : admin  Production\Delivery Manifests
+8/20/2025 12:36:43 PM  User : admin  Production\Soil Receiving\Carts
+8/20/2025 12:36:53 PM  User : admin  Production\Soil Receiving\Tracked Items
+8/20/2025 12:37:16 PM  User : admin  Plant Efficiency\Supplies\Editor
+8/20/2025 12:37:30 PM  User : admin  Plant Efficiency\Supplies\Inventory Level
+8/20/2025 12:37:49 PM  User : admin  Plant Efficiency\Utilities\Editor
+8/20/2025 12:37:58 PM  User : admin  Plant Efficiency\Utilities\Meter Readings
+8/20/2025 12:38:07 PM  User : admin  Plant Efficiency\Labor\Daily Values
+8/20/2025 12:38:14 PM  User : admin  Plant Efficiency\Parking Lot
+8/20/2025 12:38:21 PM  User : admin  To Do's List\To Do's List
+8/20/2025 12:38:45 PM  User : admin  Plant Maintenance\Assets
+8/20/2025 12:38:54 PM  User : admin  Plant Maintenance\Vendor
+8/20/2025 12:39:00 PM  User : admin  Plant Maintenance\Asset Group
+8/20/2025 12:39:06 PM  User : admin  Plant Maintenance\Type
+8/20/2025 12:39:14 PM  User : admin  Plant Maintenance\Subassembly
+8/20/2025 12:39:20 PM  User : admin  Plant Maintenance\Designation
+8/20/2025 12:39:29 PM  User : admin  Help\About
+8/20/2025 12:39:38 PM  User : admin  Help\Diagnostics\Serial Communications
+8/20/2025 12:39:52 PM  User : admin  Help\User Guide\Emails
+8/20/2025 12:40:07 PM  User : admin  Version History\Version History
+8/20/2025 3:35:22 PM  User : admin  User Login

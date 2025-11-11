@@ -1,0 +1,15 @@
+2022/08/02 09:14:52 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-153607
+2022/08/02 20:19:55 User: admin  Cart ID#9994 From Hyatt MM To <Plant> SR-153607
+2022/08/12 14:24:00 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-154105
+2022/08/12 14:24:28 User: admin  Cart ID#9996 From Hyatt MM To <Plant> SR-154105
+2022/09/19 07:43:55 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155291
+2022/09/19 09:50:38 User: admin  Cart ID#9996 From JW Marriott To <Plant> SR-155291
+2022/09/19 13:01:11 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155291
+2022/09/26 12:58:26 User: admin  Cart ID#9996 From JW Marriott To <Plant> SR-155490
+2022/09/26 13:47:47 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155491
+2022/09/26 14:17:07 User: admin  Cart ID#9996 From Four Seasons To <Plant> SR-155492
+2022/09/26 14:22:23 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155493
+2022/09/26 14:29:35 User: admin  Cart ID#9997 From Langham To <Plant> SR-155494
+2022/09/26 14:33:56 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155495
+2022/09/26 14:38:39 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155496
+2022/09/26 20:24:33 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155497

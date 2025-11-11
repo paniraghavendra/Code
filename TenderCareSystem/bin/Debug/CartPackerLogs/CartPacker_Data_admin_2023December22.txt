@@ -1,0 +1,73 @@
+
+2023/12/22 12:46:50 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/22 12:46:52 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2023/12/22 12:47:05 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-946365
+2023/12/22 12:47:05 User: admin  [Next Item] button programatically clicked
+2023/12/22 12:47:28 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/22 12:47:28 User: admin  Quantity (Physical count): 3    Calc. net: 2.1 lbs.
+2023/12/22 12:47:36 User: admin  Cart weighed> Gross: 149 lbs.  Tare: 146 lbs.    Actual net: 3 lbs.    % Diff: 43 %
+2023/12/22 12:47:44 User: admin  [Next Cart] button clicked> Cart ID#2346    Cart Gross: 149 lbs.    Cart Net: 3 lbs.    CCT Printed: 774323
+
+2023/12/22 12:48:06 User: admin  Hyatt MM  Cart ID kbd#2346    CCT Printed: 774323   From <Plant> To Hyatt MM
+
+2023/12/22 12:48:06 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/12/22 12:48:39 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/22 13:19:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/12/22 13:19:43 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/22 13:25:53 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/22 13:25:59 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2023/12/22 13:26:09 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-946366
+2023/12/22 13:26:10 User: admin  [Next Item] button programatically clicked
+2023/12/22 13:26:35 User: admin  Item selected> Hotel Property    ACPW: 150 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/22 13:26:35 User: admin  Quantity (Physical count): 3    Calc. net: 450 lbs.
+2023/12/22 13:26:40 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 145 lbs.    Actual net: 0    % Diff: 0 %
+2023/12/22 13:26:40 User: admin  [Next Cart] button clicked> Cart ID#2345    Cart Gross: 150 lbs.    Cart Net: 5 lbs.    CCT Printed: 774324
+
+2023/12/22 13:26:54 User: admin  Hyatt MM  Cart ID kbd#2345    CCT Printed: 774324   From <Plant> To Hyatt MM
+
+2023/12/22 13:26:54 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/12/22 13:27:23 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/22 16:11:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/22 16:11:45 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2023/12/22 16:11:55 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-946367
+2023/12/22 16:11:55 User: admin  [Next Item] button programatically clicked
+2023/12/22 16:12:09 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/22 16:12:09 User: admin  Quantity (Physical count): 2    Calc. net: 1.6 lbs.
+2023/12/22 16:12:11 User: admin  Cart weighed> Gross: 102 lbs.  Tare: 100 lbs.    Actual net: 2 lbs.    % Diff: 25 %
+2023/12/22 16:12:18 User: admin  [Next Cart] button clicked> Cart ID#9997    Cart Gross: 102 lbs.    Cart Net: 2 lbs.    CCT Printed: 774325
+
+2023/12/22 16:12:32 User: admin  JW Marriott  Cart ID kbd#9997    CCT Printed: 774325   From <Plant> To JW Marriott
+
+2023/12/22 16:12:32 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/12/22 16:12:35 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/22 16:16:29 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/22 16:16:34 User: admin  Customer selected> Hampton Inn && Suites / Homewood Suites    Default cost center: Rooms    Default linen stage: Circulating
+2023/12/22 16:16:43 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-946368
+2023/12/22 16:16:44 User: admin  [Next Item] button programatically clicked
+2023/12/22 16:17:06 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/22 16:17:06 User: admin  Quantity (Physical count): 2    Calc. net: 1.5 lbs.
+2023/12/22 16:17:08 User: admin  Cart weighed> Gross: 102 lbs. Tare: 100 lbs.    Actual net: 2 lbs.    % Diff: 35 %
+2023/12/22 16:17:49 User: admin  Item Deleted: Bath mat
+2023/12/22 16:18:46 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/22 16:18:46 User: admin  Quantity (Physical count): 3    Calc. net: 2.2 lbs.
+2023/12/22 16:18:51 User: admin  Cart weighed> Gross: 103 lbs.  Tare: 100 lbs.    Actual net: 1 lbs.    % Diff: -55 %
+2023/12/22 16:19:00 User: admin  [Discard Item ] button clicked> 
+2023/12/22 16:20:52 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/22 16:20:52 User: admin  Quantity (Physical count): 3    Calc. net: 2.2 lbs.
+2023/12/22 16:19:08 User: admin  Cart weighed> Gross: 103 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/12/22 16:21:13 User: admin  Item Deleted: Bath mat
+2023/12/22 16:20:52 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/22 16:22:51 User: admin  Quantity (Physical count): 3    Calc. net: 2.2 lbs.
+2023/12/22 16:19:08 User: admin  Cart weighed> Gross: 103 lbs. Tare: 100 lbs.    Actual net: 1 lbs.    % Diff: -55 %
+2023/12/22 16:23:11 User: admin  Item Deleted: Bath mat
+2023/12/22 16:23:13 User: admin   Cart #9997 cancelled
+
+2023/12/22 16:46:25 User: admin  Cart Packer program closed------------------------------------------------------

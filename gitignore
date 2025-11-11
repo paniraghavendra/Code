@@ -1,0 +1,25 @@
+# Build outputs
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+# VS cache & user settings
+.vs/
+*.user
+*.suo
+*.psess
+
+# NuGet/packages
+packages/
+*.nupkg
+*.snupkg
+
+# Design-time/build caches
+*.cache
+*.FileListAbsolute.txt
+DesignTimeResolveAssemblyReferences*.cache
+
+# Logs/temp
+*.log
+*.tmp

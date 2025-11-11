@@ -1,0 +1,19 @@
+11/23/2019 8:30:31 AM  User : admin  User Login
+11/23/2019 8:33:21 AM  User : admin  Carts\Editor
+11/23/2019 8:34:01 AM  User : admin  Customers\Editor
+11/23/2019 8:34:25 AM  User : admin  Carts\Editor
+11/23/2019 8:46:44 AM  User : admin  Exit
+11/23/2019 8:57:08 AM  User : admin  User Login
+11/23/2019 8:57:18 AM  User : admin  Production\Cart Packer
+11/23/2019 8:57:32 AM  User : admin  Production\Delivery Manifests
+11/23/2019 8:58:33 AM  User : admin  Production\Delivery Manifests
+11/23/2019 8:58:48 AM  User : admin  Exit
+11/23/2019 9:03:45 AM  User : admin  User Login
+11/23/2019 9:03:55 AM  User : admin  Customers\Editor
+11/23/2019 9:04:18 AM  User : admin  Carts\Editor
+11/23/2019 9:46:10 AM  User : admin  User Login
+11/23/2019 9:46:15 AM  User : admin  Carts\Editor
+11/23/2019 9:47:36 AM  User : admin  Production\Delivery Manifests
+11/23/2019 9:50:09 AM  User : admin  Production\Delivery Manifests
+11/23/2019 9:50:15 AM  User : admin  Production\Cart Packer
+11/23/2019 9:51:54 AM  User : admin  Production\Delivery Manifests

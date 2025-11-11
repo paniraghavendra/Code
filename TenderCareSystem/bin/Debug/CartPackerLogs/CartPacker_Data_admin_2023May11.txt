@@ -1,0 +1,21 @@
+
+2023/05/11 18:12:19 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/11 18:12:19 User: admin  Customer selected> Langham    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/11 18:12:36 User: admin  Cart identified> #2376  Tare: 156 lbs.  Record: CS-848393
+2023/05/11 18:12:37 User: admin  [Next Item] button programatically clicked
+Customer selected> Langham    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/11 18:12:43 User: admin  Cart identified> #2376  Tare: 156 lbs.  Record: CS-848393
+2023/05/11 18:12:43 User: admin  [Next Item] button programatically clicked
+2023/05/11 18:12:43 User: admin  [Next Cart] button clicked> Cart ID#2376    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 
+
+2023/05/11 18:12:52 User: admin  Langham  Cart ID kbd#2376    CCT Printed:    From <Plant> To Langham
+
+2023/05/11 18:12:52 User: admin  Cart Packer program continued~~~~~~Customer: Langham~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/05/11 18:12:59 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/11 19:35:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/05/11 19:37:39 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/05/11 19:37:41 User: admin  Cart Packer program closed------------------------------------------------------

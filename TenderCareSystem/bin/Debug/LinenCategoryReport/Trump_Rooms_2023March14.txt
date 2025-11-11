@@ -1,0 +1,16 @@
+    Production of Key Linen Items by Linen Item Category
+
+
+  Date : 01/Jan/2022      Generated : 03/14/2023 22:45:38
+
+  Customer : Trump        Cost Center : Rooms
+
+  Linen Item Category                      Quantity 
+  --------------------                   ---------------
+
+  Bathrobes                                        73
+  Bed Covers                                       31
+  Duvet Covers                                     83
+                                          --------------
+
+  Total --->                                      187

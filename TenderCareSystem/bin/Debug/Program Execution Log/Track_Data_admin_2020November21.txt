@@ -1,0 +1,35 @@
+11/21/2020 11:34:33 AM  User : admin  User Login
+11/21/2020 11:35:24 AM  User : admin  Customers\Editor
+11/21/2020 11:38:27 AM  User : admin  User Login
+11/21/2020 11:48:40 AM  User : admin  User Login
+11/21/2020 11:48:47 AM  User : admin  Production\Soil Receiving\Carts
+11/21/2020 11:49:53 AM  User : admin  Production\Clean Shipping
+11/21/2020 11:50:10 AM  User : admin  Production\Soil Receiving\Tracked Items
+11/21/2020 11:50:19 AM  User : admin  Production\Soil Receiving\Carts
+11/21/2020 12:09:04 PM  User : admin  User Login
+11/21/2020 12:09:12 PM  User : admin  Production\Soil Receiving\Carts
+11/21/2020 12:20:05 PM  User : admin  Production\Soil Receiving\Carts
+11/21/2020 12:31:45 PM  User : admin  User Login
+11/21/2020 12:32:15 PM  User : admin  Production\Reports\Clean Shipping
+11/21/2020 12:32:35 PM  User : admin  Carts\Reports\Cart History
+11/21/2020 1:12:50 PM  User : admin  User Login
+11/21/2020 1:13:35 PM  User : admin  Production\Reports\Soil Receiving
+11/21/2020 1:50:04 PM  User : admin  Production\Cart Packer
+11/21/2020 1:51:00 PM  User : admin  Carts\Maintenance
+11/21/2020 1:51:17 PM  User : admin  Carts\Editor
+11/21/2020 2:00:34 PM  User : admin  Customers\Editor
+11/21/2020 2:00:53 PM  User : admin  Production\Assign Carts
+11/21/2020 2:00:59 PM  User : admin  Production\Cart Packer
+11/21/2020 2:01:28 PM  User : admin  Production\Delivery Manifests
+11/21/2020 2:08:20 PM  User : admin  Production\Reports\Soil Receiving
+11/21/2020 2:09:59 PM  User : admin  Production\Reports\Clean Shipping
+11/21/2020 2:11:23 PM  User : admin  Production\Soil Receiving\Carts
+11/21/2020 2:20:32 PM  User : admin  User Login
+11/21/2020 2:20:45 PM  User : admin  Production\Soil Receiving\Carts
+11/21/2020 2:27:34 PM  User : admin  User Login
+11/21/2020 2:27:43 PM  User : admin  Carts\Maintenance
+11/21/2020 2:28:00 PM  User : admin  CartsCart Audit Log
+11/21/2020 2:28:21 PM  User : admin  Production\Assign Carts
+11/21/2020 2:28:26 PM  User : admin  Production\Cart Packer
+11/21/2020 3:11:43 PM  User : admin  User Login
+11/21/2020 3:12:00 PM  User : admin  Carts\Reports\Cart History

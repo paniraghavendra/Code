@@ -1,0 +1,24 @@
+
+2025/07/29 18:55:46 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/29 18:57:29 User: admin  Customer selected> Hyatt Regency Chicago East Tower    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/29 18:58:16 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-1142278
+2025/07/29 18:58:17 User: admin  [Next Item] button programatically clicked
+Customer selected> Hyatt Regency Chicago East Tower    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/29 18:59:15 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-1142278
+2025/07/29 18:59:16 User: admin  [Next Item] button programatically clicked
+
+2025/07/29 18:59:31 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/07/29 20:16:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/29 20:16:30 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/29 20:17:08 User: admin  Cart identified> #3126  Tare: 40 lbs.  Record: CS-1142278
+2025/07/29 20:17:09 User: admin  [Next Item] button programatically clicked
+2025/07/29 20:17:17 User: admin  Item selected> Bath mat    ACPW: 0.95 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/07/29 20:17:20 User: admin  Cart weighed> Gross: 100 lbs.  Tare: 40 lbs.    Actual net: 60 lbs.    Quantity (Estimated): 63
+2025/07/29 20:17:38 User: admin  [Next Cart] button clicked> Cart ID#3126    Cart Gross: 100 lbs.    Cart Net: 60 lbs.    CCT Printed: 970236
+
+2025/07/29 20:17:50 User: admin  AC Chicago Hotel  Cart ID kbd#3126    CCT Printed: 970236   From <Plant> To AC Chicago Hotel
+
+2025/07/29 20:17:50 User: admin  Cart Packer program continued~~~~~~Customer: AC Chicago Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/07/29 20:17:53 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,107 @@
+
+2024/01/28 12:54:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 12:54:27 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 12:54:37 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-956002
+2024/01/28 12:54:37 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 12:58:49 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 12:58:50 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 12:59:02 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-956002
+2024/01/28 12:59:02 User: admin  [Next Item] button programatically clicked
+2024/01/28 12:59:04 User: admin  Item selected> Bath towel    ACPW: 1.23 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/01/28 13:02:37 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2024/01/28 13:02:37 User: admin  Item Deleted: Bath towel
+
+2024/01/28 13:02:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/28 13:02:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 13:02:42 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 13:02:51 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-956002
+2024/01/28 13:02:52 User: admin  [Next Item] button programatically clicked
+2024/01/28 13:02:53 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/01/28 13:12:45 User: admin  Cart weighed>  Tare: 145 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2024/01/28 13:12:45 User: admin  Item Deleted: Bath mat
+
+2024/01/28 13:12:47 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/28 13:15:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 13:15:45 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 13:15:55 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-956002
+2024/01/28 13:15:56 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 13:58:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 13:58:06 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 13:58:18 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-956002
+2024/01/28 13:58:19 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 13:59:47 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/28 13:59:50 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 13:59:51 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 13:59:59 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-956002
+2024/01/28 14:00:00 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 14:04:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 14:04:50 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 14:05:01 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-956002
+2024/01/28 14:05:02 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 14:06:15 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 14:06:16 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 14:06:24 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-956002
+2024/01/28 14:06:25 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 15:20:11 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 15:20:12 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 15:20:25 User: admin  Cart identified> #2341  Tare: 141 lbs.  Record: CS-956002
+2024/01/28 15:20:26 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 15:24:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 15:24:48 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 15:24:57 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-956002
+2024/01/28 15:24:58 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 15:25:18 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/28 15:25:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 15:25:55 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 15:26:05 User: admin  Cart identified> #2354  Tare: 128 lbs.  Record: CS-956002
+2024/01/28 15:26:06 User: admin  [Next Item] button programatically clicked
+Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 15:39:33 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-956002
+2024/01/28 15:39:34 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 15:39:52 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/28 16:05:10 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 16:05:12 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 16:05:44 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-956002
+2024/01/28 16:05:45 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 16:10:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 16:11:56 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 16:12:11 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-956002
+2024/01/28 16:12:12 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 16:12:33 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/28 19:20:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 19:20:09 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 19:20:19 User: admin  Cart identified> #2357  Tare: 157 lbs.  Record: CS-956002
+2024/01/28 19:20:20 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 19:21:15 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/28 19:25:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 19:25:51 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 19:26:01 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-956002
+2024/01/28 19:26:02 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 19:26:49 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/28 23:36:46 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/28 23:36:49 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/28 23:36:59 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-956002
+2024/01/28 23:37:00 User: admin  [Next Item] button programatically clicked
+
+2024/01/28 23:40:17 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,41 @@
+2025/09/13 01:59:31 User: admin  Marriott Marquis  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Marriott Marquis
+2025/09/13 02:08:49 User: admin  Marriott Marquis  Cart ID#-1    BCT Printed: 970239  From <Plant> To Pending Manifest for Marriott Marquis
+2025/09/13 02:39:03 User: admin  Marriott Marquis  Cart ID#-2    BCT Printed: 970240  From <Plant> To Pending Manifest for Marriott Marquis
+2025/09/13 19:27:13 User: admin  Langham  Cart ID#-1    BCT Printed: 970241  From <Plant> To Pending Manifest for Langham
+2025/09/15 18:11:01 User: admin  Langham  Cart ID#-2    BCT Printed: 970242  From <Plant> To Pending Manifest for Langham
+2025/09/15 20:07:59 User: admin  Chicago Athletic Club  Cart ID#-1    BCT Printed: 970243  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/09/16 17:25:00 User: admin  Langham  Cart ID#-3    BCT Printed: 970244  From <Plant> To Pending Manifest for Langham
+2025/09/16 18:38:36 User: admin  Westin O'Hare Rosemont  Cart ID#-1    BCT Printed: 970245  From <Plant> To Pending Manifest for Westin O'Hare Rosemont
+2025/09/16 18:54:44 User: admin  Westin O'Hare Rosemont  Cart ID#-2    BCT Printed: 970246  From <Plant> To Pending Manifest for Westin O'Hare Rosemont
+2025/09/18 17:05:53 User: admin  Westin O'Hare Rosemont  Cart ID#-3    BCT Printed: 970247  From <Plant> To Pending Manifest for Westin O'Hare Rosemont
+2025/09/18 17:11:53 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 970248  From <Plant> To Pending Manifest for JW Marriott
+2025/09/19 13:17:26 User: admin  Chicago Athletic Club  Cart ID#1829    CCT Printed: 970249  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/09/19 15:22:34 User: admin  Chicago Athletic Club  Cart ID#3924    CCT Printed: 970250  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/09/19 15:43:25 User: admin  Chicago Athletic Club  Cart ID#3923    CCT Printed: 970251  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/09/19 15:51:19 User: admin  Chicago Athletic Club  Cart ID#3922    CCT Printed: 970252  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/09/19 16:01:40 User: admin  Trump  Cart ID#3921    CCT Printed: 970253  From <Plant> To Pending Manifest for Trump
+2025/09/19 16:32:30 User: admin  JW Marriott  Cart ID#-2    BCT Printed: 970254  From <Plant> To Pending Manifest for JW Marriott
+2025/09/19 16:37:16 User: admin  JW Marriott  Cart ID#3920    CCT Printed: 970255  From <Plant> To Pending Manifest for JW Marriott
+2025/09/19 16:58:44 User: admin  Chicago Athletic Club  Cart ID#-2    BCT Printed: 970256  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/09/19 18:24:29 User: admin  Westin O'Hare Rosemont  Cart ID#-4    BCT Printed: 970257  From <Plant> To Pending Manifest for Westin O'Hare Rosemont
+2025/09/19 18:26:07 User: admin  AC Chicago Hotel  Cart ID#-2    BCT Printed:   From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/09/19 18:28:56 User: admin  Marriott Marquis  Cart ID#-2    BCT Printed: 970258  From <Plant> To Pending Manifest for Marriott Marquis
+2025/09/21 02:06:00 User: admin  Cart ID#1829 From 21C Museum Hotel To <Plant> SR-335827
+2025/09/21 02:06:33 User: admin  Cart ID#3821 From 21C Museum Hotel To <Plant> SR-335828
+2025/09/21 02:07:19 User: admin  Cart ID#3824 From 21C Museum Hotel To <Plant> SR-335829
+2025/09/21 02:30:18 User: admin  Cart ID#1829 From AC Chicago Hotel To <Plant> SR-335830
+2025/09/21 02:31:13 User: admin  Cart ID#3821 From AC Chicago Hotel To <Plant> SR-335831
+2025/09/21 02:33:04 User: admin  Cart ID#3823 From AC Chicago Hotel To <Plant> SR-335832
+2025/09/21 02:34:25 User: admin  Cart ID#3820 From AC Chicago Hotel To <Plant> SR-335833
+2025/09/21 15:12:52 User: admin  Cart ID#1829 From EcoBrite To <Plant> SR-335834
+2025/09/21 15:13:36 User: admin  Cart ID#3821 From EcoBrite To <Plant> SR-335835
+2025/09/21 17:32:53 User: admin  Chicago Athletic Club  Cart ID#-3    BCT Printed: 970259  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/09/24 13:29:02 User: admin  21C Museum Hotel  Cart ID#1829    CCT Printed: 970260  From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/09/25 17:25:17 User: admin  Four Seasons  Cart ID#3120    CCT Printed: 970261  From <Plant> To Pending Manifest for Four Seasons
+2025/09/25 17:28:09 User: admin  Four Seasons  Cart ID#3121    CCT Printed: 970262  From <Plant> To Pending Manifest for Four Seasons
+2025/09/26 14:38:11 User: admin  Chicago Athletic Club  Cart ID#3823    CCT Printed: 970263  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/09/26 14:40:47 User: admin  Chicago Athletic Club  Cart ID#3824    CCT Printed: 970264  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/11/07 12:52:10 User: admin  AC Chicago Hotel  Cart ID#-1    BCT Printed: 970288  From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/11/07 12:53:42 User: admin  AC Chicago Hotel  Cart ID#3832    CCT Printed: 970289  From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/11/07 12:54:34 User: admin  Cart ID#-1 From <Plant> To AC Chicago Hotel DM-300099
+2025/11/07 12:54:34 User: admin  Cart ID#3832 From <Plant> To AC Chicago Hotel DM-300099

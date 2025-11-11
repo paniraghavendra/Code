@@ -1,0 +1,51 @@
+
+2023/12/19 14:53:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/12/19 15:41:01 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/12/19 15:48:25 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/12/19 16:00:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/12/19 16:03:25 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/19 16:07:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/12/19 16:08:32 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/19 16:10:02 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/19 16:14:07 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 
+
+2023/12/19 16:14:09 User: admin  Heart-O-Chicago  Cart ID#-1    BCT Printed:    From <Plant> To Heart-O-Chicago
+
+2023/12/19 16:14:09 User: admin  Cart Packer program continued~~~~~~Customer: Heart-O-Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/12/19 16:14:33 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/19 18:21:30 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/19 18:21:57 User: admin  Item selected> Hotel Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/19 18:21:57 User: admin  Quantity (Physical count): 2    Calc. net: 10 lbs.
+2023/12/19 18:22:07 User: admin  Cart weighed> Gross: 5 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/12/19 18:22:07 User: admin  [Discard Item ] button clicked> 
+2023/12/19 18:22:36 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/19 18:22:36 User: admin  Quantity (Physical count): 5    Calc. net: 3.7 lbs.
+2023/12/19 18:22:41 User: admin  Cart weighed> Gross: 5 lbs.  Prev. Gross: 5    Actual net: 0    % Diff: 0 %
+2023/12/19 18:22:41 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 5 lbs.    Cart Net: 5 lbs.    BCT Printed: 
+
+2023/12/19 18:22:44 User: admin  Marriott MM  Cart ID#-1    BCT Printed:    From <Plant> To Marriott MM
+
+2023/12/19 18:22:44 User: admin  Cart Packer program continued~~~~~~Customer: Marriott MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/12/19 18:22:49 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/19 18:22:57 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/12/19 19:10:35 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/19 19:10:37 User: admin  Customer selected> Hyatt Regency Chicago East Tower    Default cost center: Rooms    Default linen stage: Circulating
+2023/12/19 19:10:52 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-946352
+2023/12/19 19:10:53 User: admin  [Next Item] button programatically clicked
+2023/12/19 19:11:14 User: admin  Item selected> Bath mat (Beige)    ACPW: 0.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/12/19 19:11:14 User: admin  Quantity (Physical count): 4    Calc. net: 3.0 lbs.
+2023/12/19 19:12:54 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/12/19 19:12:54 User: admin  Item Deleted: Bath mat (Beige)
+2023/12/19 19:13:03 User: admin   Cart #9997 cancelled

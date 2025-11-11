@@ -1,0 +1,21 @@
+10/10/2023 11:02:07  User : admin  User Login
+10/10/2023 11:02:59  User : admin  Carts\Reports\Cart Scanner For DM's
+10/10/2023 11:03:07  User : admin  Production\Cart Packer
+10/10/2023 16:02:53  User : admin  User Login
+10/10/2023 16:03:14  User : admin  System\Users
+10/10/2023 16:03:41  User : admin  System\Change Password
+10/10/2023 16:05:07  User : admin  Production\Cart Packer
+10/10/2023 16:05:43  User : admin  Customers\Cost Centers
+10/10/2023 16:06:10  User : admin  Service Requests\Service Requests
+10/10/2023 16:07:23  User : admin  Production\Cart Packer
+10/10/2023 16:08:04  User : admin  Production\Clean Shipping
+10/10/2023 16:08:23  User : admin  Production\Delivery Manifests
+10/10/2023 16:09:53  User : admin  Invoicing\Invoicing
+10/10/2023 16:10:06  User : admin  Plant Efficiency\Utilities\Editor
+10/10/2023 16:10:17  User : admin  Plant Efficiency\Parking Lot
+10/10/2023 16:10:28  User : admin  Plant Maintenance\Vendor
+10/10/2023 16:10:43  User : admin  Help\Diagnostics\Serial Communications
+10/10/2023 16:11:09  User : admin  Version History\Version History
+10/10/2023 16:32:23  User : admin  LogOut
+10/10/2023 21:05:25  User : admin  User Login
+10/10/2023 21:06:19  User : admin  Production\Cart Packer

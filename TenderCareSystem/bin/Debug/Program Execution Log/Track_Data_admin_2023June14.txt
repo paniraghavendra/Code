@@ -1,0 +1,10 @@
+06/14/2023 07:24:19  User : admin  User Login
+06/14/2023 07:24:25  User : admin  Production\Soil Receiving\Carts
+06/14/2023 07:45:49  User : admin  LogOut
+06/14/2023 08:02:44  User : admin  User Login
+06/14/2023 08:03:05  User : admin  Production\Delivery Manifests
+06/14/2023 08:24:14  User : admin  LogOut
+06/14/2023 09:20:00  User : admin  User Login
+06/14/2023 09:20:05  User : admin  Production\Delivery Manifests
+06/14/2023 09:41:30  User : admin  LogOut
+06/14/2023 21:10:44  User : admin  User Login

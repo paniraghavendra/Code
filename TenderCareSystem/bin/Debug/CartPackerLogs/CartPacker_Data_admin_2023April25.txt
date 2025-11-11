@@ -1,0 +1,29 @@
+
+2023/04/25 22:40:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/04/25 22:40:39 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/25 22:53:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/25 22:53:38 User: admin  Customer selected> Hyatt Regency Chicago West Tower    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/25 22:53:55 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-848372
+2023/04/25 22:53:57 User: admin  [Next Item] button programatically clicked
+2023/04/25 22:53:59 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/04/25 22:54:01 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 146 lbs.    Actual net: 4 lbs.    Quantity (Estimated): 6
+2023/04/25 22:54:07 User: admin  [Next Cart] button clicked> Cart ID#2346    Cart Gross: 150 lbs.    Cart Net: 4 lbs.    CCT Printed: 676329
+
+2023/04/25 22:55:06 User: admin  Hyatt Regency Chicago West Tower  Cart ID kbd#2346    CCT Printed: 676329   From <Plant> To Hyatt Regency Chicago West Tower
+
+2023/04/25 22:55:06 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency Chicago West Tower~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/04/25 22:55:09 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/25 22:55:20 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-848372
+2023/04/25 22:55:20 User: admin  [Next Item] button programatically clicked
+2023/04/25 22:55:24 User: admin  Item selected> Bathrobe    ACPW: 3.85 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/25 22:55:27 User: admin  Quantity (Physical count): 1    Calc. net: 3.9 lbs.
+2023/04/25 22:55:28 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 146 lbs.    Actual net: 4 lbs.    % Diff: 4 %
+2023/04/25 22:55:34 User: admin  [Next Cart] button clicked> Cart ID#2346    Cart Gross: 150 lbs.    Cart Net: 4 lbs.    CCT Printed: 676330
+
+2023/04/25 23:01:24 User: admin  Hyatt MM  Cart ID kbd#2346    CCT Printed: 676330   From <Plant> To Hyatt MM
+
+2023/04/25 23:01:24 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/04/25 23:14:29 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,50 @@
+11/16/2019 8:34:16 AM  User : admin  User Login
+11/16/2019 8:34:24 AM  User : admin  Production\Clean Shipping
+11/16/2019 8:35:13 AM  User : admin  LogOut
+11/16/2019 8:36:56 AM  User : admin  User Login
+11/16/2019 8:37:05 AM  User : admin  Carts\Editor
+11/16/2019 10:00:13 AM  User : admin  User Login
+11/16/2019 10:00:20 AM  User : admin  Carts\Editor
+11/16/2019 10:00:49 AM  User : admin  Exit
+11/16/2019 10:01:35 AM  User : admin  User Login
+11/16/2019 10:01:39 AM  User : admin  Carts\Editor
+11/16/2019 10:02:45 AM  User : admin  Exit
+11/16/2019 10:23:36 AM  User : admin  User Login
+11/16/2019 10:23:38 AM  User : admin  Carts\Editor
+11/16/2019 10:26:34 AM  User : admin  Exit
+11/16/2019 10:30:20 AM  User : admin  User Login
+11/16/2019 10:34:40 AM  User : admin  Production\Delivery Manifests
+11/16/2019 10:48:30 AM  User : admin  Production\Cart Packer
+11/16/2019 10:49:50 AM  User : admin  Production\Clean Shipping
+11/16/2019 10:58:11 AM  User : admin  User Login
+11/16/2019 10:58:15 AM  User : admin  Production\Delivery Manifests
+11/16/2019 11:00:15 AM  User : admin  User Login
+11/16/2019 11:00:26 AM  User : admin  Production\Delivery Manifests
+11/16/2019 11:24:10 AM  User : admin  User Login
+11/16/2019 11:24:16 AM  User : admin  Production\Delivery Manifests
+11/16/2019 11:36:55 AM  User : admin  Carts\Editor
+11/16/2019 11:37:48 AM  User : admin  Customers\Editor
+11/16/2019 12:02:49 PM  User : admin  User Login
+11/16/2019 12:02:52 PM  User : admin  Production\Delivery Manifests
+11/16/2019 12:03:24 PM  User : admin  Exit
+11/16/2019 12:04:25 PM  User : admin  User Login
+11/16/2019 12:04:28 PM  User : admin  Production\Delivery Manifests
+11/16/2019 12:07:23 PM  User : admin  User Login
+11/16/2019 12:07:28 PM  User : admin  Production\Delivery Manifests
+11/16/2019 12:07:34 PM  User : admin  Production\Cart Packer
+11/16/2019 12:07:53 PM  User : admin  Production\Clean Shipping
+11/16/2019 12:08:12 PM  User : admin  Production\Clean Shipping
+11/16/2019 12:08:17 PM  User : admin  Production\Clean Shipping
+11/16/2019 12:08:22 PM  User : admin  Production\Cart Packer
+11/16/2019 12:09:22 PM  User : admin  Production\Delivery Manifests
+11/16/2019 12:10:29 PM  User : admin  User Login
+11/16/2019 12:10:34 PM  User : admin  Production\Cart Packer
+11/16/2019 12:10:53 PM  User : admin  Production\Clean Shipping
+11/16/2019 12:10:59 PM  User : admin  Production\Delivery Manifests
+11/16/2019 12:15:00 PM  User : admin  User Login
+11/16/2019 12:15:04 PM  User : admin  Production\Cart Packer
+11/16/2019 12:20:04 PM  User : admin  Production\Delivery Manifests
+11/16/2019 12:23:05 PM  User : admin  User Login
+11/16/2019 12:23:31 PM  User : admin  Production\Delivery Manifests
+11/16/2019 12:26:41 PM  User : admin  User Login
+11/16/2019 12:27:14 PM  User : admin  Production\Delivery Manifests

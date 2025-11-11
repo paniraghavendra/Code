@@ -1,0 +1,15 @@
+    Production of Key Linen Items by Linen Item Category
+
+
+  Date : 01/Jan/2022      Generated : 01/31/2023 15:46:14
+
+  Customer : <All>        Cost Center : Rooms
+
+  Linen Item Category                      Quantity 
+  --------------------                   ---------------
+
+  Bathrobes                                       393
+  Blankets                                         26
+                                          --------------
+
+  Total --->                                      419

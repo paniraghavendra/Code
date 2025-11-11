@@ -1,0 +1,7 @@
+
+2025/01/23 09:07:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/01/23 09:07:17 User: admin  Customer selected> EcoBrite    Default cost center: Rooms    Default linen stage: Circulating
+2025/01/23 09:07:20 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-1081986
+2025/01/23 09:07:22 User: admin  [Next Item] button programatically clicked
+
+2025/01/23 09:07:28 User: admin  Cart Packer program closed------------------------------------------------------

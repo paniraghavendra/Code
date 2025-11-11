@@ -1,0 +1,14 @@
+10/16/2023 18:30:13 , admin , During manual transfer, cart ID# 2399, current location was Test Customer 1
+10/17/2023 06:28:18 , admin , During manual transfer, cart ID# 2369, current location was Test Customer 1
+10/17/2023 06:30:50 , admin , During manual transfer, cart ID# 2699, current location was Test Customer 1
+10/17/2023 07:41:44 , admin , During manual transfer, cart ID# 2344, current location was Test Customer 1
+10/17/2023 14:56:23 , admin , During manual transfer, cart ID# 4353, current location was Test Customer 1
+10/18/2023 05:01:10 , admin , During manual transfer, cart ID# 2399, current location was Test Customer 1
+10/18/2023 05:04:10 , admin , During manual transfer, cart ID# 2345, current location was Test Customer 1
+10/18/2023 05:05:25 , admin , During manual transfer, cart ID# 2345, current location was Test Customer 1
+10/18/2023 22:42:10 , admin , During manual transfer, cart ID# 2345, current location was Test Customer 1
+10/20/2023 16:55:44 , admin , During manual transfer, cart ID# 2345, current location was Test Customer 1
+10/20/2023 17:05:15 , admin , During manual transfer, cart ID# 2345, current location was Test Customer 1
+10/20/2023 17:08:04 , admin , During manual transfer, cart ID# 9998, current location was Test Customer 1
+10/22/2023 19:47:39 , admin , During manual transfer, cart ID# 1234, current location was Test Customer 1
+10/23/2023 00:27:30 , admin , During manual transfer, cart ID# 11, current location was Test Customer 2

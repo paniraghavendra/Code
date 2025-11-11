@@ -1,0 +1,17 @@
+3/24/2020 3:05:13 PM  User : admin  User Login
+3/24/2020 3:05:19 PM  User : admin  Production\Soil Receiving\Carts
+3/24/2020 3:10:09 PM  User : admin  Production\Soil Receiving\Carts
+3/24/2020 3:59:12 PM  User : admin  User Login
+3/24/2020 3:59:18 PM  User : admin  Production\Soil Receiving\Carts
+3/24/2020 4:05:03 PM  User : admin  User Login
+3/24/2020 4:05:11 PM  User : admin  Production\Soil Receiving\Carts
+3/24/2020 4:21:21 PM  User : admin  User Login
+3/24/2020 4:21:27 PM  User : admin  Production\Soil Receiving\Carts
+3/24/2020 4:27:00 PM  User : admin  User Login
+3/24/2020 4:27:08 PM  User : admin  Production\Soil Receiving\Carts
+3/24/2020 4:31:20 PM  User : admin  User Login
+3/24/2020 4:31:27 PM  User : admin  Production\Soil Receiving\Carts
+3/24/2020 4:49:14 PM  User : admin  User Login
+3/24/2020 4:49:22 PM  User : admin  Production\Soil Receiving\Carts
+3/24/2020 5:05:06 PM  User : admin  User Login
+3/24/2020 5:05:11 PM  User : admin  Production\Soil Receiving\Carts

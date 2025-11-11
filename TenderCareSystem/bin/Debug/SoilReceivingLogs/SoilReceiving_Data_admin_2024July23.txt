@@ -1,0 +1,6 @@
+
+2024/07/23 10:02:54 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/07/23 10:03:17 User: admin   Cart ID    Selected for customer Heart-O-Chicago
+
+2024/07/23 10:03:22 User: admin  9998 Cart ID    Selected for customer Heart-O-Chicago
+

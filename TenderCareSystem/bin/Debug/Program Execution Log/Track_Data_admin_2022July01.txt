@@ -1,0 +1,29 @@
+07/01/2022 10:46:07  User : admin  User Login
+07/01/2022 11:11:58  User : admin  User Login
+07/01/2022 11:12:01  User : admin  Production\Soil Receiving\Carts
+07/01/2022 11:31:13  User : admin  Carts\Reports\Cart History
+07/01/2022 11:31:24  User : admin  Production\Reports\Clean Shipping
+07/01/2022 12:15:02  User : admin  Production\Soil Receiving\Carts
+07/01/2022 12:21:24  User : admin  Production\Reports\Clean Shipping
+07/01/2022 12:22:37  User : admin  Carts\Reports\Cart History
+07/01/2022 12:47:16  User : admin  User Login
+07/01/2022 12:47:20  User : admin  System\Users
+07/01/2022 12:48:23  User : admin  System\Customer Users
+07/01/2022 13:02:28  User : admin  System\Change Password
+07/01/2022 13:02:31  User : admin  System\Settings
+07/01/2022 13:27:12  User : admin  Carts\Reports\Cart Tracking
+07/01/2022 13:39:02  User : admin  Production\Assign Carts
+07/01/2022 13:39:13  User : admin  Production\Cart Packer
+07/01/2022 13:59:17  User : admin  Linen Items\Data Change Tracking
+07/01/2022 13:59:33  User : admin  Linen Items\Initial Scan
+07/01/2022 13:59:39  User : admin  Linen Items\Linen Item Categories
+07/01/2022 13:59:47  User : admin  Linen Items\New Linen &Inventory On Hand
+07/01/2022 14:42:02  User : admin  Production\Clean Shipping
+07/01/2022 14:45:22  User : admin  Exit
+07/01/2022 14:47:12  User : admin  User Login
+07/01/2022 14:50:35  User : admin  Production\&Inspection
+07/01/2022 14:50:49  User : admin  Help\About
+07/01/2022 14:50:54  User : admin  Help\User Guide\Emails
+07/01/2022 16:14:15  User : admin  User Login
+07/01/2022 17:21:56  User : admin  User Login
+07/01/2022 17:22:01  User : admin  Production\&Inspection

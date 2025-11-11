@@ -1,0 +1,43 @@
+Start Date : 06 May 2019 18:34:26 Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+User : admin
+Customer Selected> Customer: Test Customer
+Cost center selected>  Rooms
+Cart identified> 9998    Tare : 100 lbs    Record > CS - 586742
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+[Next Item] button programatically clicked
+
+Item selected> Item : Hand towel (Test)    ACPW : 0.3400 lbs.  Bill by : Weight
+Quantity entered>   Estimated count : 1,012
+Cart weighed>    Gross : 444 lbs.  Actual Net : 344 lbs.  % Diff : 0 %
+____[Next Item ] button clicked > Date & Time : 06 May 2019 18:34:53
+
+Item selected> Item : Pillow slip (Test)    ACPW : 0.2500 lbs.  Bill by : Qantity
+Quantity entered>   Physical count : 10  Calc Net : 2.5 lbs.
+Cart weighed>    Gross : 500 lbs.  Actual Net : 56 lbs.  % Diff : 2140.0 %
+____[Next Item ] button clicked > Date & Time : 06 May 2019 18:35:45
+
+Item selected> Item : Bathrobe    ACPW : 3.0000 lbs.  Bill by : Qantity
+Quantity entered>   Physical count : 10  Calc Net : 30.0 lbs.
+Cart weighed>    Gross : 580 lbs.  Actual Net : 80 lbs.  % Diff : 0 %
+____[Next Item ] button clicked > Date & Time : 06 May 2019 18:36:57
+
+Item selected> Item : Bathrobe    ACPW : 3.0000 lbs.  Bill by : Qantity
+Quantity entered>   Physical count : 10  Calc Net : 30.0 lbs.
+Cart weighed>    Gross : 580 lbs.  Actual Net : 80 lbs.  % Diff : 0 %
+
+****[Item Deleted] > Date & Time : 06 May 2019 18:36:58
+
+Item selected> Item : Pillow slip (Test)    ACPW : 0.2500 lbs.  Bill by : Qantity
+Quantity entered>   Physical count : 10  Calc Net : 2.5 lbs.
+Cart weighed>    Gross : 500 lbs.  Actual Net : 56 lbs.  % Diff : 2140.0 %
+
+****[Item Deleted] > Date & Time : 06 May 2019 18:37:05
+
+Item selected> Item : Bath towel (Test)    ACPW : 1.2000 lbs.  Bill by : Weight
+Quantity entered>   Estimated count : 88
+Cart weighed>    Gross : 550 lbs.  Actual Net : 106 lbs.  % Diff : 0 %
+
+____[Next Cart] button clicked > Date & Time : 06 May 2019 18:38:15
+
+    Cart Gross : 550 lbs    Cart Net : 450 lbs    CCT Printed : 414698
+End Date & Time : 06 May 2019 18:38:30---Cart Packer program closed --------------------------------------------------------------

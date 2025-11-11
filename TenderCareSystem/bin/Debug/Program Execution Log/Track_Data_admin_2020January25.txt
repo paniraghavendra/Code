@@ -1,0 +1,40 @@
+1/25/2020 10:42:18 AM  User : admin  User Login
+1/25/2020 10:42:30 AM  User : admin  Production\Reports\Production by Linen Item Category
+1/25/2020 10:43:23 AM  User : admin  Exit
+1/25/2020 10:44:33 AM  User : admin  User Login
+1/25/2020 10:44:40 AM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+1/25/2020 10:48:17 AM  User : admin  Production\Soil Receiving\Carts
+1/25/2020 11:13:18 AM  User : admin  Production\Cart Packer
+1/25/2020 11:46:17 AM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+1/25/2020 11:51:12 AM  User : admin  Exit
+1/25/2020 12:12:16 PM  User : admin  User Login
+1/25/2020 12:12:19 PM  User : admin  Carts\Editor
+1/25/2020 1:41:49 PM  User : admin  User Login
+1/25/2020 1:42:03 PM  User : admin  System\Settings
+1/25/2020 1:45:55 PM  User : admin  User Login
+1/25/2020 1:45:58 PM  User : admin  Exit
+1/25/2020 1:55:54 PM  User : admin  User Login
+1/25/2020 1:55:58 PM  User : admin  System\Customer Users
+1/25/2020 1:56:19 PM  User : admin  System\Settings
+1/25/2020 1:56:29 PM  User : admin  System\Users
+1/25/2020 1:57:50 PM  User : admin  Exit
+1/25/2020 2:38:38 PM  User : admin  User Login
+1/25/2020 2:40:51 PM  User : admin  User Login
+1/25/2020 2:41:07 PM  User : admin  User Login
+1/25/2020 2:41:09 PM  User : admin  Exit
+1/25/2020 3:00:52 PM  User : admin  User Login
+1/25/2020 3:00:57 PM  User : admin  System\Settings
+1/25/2020 3:01:19 PM  User : admin  Carts\Editor
+1/25/2020 3:01:52 PM  User : admin  Customers\Editor
+1/25/2020 3:09:43 PM  User : admin  User Login
+1/25/2020 3:09:52 PM  User : admin  Customers\Editor
+1/25/2020 3:14:42 PM  User : admin  User Login
+1/25/2020 3:14:44 PM  User : admin  Customers\Editor
+1/25/2020 3:16:39 PM  User : admin  User Login
+1/25/2020 3:16:41 PM  User : admin  Customers\Editor
+1/25/2020 3:22:36 PM  User : admin  User Login
+1/25/2020 3:22:39 PM  User : admin  Customers\Editor
+1/25/2020 3:22:47 PM  User : admin  Exit
+1/25/2020 3:23:22 PM  User : admin  User Login
+1/25/2020 3:23:24 PM  User : admin  Customers\Editor
+1/25/2020 3:25:00 PM  User : admin  Exit

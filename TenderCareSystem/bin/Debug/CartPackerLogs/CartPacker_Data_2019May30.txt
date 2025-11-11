@@ -1,0 +1,24 @@
+
+2019/05/30 14:00:42 User: admin  Cart Packer program opened for Item Edited (CS) +++++++++++++++++++++++++++++++++++++
+2019/05/30 14:00:47 User: admin  Customer selected> Test Customer
+2019/05/30 14:00:47 User: admin  Cost center selected> Rooms
+2019/05/30 14:00:41 User: admin  Cart identified> #9999    Tare: 100 lbs.    Record: CS-586727
+2019/05/30 14:00:47 User: admin  [Next Item ] button clicked>
+2019/05/30 14:00:50 User: admin  Item selected> Bathrobe (Child)    ACPW: 1.5000 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/05/30 14:00:53 User: admin  Quantity (Physical count): 10    Calc. net: 15.0 lbs.
+2019/05/30 14:01:00 User: admin  Cart weighed> Gross: 550 lbs.    Prev. Gross: 0 lbs.    Actual net: 30    % Diff: 100 %
+2019/05/30 14:01:53 User: admin  REASONABILITY TEST FAILED!!! 100% Diff. exceeds +/- 50% limit
+                                 Selected item: Bathrobe (Child)    Quantity: 10    ACPW: 1.5000    Calc. Net Wt: 15.0
+                                 Curr. Gross Wt: 550    Prev. Gross Wt: 520    Actual Net Wt: 30    % Diff: 100 %
+2019/05/30 14:01:53 User: admin  Item: Bathrobe (Child) programmatically deleted
+2019/05/30 14:00:47 User: admin  Customer selected> Test Customer
+2019/05/30 14:00:47 User: admin  Cost center selected> Rooms
+2019/05/30 14:00:41 User: admin  Cart identified> #9999    Tare: 100 lbs.    Record: CS-586727
+2019/05/30 14:02:02 User: admin  [Next Item ] button clicked>
+2019/05/30 14:02:04 User: admin  Item selected> Bathrobe (Child)    ACPW: 1.5000 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/05/30 14:02:06 User: admin  Quantity (Physical count): 10    Calc. net: 15.0 lbs.
+2019/05/30 14:02:08 User: admin  Cart weighed> Gross: 530 lbs.    Prev. Gross: 520 lbs.    Actual net: 10 lbs.    % Diff: -33 %
+2019/05/30 14:02:42 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 530 lbs.    Cart Net: 430 lbs.    CCT Printed: 414684
+
+2019/05/30 14:02:55 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~
+2019/05/30 14:03:22 User: admin  Cart Packer program closed------------------------------------------------------

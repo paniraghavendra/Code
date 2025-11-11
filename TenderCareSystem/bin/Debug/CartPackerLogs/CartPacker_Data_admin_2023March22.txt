@@ -1,0 +1,126 @@
+
+2023/03/22 08:35:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/22 08:55:40 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 08:55:49 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 08:55:49 User: admin  Quantity (Physical count): 4    Calc. net: 12 lbs.
+2023/03/22 08:57:28 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/22 08:57:28 User: admin  Item Deleted: Guest Property
+2023/03/22 08:57:34 User: admin  Item selected> Guest Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 08:57:34 User: admin  Quantity (Physical count): 4    Calc. net: 20 lbs.
+2023/03/22 08:58:03 User: admin  Cart weighed> Gross: 5 lbs. Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2023/03/22 08:58:03 User: admin  Item Deleted: Guest Property
+2023/03/22 08:58:08 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 08:58:08 User: admin  Quantity (Physical count): 3    Calc. net: 12 lbs.
+2023/03/22 09:13:49 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2023/03/22 09:13:49 User: admin  Item Deleted: Guest Property
+2023/03/22 09:15:22 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 09:15:24 User: admin  Quantity (Physical count): 3    Calc. net: 12 lbs.
+2023/03/22 09:15:36 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2023/03/22 09:15:36 User: admin  Item Deleted: Guest Property
+2023/03/22 09:16:37 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 09:16:54 User: admin  Quantity (Physical count): 4    Calc. net: 12 lbs.
+2023/03/22 09:17:37 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2023/03/22 09:17:37 User: admin  Item Deleted: Guest Property
+
+2023/03/22 09:25:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/22 09:26:22 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/22 09:27:45 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 09:32:41 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 09:32:41 User: admin  Quantity (Physical count): 3    Calc. net: 12 lbs.
+2023/03/22 09:32:50 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/22 09:32:50 User: admin  Item Deleted: Hotel Property
+
+2023/03/22 10:24:03 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/22 10:35:19 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 10:35:35 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 10:35:35 User: admin  Quantity (Physical count): 3    Calc. net: 12 lbs.
+2023/03/22 10:40:16 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/22 10:40:16 User: admin  Item Deleted: Hotel Property
+
+2023/03/22 10:46:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 10:46:27 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/22 10:46:40 User: admin  Cart identified> #2321  Tare: 138 lbs.  Record: CS-848268
+2023/03/22 10:46:41 User: admin  [Next Item] button programatically clicked
+2023/03/22 10:46:55 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 10:46:55 User: admin  Quantity (Physical count): 3    Calc. net: 12 lbs.
+2023/03/22 10:47:56 User: admin  Cart weighed> Gross: 4 lbs. Tare: 138 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/22 10:47:56 User: admin  Item Deleted: Hotel Property
+
+2023/03/22 10:47:57 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/22 20:10:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/22 20:10:58 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/22 20:16:35 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/22 20:19:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/22 20:21:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/22 20:22:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 20:22:56 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/22 20:23:18 User: admin  Cart identified> #2321  Tare: 138 lbs.  Record: CS-848268
+2023/03/22 20:23:19 User: admin  [Next Item] button programatically clicked
+
+2023/03/22 20:27:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 20:27:42 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/22 20:28:00 User: admin  Cart identified> #2321  Tare: 138 lbs.  Record: CS-848268
+2023/03/22 20:28:02 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/22 20:29:44 User: admin  Cart identified> #2367  Tare: 143 lbs.  Record: CS-848268
+2023/03/22 20:29:45 User: admin  [Next Item] button programatically clicked
+
+2023/03/22 20:30:03 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/22 20:32:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 20:32:51 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 20:32:51 User: admin  Quantity (Physical count): 3    Calc. net: 3.0 lbs.
+2023/03/22 20:32:55 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2023/03/22 20:35:04 User: admin  Item Deleted: Bath towel (Test)
+2023/03/22 20:35:33 User: admin   Cart #-3 cancelled
+2023/03/22 20:32:28 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/22 20:35:57 User: admin  [Next Item] button programatically clicked
+2023/03/22 20:36:23 User: admin   Cart #-3 cancelled
+
+2023/03/22 20:36:25 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/22 20:36:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 20:37:28 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 20:37:28 User: admin  Quantity (Physical count): 3    Calc. net: 9 lbs.
+2023/03/22 20:38:17 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/22 20:38:17 User: admin  Item Deleted: Hotel Property
+
+2023/03/22 20:38:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/22 20:59:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 21:00:08 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 21:00:08 User: admin  Quantity (Physical count): 4    Calc. net: 4.0 lbs.
+2023/03/22 21:00:10 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2023/03/22 21:00:45 User: admin  Item Deleted: Bath towel (Test)
+2023/03/22 21:00:51 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 21:00:51 User: admin  Quantity (Physical count): 3    Calc. net: 12 lbs.
+2023/03/22 21:00:10 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2023/03/22 21:01:25 User: admin  Item Deleted: Hotel Property
+2023/03/22 21:01:34 User: admin  Item selected> Hotel Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 21:01:34 User: admin  Quantity (Physical count): 4    Calc. net: 20 lbs.
+2023/03/22 21:00:10 User: admin  Cart weighed> Gross: 5 lbs. Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2023/03/22 21:01:47 User: admin  Item Deleted: Hotel Property
+
+2023/03/22 21:01:47 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/22 21:03:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/22 21:03:51 User: admin  Item selected> Guest Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/22 21:03:51 User: admin  Quantity (Physical count): 4    Calc. net: 20 lbs.
+2023/03/22 21:04:03 User: admin  Cart weighed> Gross: 5 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/22 21:04:03 User: admin  [Next Cart] button clicked> Cart ID#-3    Cart Gross: 5 lbs.    Cart Net: 5 lbs.    BCT Printed: 676225
+
+2023/03/22 21:04:11 User: admin  Test Customer 1  Cart ID#-3    BCT Printed: 676225   From <Plant> To Test Customer 1
+
+2023/03/22 21:04:11 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/03/22 21:04:13 User: admin  Cart Packer program closed------------------------------------------------------

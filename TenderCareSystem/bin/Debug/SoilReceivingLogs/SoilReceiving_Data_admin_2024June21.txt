@@ -1,0 +1,8 @@
+
+2024/06/21 08:58:46 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/06/21 08:59:53 User: admin  3889 Cart ID    Selected for customer Test Customer 1
+
+
+2024/06/21 16:33:11 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/06/21 16:33:39 User: admin  3889 Cart ID    Selected for customer Test Customer 1
+

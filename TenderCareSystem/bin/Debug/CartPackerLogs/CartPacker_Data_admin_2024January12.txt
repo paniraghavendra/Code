@@ -1,0 +1,142 @@
+
+2024/01/12 05:41:29 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 05:41:30 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/12 05:41:45 User: admin  Cart identified> #2356  Tare: 152 lbs.  Record: CS-953338
+2024/01/12 05:41:46 User: admin  [Next Item] button programatically clicked
+2024/01/12 05:42:32 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 05:42:32 User: admin  Quantity (Physical count): 3    Calc. net: 9 lbs.
+2024/01/12 05:42:36 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 0    % Diff: -67 %
+2024/01/12 05:42:46 User: admin  REASONABILITY TEST FAILED!!! -67% Diff. exceeds +/- 50% limit
+                                 Selected item: Hotel Property    Quantity: 3    ACPW: 3    Calc. Net Wt: 9
+                                 Curr. Gross Wt: 3  Tare: 0 lbs.    Actual Net Wt: 3    % Diff: -67 %
+2024/01/12 05:42:46 User: admin  Item: Hotel Property programmatically deleted
+
+2024/01/12 05:42:48 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 05:42:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 05:42:53 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/12 05:43:05 User: admin  Cart identified> #2387  Tare: 143 lbs.  Record: CS-953338
+2024/01/12 05:43:05 User: admin  [Next Item] button programatically clicked
+
+2024/01/12 05:43:35 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 05:43:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 05:43:54 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 05:43:54 User: admin  Quantity (Physical count): 3    Calc. net: 9 lbs.
+2024/01/12 05:43:56 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 0    % Diff: -67 %
+2024/01/12 05:44:05 User: admin  REASONABILITY TEST FAILED!!! -67% Diff. exceeds +/- 50% limit
+                                 Selected item: Hotel Property    Quantity: 3    ACPW: 3    Calc. Net Wt: 9
+                                 Curr. Gross Wt: 3  Tare: 0 lbs.    Actual Net Wt: 3    % Diff: -67 %
+2024/01/12 05:44:05 User: admin  Item: Hotel Property programmatically deleted
+
+2024/01/12 05:44:08 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 05:44:12 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 05:44:38 User: admin  Item selected> Hotel Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 05:44:38 User: admin  Quantity (Physical count): 4    Calc. net: 20 lbs.
+2024/01/12 05:44:43 User: admin  Cart weighed> Gross: 5 lbs. Tare: 0 lbs.    Actual net: 0    % Diff: -75 %
+2024/01/12 05:44:48 User: admin  REASONABILITY TEST FAILED!!! -75% Diff. exceeds +/- 50% limit
+                                 Selected item: Hotel Property    Quantity: 4    ACPW: 5    Calc. Net Wt: 20
+                                 Curr. Gross Wt: 5  Tare: 0 lbs.    Actual Net Wt: 5    % Diff: -75 %
+2024/01/12 05:44:48 User: admin  Item: Hotel Property programmatically deleted
+
+2024/01/12 05:44:50 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 05:44:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 05:45:13 User: admin  Item selected> Hotel Property    ACPW: 6 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 05:45:13 User: admin  Quantity (Physical count): 4    Calc. net: 24 lbs.
+2024/01/12 05:45:20 User: admin  Cart weighed> Gross: 7 lbs. Tare: 0 lbs.    Actual net: 1    % Diff: -71 %
+2024/01/12 05:45:27 User: admin  REASONABILITY TEST FAILED!!! -71% Diff. exceeds +/- 50% limit
+                                 Selected item: Hotel Property    Quantity: 4    ACPW: 6    Calc. Net Wt: 24
+                                 Curr. Gross Wt: 7  Tare: 0 lbs.    Actual Net Wt: 7    % Diff: -71 %
+2024/01/12 05:45:27 User: admin  Item: Hotel Property programmatically deleted
+
+2024/01/12 05:45:29 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 05:45:32 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 05:45:51 User: admin  Item selected> Hotel Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 05:45:51 User: admin  Quantity (Physical count): 3    Calc. net: 15 lbs.
+2024/01/12 05:45:56 User: admin  Cart weighed> Gross: 5 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2024/01/12 05:45:56 User: admin  [Next Cart] button clicked> Cart ID#-3    Cart Gross: 5 lbs.    Cart Net: 5 lbs.    BCT Printed: 781296
+
+2024/01/12 05:46:12 User: admin  Chicago Athletic Club  Cart ID#-3    BCT Printed: 781296   From <Plant> To Chicago Athletic Club
+
+2024/01/12 05:46:12 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/01/12 05:46:37 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 14:00:12 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 14:00:37 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 14:00:37 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/01/12 14:00:43 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2024/01/12 14:00:51 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 781297
+
+2024/01/12 14:01:08 User: admin  21C Museum Hotel  Cart ID#-2    BCT Printed: 781297   From <Plant> To 21C Museum Hotel
+
+2024/01/12 14:01:08 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/01/12 14:01:15 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 14:08:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 14:08:42 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 14:08:42 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/01/12 14:09:39 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2024/01/12 14:09:44 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 781298
+
+2024/01/12 14:10:01 User: admin  21C Museum Hotel  Cart ID#-2    BCT Printed: 781298   From <Plant> To 21C Museum Hotel
+
+2024/01/12 14:10:01 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/01/12 14:14:00 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 14:14:24 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 14:16:23 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/01/12 14:17:11 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2024/01/12 14:17:17 User: admin  [Next Cart] button clicked> Cart ID#-3    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 781299
+
+2024/01/12 14:17:54 User: admin  21C Museum Hotel  Cart ID#-3    BCT Printed: 781299   From <Plant> To 21C Museum Hotel
+
+2024/01/12 14:17:54 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/01/12 14:17:57 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 14:18:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/01/12 15:12:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 15:12:47 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 15:13:05 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/01/12 15:18:08 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/01/12 15:19:59 User: admin  Item Deleted: Hotel Property
+
+2024/01/12 15:20:01 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 15:20:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 15:20:22 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 15:20:22 User: admin  Quantity (Physical count): 3    Calc. net: 12 lbs.
+2024/01/12 15:20:29 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 0    % Diff: -67 %
+2024/01/12 15:20:34 User: admin  REASONABILITY TEST FAILED!!! -67% Diff. exceeds +/- 50% limit
+                                 Selected item: Hotel Property    Quantity: 3    ACPW: 4    Calc. Net Wt: 12
+                                 Curr. Gross Wt: 4  Tare: 0 lbs.    Actual Net Wt: 4    % Diff: -67 %
+2024/01/12 15:20:34 User: admin  Item: Hotel Property programmatically deleted
+
+2024/01/12 15:20:36 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 15:20:40 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 15:21:00 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 15:23:24 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/01/12 15:23:48 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/01/12 15:23:48 User: admin  Item Deleted: Hotel Property
+
+2024/01/12 15:23:49 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 15:23:53 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/12 15:24:07 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/12 15:24:07 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/01/12 15:24:12 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/01/12 15:25:05 User: admin  Item Deleted: Hotel Property
+2024/01/12 15:25:06 User: admin   Cart #-4 cancelled
+
+2024/01/12 15:25:08 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/12 15:25:11 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/01/12 17:44:53 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

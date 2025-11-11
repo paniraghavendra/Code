@@ -1,0 +1,22 @@
+09/21/2022 08:46:06  User : admin  User Login
+09/21/2022 08:46:09  User : admin  Production\Delivery Manifests
+09/21/2022 09:47:31  User : admin  User Login
+09/21/2022 09:47:36  User : admin  Production\Delivery Manifests
+09/21/2022 12:11:07  User : admin  User Login
+09/21/2022 13:01:43  User : admin  Production\Delivery Manifests
+09/21/2022 18:28:00  User : admin  User Login
+09/21/2022 18:28:20  User : admin  Production\Delivery Manifests
+09/21/2022 19:41:42  User : admin  User Login
+09/21/2022 19:41:54  User : admin  Production\Reports\Clean Shipping
+09/21/2022 20:00:28  User : admin  User Login
+09/21/2022 20:00:33  User : admin  Production\Reports\Clean Shipping
+09/21/2022 20:25:05  User : admin  Production\Delivery Manifests
+09/21/2022 20:26:18  User : admin  Production\Reports\Clean Shipping
+09/21/2022 20:27:45  User : admin  Production\Delivery Manifests
+09/21/2022 20:39:27  User : admin  User Login
+09/21/2022 20:39:38  User : admin  Production\Soil Receiving\Carts
+09/21/2022 20:44:17  User : admin  User Login
+09/21/2022 20:44:21  User : admin  Production\Reports\Delivery Volume by Net Weight
+09/21/2022 20:44:24  User : admin  Production\Reports\Clean Shipping
+09/21/2022 20:52:40  User : admin  User Login
+09/21/2022 20:52:45  User : admin  Production\Reports\Clean Shipping

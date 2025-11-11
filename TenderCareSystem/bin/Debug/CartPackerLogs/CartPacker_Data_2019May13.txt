@@ -1,0 +1,162 @@
+
+2019/05/13 11:15:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 11:15:14 User: admin  Customer selected> Langham  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 11:15:22 User: admin  Cart identified> #2727  Tare: 127 lbs.  Record: CS-586755
+2019/05/13 11:15:25 User: admin  [Next Item] button programatically clicked
+
+2019/05/13 11:15:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 11:15:44 User: admin  Cost center selected> Spa
+2019/05/13 11:15:50 User: admin  Cart identified> #2727  Tare: 127 lbs.  Record: CS-586755
+2019/05/13 11:15:58 User: admin  [Next Item] button programatically clicked
+
+2019/05/13 12:14:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 12:14:27 User: admin  Customer selected> Langham  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 12:14:31 User: admin  Cart identified> #2727  Tare: 127 lbs.  Record: CS-586755
+2019/05/13 12:14:34 User: admin  [Next Item] button programatically clicked
+
+2019/05/13 12:14:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 12:14:56 User: admin  Cost center selected> Spa
+2019/05/13 12:15:01 User: admin  Cart identified> #2727  Tare: 127 lbs.  Record: CS-586755
+2019/05/13 12:15:03 User: admin  [Next Item] button programatically clicked
+
+2019/05/13 13:53:49 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 13:54:01 User: admin  Customer selected> Trump  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 13:54:15 User: admin  Cart identified> #2  Tare: 127 lbs.  Record: CS-586755
+2019/05/13 13:54:17 User: admin  [Next Item] button programatically clicked
+
+2019/05/13 14:04:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 14:04:57 User: admin  Customer selected> Westin Michigan Avenue  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 14:05:07 User: admin  Cart identified> #2627  Tare: 127 lbs.  Record: CS-586755
+2019/05/13 14:05:10 User: admin  [Next Item] button programatically clicked
+
+2019/05/13 14:04:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 14:05:29 User: admin  Cost center selected> F&B 
+2019/05/13 14:05:34 User: admin  Cart identified> #2627  Tare: 127 lbs.  Record: CS-586755
+2019/05/13 14:05:35 User: admin  [Next Item] button programatically clicked
+2019/05/13 14:05:39 User: admin  Item selected> Round TC (Green 120)  ACPW: 2.3330 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:05:50 User: admin  Quantity physical count> 39  Calc. net: 91.0 lbs.
+2019/05/13 14:06:00 User: admin  Cart weighed> Gross: 212 lbs.  Actual net: 85 lbs.  % Diff: -6.6 %
+2019/05/13 14:22:46 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:22:46 User: admin  Item Deleted: Round TC (Green 120)
+
+2019/05/13 14:22:50 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 14:22:51 User: admin  Customer selected> Ace Hotel  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 14:22:55 User: admin  Cart identified> #3742  Tare: 119 lbs.  Record: CS-586755
+2019/05/13 14:22:56 User: admin  [Next Item] button programatically clicked
+2019/05/13 14:23:20 User: admin  Item selected> Duvet cover (King)  ACPW: 2.5000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:23:23 User: admin  Quantity physical count> 63  Calc. net: 157.5 lbs.
+2019/05/13 14:23:26 User: admin  Cart weighed> Gross: 338 lbs.  Actual net: 219 lbs.  % Diff: 39.0 %
+2019/05/13 14:23:48 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:23:53 User: admin  Item selected> Duvet cover (Double)  ACPW: 2.5000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:23:56 User: admin  Quantity physical count> 28  Calc. net: 70.0 lbs.
+2019/05/13 14:24:01 User: admin  Cart weighed> Gross: 438 lbs.  Actual net: 100 lbs.  % Diff: 42.9 %
+2019/05/13 14:24:53 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:24:53 User: admin  Item Deleted: Duvet cover (Double)
+2019/05/13 14:24:56 User: admin  Item Deleted: Duvet cover (King)
+
+2019/05/13 14:27:32 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 14:27:35 User: admin  Customer selected> Conrad Chicago  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 14:27:46 User: admin  Cost center selected> F&B 
+2019/05/13 14:27:48 User: admin  Cart identified> #2014  Tare: 145 lbs.  Record: CS-586755
+2019/05/13 14:27:51 User: admin  [Next Item] button programatically clicked
+2019/05/13 14:28:04 User: admin  Item selected> Napkin (White)  ACPW: 0.1700 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:28:09 User: admin  Quantity physical count> 63  Calc. net: 10.7 lbs.
+2019/05/13 14:28:22 User: admin  Cart weighed> Gross: 161 lbs.  Actual net: 16 lbs.  % Diff: 49.4 %
+2019/05/13 14:29:01 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:29:04 User: admin  Item selected> Napkin (White w/Stripe)  ACPW: 0.1700 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:29:17 User: admin  Quantity physical count> 140  Calc. net: 23.8 lbs.
+2019/05/13 14:29:22 User: admin  Cart weighed> Gross: 175 lbs.  Actual net: 14 lbs.  % Diff: -41.2 %
+2019/05/13 14:30:09 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:30:59 User: admin  Item selected> Kitchen rags  ACPW: 0.1000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:31:03 User: admin  Quantity physical count> 1  Calc. net: 0.1 lbs.
+2019/05/13 14:31:06 User: admin  Cart weighed> Gross: 176 lbs.  Actual net: 1 lbs.  % Diff: 900 %
+2019/05/13 14:31:52 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:32:02 User: admin  Item selected> Tablecloth  (90 x 90 White)  ACPW: 3.0000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:32:15 User: admin  Quantity physical count> 6  Calc. net: 18.0 lbs.
+2019/05/13 14:32:16 User: admin  Cart weighed> Gross: 190 lbs.  Actual net: 14 lbs.  % Diff: -22.2 %
+2019/05/13 14:33:24 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:33:26 User: admin  Item selected> Tablecloth (63 x 63 White)  ACPW: 1.0000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:33:30 User: admin  Quantity physical count> 1  Calc. net: 1.0 lbs.
+2019/05/13 14:33:32 User: admin  Cart weighed> Gross: 192 lbs.  Actual net: 2 lbs.  % Diff: 100 %
+2019/05/13 14:34:23 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:34:32 User: admin  Item selected> Round TC (132 White)  ACPW: 10.0000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:34:42 User: admin  Quantity physical count> 9  Calc. net: 90.0 lbs.
+2019/05/13 14:35:06 User: admin  Cart weighed> Gross: 227 lbs.  Actual net: 82 lbs.  % Diff: -8.9 %
+2019/05/13 14:38:53 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:38:53 User: admin  Item Deleted: Round TC (132 White)
+
+2019/05/13 14:49:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 14:49:57 User: admin  Customer selected> Conrad Chicago  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 14:50:05 User: admin  Cost center selected> F&B 
+2019/05/13 14:50:18 User: admin  Cart identified> #2014  Tare: 145 lbs.  Record: CS-586755
+2019/05/13 14:50:19 User: admin  [Next Item] button programatically clicked
+
+2019/05/13 14:52:02 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 14:52:03 User: admin  Customer selected> Conrad Chicago  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 14:52:09 User: admin  Cost center selected> F&B 
+2019/05/13 14:52:11 User: admin  Cart identified> #2014  Tare: 145 lbs.  Record: CS-586755
+2019/05/13 14:52:11 User: admin  [Next Item] button programatically clicked
+2019/05/13 14:52:14 User: admin  Item selected> Round TC (132 White)  ACPW: 10.0000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:52:17 User: admin  Quantity physical count> 9  Calc. net: 90.0 lbs.
+2019/05/13 14:52:19 User: admin  Cart weighed> Gross: 180 lbs.  Actual net: 1 lbs.  % Diff: 0 %
+2019/05/13 14:53:59 User: admin  [Next Item ] button clicked> 
+2019/05/13 14:53:59 User: admin  Item Deleted: Round TC (132 White)
+
+2019/05/13 14:52:02 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 14:52:11 User: admin  Cart identified> #2014  Tare: 145 lbs.  Record: CS-586755
+2019/05/13 14:54:04 User: admin  [Next Item] button programatically clicked
+2019/05/13 14:54:15 User: admin  Item selected> Napkin (White)  ACPW: 0.1700 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 14:54:28 User: admin  Quantity physical count> 63  Calc. net: 10.7 lbs.
+2019/05/13 14:54:30 User: admin  Cart weighed> Gross: 161 lbs.  Actual net: 16 lbs.  % Diff: 49.4 %
+2019/05/13 14:54:42 User: admin  [Next Item ] button clicked> 
+
+2019/05/13 14:57:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 14:57:48 User: admin  Customer selected> Conrad Chicago  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 14:57:55 User: admin  Cost center selected> F&B 
+2019/05/13 14:57:56 User: admin  Cart identified> #2014  Tare: 145 lbs.  Record: CS-586755
+2019/05/13 14:57:57 User: admin  [Next Item] button programatically clicked
+
+2019/05/13 15:01:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 15:02:00 User: admin  Customer selected> Conrad Chicago  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 15:02:05 User: admin  Cart identified> #2727  Tare: 127 lbs.  Record: CS-586755
+2019/05/13 15:02:05 User: admin  [Next Item] button programatically clicked
+
+2019/05/13 15:01:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 15:02:23 User: admin  Cost center selected> F&B 
+2019/05/13 15:02:25 User: admin  Cart identified> #2014  Tare: 145 lbs.  Record: CS-586755
+2019/05/13 15:02:26 User: admin  [Next Item] button programatically clicked
+2019/05/13 15:02:30 User: admin  Item selected> Napkin (White)  ACPW: 0.1700 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 15:02:33 User: admin  Quantity physical count> 63  Calc. net: 10.7 lbs.
+2019/05/13 15:02:34 User: admin  Cart weighed> Gross: 161 lbs.  Actual net: 16 lbs.  % Diff: 49.4 %
+2019/05/13 15:02:42 User: admin  [Next Item ] button clicked> 
+
+2019/05/13 15:06:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 15:06:56 User: admin  Customer selected> Conrad Chicago  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 15:07:04 User: admin  Cost center selected> F&B 
+2019/05/13 15:07:09 User: admin  Cart identified> #2014  Tare: 145 lbs.  Record: CS-586755
+2019/05/13 15:07:10 User: admin  [Next Item] button programatically clicked
+2019/05/13 15:07:14 User: admin  Item selected> Round TC (132 White)  ACPW: 10.0000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 15:07:18 User: admin  Quantity physical count> 9  Calc. net: 90.0 lbs.
+2019/05/13 15:07:20 User: admin  Cart weighed> Gross: 180 lbs.  Actual net: 1 lbs.  % Diff: 0 %
+2019/05/13 15:08:33 User: admin  [Next Item ] button clicked> 
+2019/05/13 15:08:33 User: admin  Item Deleted: Round TC (132 White)
+
+2019/05/13 15:06:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 15:07:09 User: admin  Cart identified> #2014  Tare: 145 lbs.  Record: CS-586755
+2019/05/13 15:08:37 User: admin  [Next Item] button programatically clicked
+2019/05/13 15:08:40 User: admin  Item selected> Napkin (White)  ACPW: 0.1700 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 15:08:44 User: admin  Quantity physical count> 63  Calc. net: 10.7 lbs.
+2019/05/13 15:08:45 User: admin  Cart weighed> Gross: 161 lbs.  Actual net: 16 lbs.  % Diff: 49.4 %
+2019/05/13 15:08:52 User: admin  [Next Item ] button clicked> 
+2019/05/13 15:08:55 User: admin  Item selected> Round TC (132 White)  ACPW: 10.0000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/13 15:09:00 User: admin  Quantity physical count> 9  Calc. net: 90.0 lbs.
+2019/05/13 15:10:16 User: admin  Cart weighed> Gross: 250 lbs.  Actual net: 89 lbs.  % Diff: -1.1 %
+2019/05/13 15:11:35 User: admin  [Next Item ] button clicked> 
+2019/05/13 15:11:35 User: admin  Item Deleted: Round TC (132 White)
+2019/05/13 15:11:40 User: admin  Item Deleted: Napkin (White)
+
+2019/05/13 23:11:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/13 23:11:29 User: admin  Customer selected> Trump  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/13 23:11:44 User: admin  Cost center selected> Spa
+2019/05/13 23:11:54 User: admin  Cart identified> #2267  Tare: 127 lbs.  Record: CS-586755
+2019/05/13 23:11:55 User: admin  [Next Item] button programatically clicked

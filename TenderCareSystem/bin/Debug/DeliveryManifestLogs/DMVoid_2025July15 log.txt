@@ -1,0 +1,73 @@
+---------------------------
+UserName admin voided DM-300046 at 15/07/2025 07.49.27 PM
+
+Rooms - 2485
+Rooms - 3940
+Rooms - 3877
+Rooms - 1357
+Rooms - 4073
+Rooms - 8995
+Rooms - 9547
+Rooms - 5057
+Rooms - 8834
+Rooms - 2961
+Rooms - 3553
+Rooms - 2004
+Rooms - 2966
+Rooms - 9534
+Rooms - 3054
+Rooms - 2027
+Rooms - 3013
+Rooms - 3547
+Rooms - 2972
+Rooms - 1374
+Rooms - 1391
+
+---------------------------
+UserName rr voided DM-300046 at 15/07/2025 07.59.35 PM
+
+Rooms - #2485
+Rooms - #3940
+Rooms - #3877
+Rooms - #1357
+Rooms - #4073
+Rooms - #8995
+Rooms - #9547
+Rooms - #5057
+Rooms - #8834
+Rooms - #2961
+Rooms - #3553
+Rooms - #2004
+Rooms - #2966
+Rooms - #9534
+Rooms - #3054
+Rooms - #2027
+Rooms - #3013
+Rooms - #3547
+Rooms - #2972
+Rooms - #1374
+Rooms - #1391
+
+---------------------------
+UserName rr voided DM-300041 at 15/07/2025 08.04.41 PM
+
+Spa - #4057
+Spa - #-1
+
+---------------------------
+FullName Miguel Once UserName mo voided DM-300039 at 15/07/2025 08.16.04 PM
+
+Rooms - #2480
+Rooms - #2577
+Rooms - #6232
+Rooms - #5049
+Rooms - #2853
+Rooms - #2397
+Rooms - #3695
+Rooms - #5065
+Rooms - #3481
+Rooms - #1908
+Rooms - #2894
+Rooms - #-2
+Rooms - #-3
+

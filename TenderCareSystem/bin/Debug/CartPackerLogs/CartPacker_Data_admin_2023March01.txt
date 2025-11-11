@@ -1,0 +1,252 @@
+
+2023/03/01 08:09:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 08:09:51 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 08:10:04 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-838499
+2023/03/01 08:10:08 User: admin  [Next Item] button programatically clicked
+2023/03/01 08:10:10 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:10:13 User: admin  Quantity (Physical count): 2    Calc. net: 6.0 lbs.
+2023/03/01 08:10:16 User: admin  Cart weighed> Gross: 146 lbs.  Tare: 140 lbs.    Actual net: 6 lbs.    % Diff: 0 %
+2023/03/01 08:10:22 User: admin  [Next Item ] button clicked> 
+2023/03/01 08:10:24 User: admin  Item selected> Cart diovider    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:10:27 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 08:10:31 User: admin  Cart weighed> Gross: 151 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2023/03/01 08:10:37 User: admin  Item Deleted: Cart diovider
+2023/03/01 08:10:42 User: admin  Item selected> Cart diovider    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:10:46 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 08:10:49 User: admin  Cart weighed> Gross: 151 lbs.  Prev. Gross: 146    Actual net: 5 lbs.    % Diff: 0 %
+2023/03/01 08:13:25 User: admin  [Discard Item ] button clicked> 
+2023/03/01 08:13:30 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:13:30 User: admin  Quantity (Physical count): 4    Calc. net: 4.0 lbs.
+2023/03/01 08:13:32 User: admin  Cart weighed> Gross: 155 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2023/03/01 08:13:52 User: admin  Item Deleted: Bath towel (Test)
+2023/03/01 08:13:59 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:13:59 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 08:14:00 User: admin  Cart weighed> Gross: 151 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/01 08:14:16 User: admin  Item Deleted: Bath towel (Test)
+2023/03/01 08:13:59 User: admin  Item selected> Cart diovider    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:13:59 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 08:14:00 User: admin  Cart weighed> Gross: 151 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2023/03/01 08:15:08 User: admin  Item Deleted: Cart diovider
+2023/03/01 08:13:59 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:13:59 User: admin  Quantity (Physical count): 2    Calc. net: 6.0 lbs.
+2023/03/01 08:14:00 User: admin  Cart weighed> Gross: 146 lbs. Tare: 140 lbs.    Actual net: 6 lbs.    % Diff: 0 %
+2023/03/01 08:15:20 User: admin  Item Deleted: Bathrobe
+Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 08:16:05 User: admin  [Next Item] button programatically clicked
+2023/03/01 08:16:10 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:16:12 User: admin  Quantity (Physical count): 5    Calc. net: 15.0 lbs.
+2023/03/01 08:16:16 User: admin  Cart weighed> Gross: 155 lbs.  Tare: 140 lbs.    Actual net: 15 lbs.    % Diff: 0 %
+2023/03/01 08:16:26 User: admin  [Discard Item ] button clicked> 
+2023/03/01 08:16:31 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:16:31 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 08:16:33 User: admin  Cart weighed> Gross: 160 lbs.  Prev. Gross: 155    Actual net: 5 lbs.    % Diff: 0 %
+2023/03/01 08:17:09 User: admin  [Discard Item ] button clicked> 
+2023/03/01 08:17:16 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:17:16 User: admin  Quantity (Physical count): 6    Calc. net: 6.0 lbs.
+2023/03/01 08:17:18 User: admin  Cart weighed> Gross: 170 lbs.  Prev. Gross: 160    Actual net: 10    % Diff: 67 %
+2023/03/01 08:17:25 User: admin  REASONABILITY TEST FAILED!!! 67% Diff. exceeds +/- 50% limit
+                                 Selected item: Bath towel (Test)    Quantity: 6    ACPW: 1.00    Calc. Net Wt: 6.0
+                                 Curr. Gross Wt: 170    Prev. Gross Wt: 160  Yogesh Prev. Gross: : 160    Actual Net Wt: 10    % Diff: 67 %
+2023/03/01 08:17:25 User: admin  Item: Bath towel (Test) programmatically deleted
+2023/03/01 08:17:44 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:17:44 User: admin  Quantity (Physical count): 4    Calc. net: 4.0 lbs.
+2023/03/01 08:17:51 User: admin  Cart weighed> Gross: 165 lbs.  Prev. Gross: 160    Actual net: -5 lbs.    % Diff: 0 %
+2023/03/01 08:20:28 User: admin  [Next Item ] button clicked> 
+2023/03/01 08:20:32 User: admin  Item selected> Flat sheet (Double Test)    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:30:55 User: admin  Quantity (Physical count):     Calc. net: 0.0 lbs.
+2023/03/01 08:31:53 User: admin  Cart weighed> Gross: 170 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/01 08:32:13 User: admin  Item Deleted: Flat sheet (Double Test)
+2023/03/01 08:20:32 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:30:55 User: admin  Quantity (Physical count): 4    Calc. net: 0.0 lbs.
+2023/03/01 08:31:53 User: admin  Cart weighed> Gross: 165 lbs.    Actual net: -5 lbs.    % Diff: 0 %
+2023/03/01 08:32:16 User: admin  Item Deleted: Bath towel (Test)
+2023/03/01 08:20:32 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:30:55 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 08:31:53 User: admin  Cart weighed> Gross: 160 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2023/03/01 08:32:17 User: admin  Item Deleted: Bath towel (Test)
+2023/03/01 08:20:32 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:30:55 User: admin  Quantity (Physical count): 5    Calc. net: 15.0 lbs.
+2023/03/01 08:31:53 User: admin  Cart weighed> Gross: 155 lbs. Tare: 140 lbs.    Actual net: 15 lbs.    % Diff: 0 %
+2023/03/01 08:32:17 User: admin  Item Deleted: Bathrobe
+
+2023/03/01 08:32:18 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/01 08:36:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 08:36:20 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 08:36:31 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-838499
+2023/03/01 08:36:32 User: admin  [Next Item] button programatically clicked
+2023/03/01 08:36:35 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:36:37 User: admin  Quantity (Physical count): 5    Calc. net: 15.0 lbs.
+2023/03/01 08:36:38 User: admin  Cart weighed> Gross: 155 lbs.  Tare: 140 lbs.    Actual net: 15 lbs.    % Diff: 0 %
+2023/03/01 08:36:48 User: admin  [Next Item ] button clicked> 
+2023/03/01 08:36:50 User: admin  Item selected> Cart diovider    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 08:36:52 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 08:36:38 User: admin  Cart weighed> Gross: 155 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/01 08:43:45 User: admin  Item Deleted: Cart diovider
+
+2023/03/01 10:23:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 10:23:48 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 10:23:58 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-838499
+2023/03/01 10:23:58 User: admin  [Next Item] button programatically clicked
+
+2023/03/01 10:48:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 10:49:00 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 10:49:14 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-838499
+2023/03/01 10:49:14 User: admin  [Next Item] button programatically clicked
+2023/03/01 10:49:16 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 10:49:19 User: admin  Quantity (Physical count): 5    Calc. net: 15.0 lbs.
+2023/03/01 10:49:20 User: admin  Cart weighed> Gross: 155 lbs.  Tare: 140 lbs.    Actual net: 15 lbs.    % Diff: 0 %
+2023/03/01 10:50:13 User: admin  [Next Item ] button clicked> 
+2023/03/01 10:50:15 User: admin  Item selected> Cart diovider    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 10:50:18 User: admin  Quantity (Physical count): 10    Calc. net: 10.0 lbs.
+2023/03/01 10:49:20 User: admin  Cart weighed> Gross: 155 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/01 10:51:41 User: admin  Item Deleted: Cart diovider
+2023/03/01 10:50:15 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 10:50:18 User: admin  Quantity (Physical count): 5    Calc. net: 15.0 lbs.
+2023/03/01 10:49:20 User: admin  Cart weighed> Gross: 155 lbs. Tare: 140 lbs.    Actual net: 15 lbs.    % Diff: 0 %
+2023/03/01 10:51:51 User: admin  Item Deleted: Bathrobe
+
+2023/03/01 10:51:53 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/01 13:37:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 13:37:38 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 13:37:48 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-838499
+2023/03/01 13:37:49 User: admin  [Next Item] button programatically clicked
+2023/03/01 13:37:51 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 13:37:55 User: admin  Quantity (Physical count): 3    Calc. net: 9.0 lbs.
+2023/03/01 13:37:58 User: admin  Cart weighed> Gross: 149 lbs.  Tare: 140 lbs.    Actual net: 9 lbs.    % Diff: 0 %
+2023/03/01 13:38:20 User: admin  [Discard Item ] button clicked> 
+2023/03/01 13:38:28 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 13:38:28 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 13:38:29 User: admin  Cart weighed> Gross: 160 lbs.  Prev. Gross: 149    Actual net: 11    % Diff: 120 %
+2023/03/01 13:38:43 User: admin  REASONABILITY TEST FAILED!!! 120% Diff. exceeds +/- 50% limit
+                                 Selected item: Bath towel (Test)    Quantity: 5    ACPW: 1.00    Calc. Net Wt: 5.0
+                                 Curr. Gross Wt: 160    Prev. Gross Wt: 149  Yogesh Prev. Gross: : 149    Actual Net Wt: 11    % Diff: 120 %
+2023/03/01 13:38:46 User: admin  Item: Bath towel (Test) programmatically deleted
+2023/03/01 13:39:06 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 13:39:06 User: admin  Quantity (Physical count): 10    Calc. net: 10.0 lbs.
+2023/03/01 13:39:13 User: admin  Cart weighed> Gross: 170 lbs.  Prev. Gross: 149    Actual net: 21    % Diff: 110 %
+2023/03/01 13:39:28 User: admin  REASONABILITY TEST FAILED!!! 110% Diff. exceeds +/- 50% limit
+                                 Selected item: Bath towel (Test)    Quantity: 10    ACPW: 1.00    Calc. Net Wt: 10.0
+                                 Curr. Gross Wt: 170    Prev. Gross Wt: 149  Yogesh Prev. Gross: : 149    Actual Net Wt: 21    % Diff: 110 %
+2023/03/01 13:39:30 User: admin  Item: Bath towel (Test) programmatically deleted
+2023/03/01 13:39:06 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 13:39:06 User: admin  Quantity (Physical count): 3    Calc. net: 9.0 lbs.
+2023/03/01 13:39:13 User: admin  Cart weighed> Gross: 149 lbs. Tare: 140 lbs.    Actual net: 9 lbs.    % Diff: 0 %
+2023/03/01 14:32:02 User: admin  Item Deleted: Bathrobe
+
+2023/03/01 14:32:05 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/01 22:32:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 22:32:43 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 22:32:54 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-838499
+2023/03/01 22:32:55 User: admin  [Next Item] button programatically clicked
+2023/03/01 22:32:58 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 22:33:00 User: admin  Quantity (Physical count): 5    Calc. net: 15.0 lbs.
+2023/03/01 22:33:01 User: admin  Cart weighed> Gross: 155 lbs.  Tare: 140 lbs.    Actual net: 15 lbs.    % Diff: 0 %
+2023/03/01 22:33:09 User: admin  [Discard Item ] button clicked> 
+2023/03/01 22:33:21 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 22:33:21 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 22:33:24 User: admin  Cart weighed> Gross: 160 lbs.  Prev. Gross: 155    Actual net: 5 lbs.    % Diff: 0 %
+2023/03/01 22:33:57 User: admin  [Discard Item ] button clicked> 
+2023/03/01 22:34:25 User: admin  [Next Cart] button clicked> Cart ID#2323    Cart Gross: 200 lbs.    Cart Net: 60 lbs.    CCT Printed: 
+
+2023/03/01 22:34:27 User: admin  Test Customer 1  Cart ID kbd#2323    CCT Printed:    From <Plant> To Test Customer 1
+
+2023/03/01 22:34:27 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/03/01 22:34:31 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/01 22:34:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 22:36:06 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 22:36:17 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-838499
+2023/03/01 22:36:19 User: admin  [Next Item] button programatically clicked
+2023/03/01 22:36:22 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 22:36:26 User: admin  Quantity (Physical count): 5    Calc. net: 15.0 lbs.
+2023/03/01 22:36:28 User: admin  Cart weighed> Gross: 155 lbs.  Tare: 140 lbs.    Actual net: 15 lbs.    % Diff: 0 %
+2023/03/01 22:36:35 User: admin  [Discard Item ] button clicked> 
+2023/03/01 22:36:41 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 22:36:41 User: admin  Quantity (Physical count): 7    Calc. net: 7.0 lbs.
+2023/03/01 22:36:44 User: admin  Cart weighed> Gross: 170 lbs.  Prev. Gross: 155    Actual net: 15    % Diff: 114 %
+2023/03/01 22:36:50 User: admin  REASONABILITY TEST FAILED!!! 114% Diff. exceeds +/- 50% limit
+                                 Selected item: Bath towel (Test)    Quantity: 7    ACPW: 1.00    Calc. Net Wt: 7.0
+                                 Curr. Gross Wt: 170    Prev. Gross Wt: 155  Yogesh Prev. Gross: : 155    Actual Net Wt: 15    % Diff: 114 %
+2023/03/01 22:36:50 User: admin  Item: Bath towel (Test) programmatically deleted
+2023/03/01 22:36:58 User: admin  Item selected> Cart diovider    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 22:37:04 User: admin  Quantity (Physical count): 10    Calc. net: 10.0 lbs.
+2023/03/01 22:37:08 User: admin  Cart weighed> Gross: 170 lbs.  Prev. Gross: 155    Actual net: 15    % Diff: 50 %
+2023/03/01 22:37:31 User: admin  REASONABILITY TEST FAILED!!! 50% Diff. exceeds +/- 50% limit
+                                 Selected item: Cart diovider    Quantity: 10    ACPW: 1.00    Calc. Net Wt: 10.0
+                                 Curr. Gross Wt: 170    Prev. Gross Wt: 155  Yogesh Prev. Gross: : 155    Actual Net Wt: 15    % Diff: 50 %
+2023/03/01 22:37:31 User: admin  Item: Cart diovider programmatically deleted
+2023/03/01 22:51:56 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 22:51:56 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/01 22:51:57 User: admin  Cart weighed> Gross: 155 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/01 22:52:05 User: admin  Item Deleted: Bath towel (Test)
+2023/03/01 22:51:56 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 22:51:56 User: admin  Quantity (Physical count): 5    Calc. net: 15.0 lbs.
+2023/03/01 22:51:57 User: admin  Cart weighed> Gross: 155 lbs. Tare: 140 lbs.    Actual net: 15 lbs.    % Diff: 0 %
+2023/03/01 22:52:05 User: admin  Item Deleted: Bathrobe
+
+2023/03/01 22:52:09 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/01 23:36:22 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 23:36:22 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 23:36:44 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-838499
+2023/03/01 23:36:44 User: admin  [Next Item] button programatically clicked
+2023/03/01 23:36:48 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 23:36:51 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2023/03/01 23:36:53 User: admin  Cart weighed> Gross: 170 lbs.  Tare: 140 lbs.    Actual net: 30 lbs.    % Diff: 0 %
+2023/03/01 23:37:00 User: admin  [Discard Item ] button clicked> 
+2023/03/01 23:37:06 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 23:37:08 User: admin  Quantity (Physical count): 4    Calc. net: 4.0 lbs.
+2023/03/01 23:37:10 User: admin  Cart weighed> Gross: 180 lbs.  Prev. Gross: 170    Actual net: 10 lbs.    % Diff: 150 %
+2023/03/01 23:37:32 User: admin  [Discard Item ] button clicked> 
+2023/03/01 23:37:39 User: admin  Item selected> Trash    ACPW: 200 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 23:39:36 User: admin  Quantity (Physical count): 0    Calc. net: 0 lbs.
+2023/03/01 23:37:10 User: admin  Cart weighed> Gross: 200 lbs.  Prev. Gross: 180    Actual net: 20 lbs.    % Diff: 0 %
+2023/03/01 23:41:17 User: admin  [Next Cart] button clicked> Cart ID#2323    Cart Gross: 200 lbs.    Cart Net: 60 lbs.    CCT Printed: 666456
+
+2023/03/01 23:41:54 User: admin  Test Customer 1  Cart ID kbd#2323    CCT Printed: 666456   From <Plant> To Test Customer 1
+
+2023/03/01 23:41:56 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/03/01 23:42:03 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/01 23:42:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 23:42:49 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 23:43:07 User: admin  Cart identified> #2321  Tare: 138 lbs.  Record: CS-838500
+2023/03/01 23:43:07 User: admin  [Next Item] button programatically clicked
+2023/03/01 23:43:10 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 23:43:12 User: admin  Quantity (Physical count): 3    Calc. net: 9.0 lbs.
+2023/03/01 23:43:14 User: admin  Cart weighed> Gross: 147 lbs.  Tare: 138 lbs.    Actual net: 9 lbs.    % Diff: 0 %
+2023/03/01 23:43:31 User: admin  [Discard Item ] button clicked> 
+2023/03/01 23:43:37 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 23:43:38 User: admin  Quantity (Physical count): 4    Calc. net: 4.0 lbs.
+2023/03/01 23:43:42 User: admin  Cart weighed> Gross: 160 lbs.    Actual net: 13 lbs.    % Diff: 225 %
+2023/03/01 23:43:56 User: admin  Item Deleted: Bath towel (Test)
+2023/03/01 23:43:37 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 23:43:38 User: admin  Quantity (Physical count): 3    Calc. net: 9.0 lbs.
+2023/03/01 23:43:42 User: admin  Cart weighed> Gross: 147 lbs. Tare: 138 lbs.    Actual net: 9 lbs.    % Diff: 0 %
+2023/03/01 23:44:01 User: admin  Item Deleted: Bathrobe
+
+2023/03/01 23:44:03 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/01 23:45:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/01 23:45:48 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/01 23:46:00 User: admin  Cart identified> #2321  Tare: 138 lbs.  Record: CS-838500
+2023/03/01 23:46:00 User: admin  [Next Item] button programatically clicked
+2023/03/01 23:46:03 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 23:46:05 User: admin  Quantity (Physical count): 4    Calc. net: 12.0 lbs.
+2023/03/01 23:46:07 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 138 lbs.    Actual net: 12 lbs.    % Diff: 0 %
+2023/03/01 23:46:13 User: admin  [Discard Item ] button clicked> 
+2023/03/01 23:46:18 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 23:46:20 User: admin  Quantity (Physical count): 4    Calc. net: 4.0 lbs.
+2023/03/01 23:46:25 User: admin  Cart weighed> Gross: 160 lbs.    Actual net: 10 lbs.    % Diff: 150 %
+2023/03/01 23:47:09 User: admin  Item Deleted: Bath towel (Test)
+2023/03/01 23:46:18 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/01 23:46:20 User: admin  Quantity (Physical count): 4    Calc. net: 12.0 lbs.
+2023/03/01 23:46:25 User: admin  Cart weighed> Gross: 150 lbs. Tare: 138 lbs.    Actual net: 12 lbs.    % Diff: 0 %
+2023/03/01 23:47:11 User: admin  Item Deleted: Bathrobe
+
+2023/03/01 23:47:12 User: admin  Cart Packer program closed------------------------------------------------------

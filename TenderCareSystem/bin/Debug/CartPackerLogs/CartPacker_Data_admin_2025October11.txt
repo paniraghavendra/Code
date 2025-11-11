@@ -1,0 +1,71 @@
+
+2025/10/11 19:45:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/10/11 19:49:15 User: admin  Linen type selected> Circulating
+2025/10/11 19:49:34 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2025/10/11 19:49:44 User: admin  Cost center selected> Rooms
+2025/10/11 19:50:17 User: admin  Cart identified> #3833  Tare: 122 lbs.  Record: CS-1142308
+2025/10/11 19:50:30 User: admin  [Next Item] button programatically clicked
+2025/10/11 19:51:02 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/10/11 19:51:32 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 122 lbs.    Actual net: 78 lbs.    Quantity (Estimated): 98
+2025/10/11 19:52:34 User: admin  [Next Item ] button clicked> 
+2025/10/11 19:52:42 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/11 19:52:53 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/10/11 19:55:48 User: admin  Cart weighed> Gross: 500 lbs.  Prev. Gross: 200    Actual net: 30 lbs.    % Diff: 800 %
+2025/10/11 19:56:14 User: admin  REASONABILITY TEST FAILED!!! 800% Diff. exceeds +/- 50% limit
+                                 Selected item: Bathrobe    Quantity: 10    ACPW: 3.00    Calc. Net Wt: 30.0
+                                 Curr. Gross Wt: 500    Prev. Gross Wt: 200  Yogesh Prev. Gross: : 200    Actual Net Wt: 270    % Diff: 800 %
+2025/10/11 19:56:14 User: admin  Item: Bathrobe programmatically deleted
+2025/10/11 19:56:22 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/11 19:56:25 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/10/11 19:57:33 User: admin  Cart weighed> Gross: 270 lbs.    Actual net: 0 lbs.    % Diff: -17 %
+2025/10/11 19:57:54 User: admin  Item Deleted: Bathrobe
+2025/10/11 19:57:59 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/11 19:58:03 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/10/11 19:58:09 User: admin  Cart weighed> Gross: 310 lbs.    Actual net: 40 lbs.    % Diff: 33 %
+2025/10/11 20:00:05 User: admin  Item Deleted: Bathrobe
+2025/10/11 19:57:59 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/10/11 19:58:09 User: admin  Cart weighed> Gross: 200 lbs. Tare: 122 lbs.    Actual net: 78 lbs.    Quantity (Estimated): 98
+2025/10/11 20:00:06 User: admin  Item Deleted: Bath mat
+Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2025/10/11 20:00:13 User: admin  [Next Item] button programatically clicked
+2025/10/11 20:00:20 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/11 20:00:23 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/10/11 20:00:26 User: admin  Cart weighed> Gross: 130 lbs. Tare: 122 lbs.    Actual net: 8    % Diff: -73 %
+2025/10/11 20:03:06 User: admin  REASONABILITY TEST FAILED!!! -73% Diff. exceeds +/- 50% limit
+                                 Selected item: Bathrobe    Quantity: 10    ACPW: 3.00    Calc. Net Wt: 30.0
+                                 Curr. Gross Wt: 130  Tare: 122 lbs.    Actual Net Wt: 8    % Diff: -73 %
+2025/10/11 20:03:06 User: admin  Item: Bathrobe programmatically deleted
+Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2025/10/11 20:03:12 User: admin  [Next Item] button programatically clicked
+2025/10/11 20:03:14 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/11 20:03:18 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/10/11 20:03:21 User: admin  Cart weighed> Gross: 200 lbs. Tare: 122 lbs.    Actual net: 78    % Diff: 160 %
+2025/10/11 20:03:44 User: admin  REASONABILITY TEST FAILED!!! 160% Diff. exceeds +/- 50% limit
+                                 Selected item: Bathrobe    Quantity: 10    ACPW: 3.00    Calc. Net Wt: 30.0
+                                 Curr. Gross Wt: 200  Tare: 122 lbs.    Actual Net Wt: 78    % Diff: 160 %
+2025/10/11 20:03:44 User: admin  Item: Bathrobe programmatically deleted
+Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2025/10/11 20:03:47 User: admin  [Next Item] button programatically clicked
+2025/10/11 20:03:49 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/11 20:03:52 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/10/11 20:03:54 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 122 lbs.    Actual net: 28 lbs.    % Diff: -7 %
+2025/10/11 20:07:34 User: admin  [Next Item ] button clicked> 
+2025/10/11 20:10:22 User: admin  [Next Cart] button clicked> Cart ID#3833    Cart Gross: 255 lbs.    Cart Net: 133 lbs.    CCT Printed: 970266
+
+2025/10/11 20:10:34 User: admin  JW Marriott  Cart ID kbd#3833    CCT Printed: 970266   From <Plant> To JW Marriott
+
+2025/10/11 20:10:34 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/10/11 20:15:39 User: admin  Customer selected> JW Marriott
+2025/10/11 20:15:39 User: admin  Cost center selected> Rooms
+2025/10/11 20:15:38 User: admin  Cart identified> #3822  Tare: 120 lbs.  Record: CS-1142308
+2025/10/11 20:15:39 User: admin  [Next Item] button programatically clicked
+2025/10/11 20:17:17 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/11 20:17:26 User: admin  Quantity (Physical count): 10    Calc. net: 8.0 lbs.
+2025/10/11 20:24:27 User: admin  Cart weighed> Gross: 140 lbs. Tare: 120 lbs.    Actual net: 20    % Diff: 150 %
+2025/10/11 20:24:45 User: admin  REASONABILITY TEST FAILED!!! 150% Diff. exceeds +/- 50% limit
+                                 Selected item: Bath mat    Quantity: 10    ACPW: 0.80    Calc. Net Wt: 8.0
+                                 Curr. Gross Wt: 140  Tare: 120 lbs.    Actual Net Wt: 20    % Diff: 150 %
+2025/10/11 20:24:45 User: admin  Item: Bath mat programmatically deleted
+2025/10/11 20:25:19 User: admin  [Next Item] button programatically clicked
+
+2025/10/11 20:25:51 User: admin  Cart Packer program closed------------------------------------------------------

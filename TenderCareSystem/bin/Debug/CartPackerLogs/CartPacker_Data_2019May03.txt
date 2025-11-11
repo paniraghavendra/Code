@@ -1,0 +1,35 @@
+
+Date : 03 May 2019 14:45:55    OC-Number : OC - 586736    Cart ID : 9999    Customer : Test Customer    Division : Rooms
+
+Date : 03 May 2019 14:54:01    OC-Number : OC - 586736    Cart ID : 9999    Customer : Test Customer    Division : Rooms
+
+Date : 03 May 2019 14:58:29    OC-Number : OC - 586736    Cart ID : 9999    Customer : Test Customer    Division : Rooms
+
+Date : 03 May 2019 15:09:52    OC-Number : OC - 586736    Cart ID : 3386    Customer : Westin Michigan Avenue    Division : Rooms
+
+Date : 03 May 2019 15:21:25    OC-Number : OC - 586736    Cart ID : 2947    Customer : Conrad Chicago    Division : F&&B
+
+Item : Napkin (White w/Stripe)  Type :  No   Est. Qty : 0   Physical Cnt : 13  Gross Wt : 116  Calc Net Wt : 0   Actual Net Wt : 1   % Diff : 
+
+**** Date & Time : 03 May 2019 15:25:30*************[Above Row Is Deleted]************************************
+
+Date : 03 May 2019 15:33:16    OC-Number : OC - 586736    Cart ID : 2947    Customer : Conrad Chicago    Division : F&&B
+
+Item : Napkin (White w/Stripe)  Type :  No   Est. Qty : 0   Physical Cnt : 13  Gross Wt : 116  Calc Net Wt : 0   Actual Net Wt : 1   % Diff : 
+____Date & Time : 03 May 2019 15:35:39____________________[Next Item]_________________________________________
+
+Item : Napkin (White w/Stripe)  Type :  No   Est. Qty : 0   Physical Cnt : 13  Gross Wt : 116  Calc Net Wt : 0   Actual Net Wt : 1   % Diff : 
+
+**** Date & Time : 03 May 2019 15:37:27*************[Above Row Is Deleted]************************************
+
+Date : 03 May 2019 15:37:48    OC-Number : OC - 586736    Cart ID : 9999    Customer : Test Customer    Division : Rooms
+
+Date : 03 May 2019 15:38:28    OC-Number : OC - 586736    Cart ID : 2947    Customer : Conrad Chicago    Division : Rooms
+
+Date : 03 May 2019 15:39:11    OC-Number : OC - 586736    Cart ID : 2947    Customer : Conrad Chicago    Division : F&&B
+
+Date : 03 May 2019 15:42:46    OC-Number : OC - 586736    Cart ID : 2947    Customer : Conrad Chicago    Division : F&B
+
+Date : 03 May 2019 15:43:15    OC-Number : OC - 586736    Cart ID : 2947    Customer : Conrad Chicago    Division : F&B
+
+Date : 03 May 2019 16:18:44    OC-Number : OC - 586736    Cart ID : 2947    Customer : Conrad Chicago    Division : F&B

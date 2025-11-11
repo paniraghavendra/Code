@@ -1,0 +1,41 @@
+4/7/2020 1:47:26 PM  User : admin  User Login
+4/7/2020 1:47:34 PM  User : admin  Production\Clean Shipping
+4/7/2020 1:52:08 PM  User : admin  User Login
+4/7/2020 1:52:13 PM  User : admin  Production\Clean Shipping
+4/7/2020 3:02:46 PM  User : admin  User Login
+4/7/2020 3:05:30 PM  User : admin  Production\Clean Shipping
+4/7/2020 3:06:38 PM  User : admin  Production\Clean Shipping
+4/7/2020 3:07:31 PM  User : admin  Production\Clean Shipping
+4/7/2020 3:13:03 PM  User : admin  User Login
+4/7/2020 3:13:07 PM  User : admin  Production\Clean Shipping
+4/7/2020 3:36:21 PM  User : admin  User Login
+4/7/2020 3:36:27 PM  User : admin  Production\Clean Shipping
+4/7/2020 3:45:43 PM  User : admin  Production\Clean Shipping
+4/7/2020 3:46:42 PM  User : admin  Production\Clean Shipping
+4/7/2020 3:51:03 PM  User : admin  User Login
+4/7/2020 3:51:10 PM  User : admin  Customers\Editor
+4/7/2020 4:20:08 PM  User : admin  User Login
+4/7/2020 4:20:15 PM  User : admin  Production\Clean Shipping
+4/7/2020 4:26:05 PM  User : admin  User Login
+4/7/2020 4:26:09 PM  User : admin  Production\Clean Shipping
+4/7/2020 4:28:12 PM  User : admin  User Login
+4/7/2020 4:28:15 PM  User : admin  Production\Clean Shipping
+4/7/2020 4:30:53 PM  User : admin  User Login
+4/7/2020 4:31:19 PM  User : admin  Production\Clean Shipping
+4/7/2020 4:38:00 PM  User : admin  User Login
+4/7/2020 4:38:05 PM  User : admin  Production\Clean Shipping
+4/7/2020 4:44:45 PM  User : admin  User Login
+4/7/2020 4:44:49 PM  User : admin  Production\Clean Shipping
+4/7/2020 4:55:00 PM  User : admin  User Login
+4/7/2020 4:55:08 PM  User : admin  Production\Clean Shipping
+4/7/2020 4:57:09 PM  User : admin  User Login
+4/7/2020 4:57:13 PM  User : admin  Production\Clean Shipping
+4/7/2020 5:03:58 PM  User : admin  User Login
+4/7/2020 5:04:02 PM  User : admin  Customers\Editor
+4/7/2020 5:05:47 PM  User : admin  Production\Cart Packer
+4/7/2020 5:06:32 PM  User : admin  Production\Soil Receiving\Carts
+4/7/2020 5:18:42 PM  User : admin  Customers\Editor
+4/7/2020 6:04:13 PM  User : admin  User Login
+4/7/2020 6:04:20 PM  User : admin  Customers\Editor
+4/7/2020 6:08:53 PM  User : admin  User Login
+4/7/2020 6:08:58 PM  User : admin  Customers\Editor

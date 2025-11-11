@@ -1,0 +1,46 @@
+2022/10/03 10:27:40 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155498
+2022/10/10 10:47:45 User: admin  Cart ID#9997 From Hyatt Regency McCormick Place To <Plant> SR-155499
+2022/10/10 10:50:21 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155499
+2022/10/10 10:52:34 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155500
+2022/10/11 12:05:02 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155490
+2022/10/11 13:10:34 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155490
+2022/10/11 13:14:35 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155490
+2022/10/11 13:25:45 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155490
+2022/10/11 13:28:05 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155490
+2022/10/11 14:09:30 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155490
+2022/10/11 14:14:47 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155490
+2022/10/11 14:18:14 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155491
+2022/10/11 14:20:29 User: admin  Cart ID#2345 From JW Marriott To <Plant> SR-155492
+2022/10/11 14:23:08 User: admin  Cart ID#2345 From JW Marriott To <Plant> SR-155493
+2022/10/11 14:33:59 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155494
+2022/10/11 14:34:34 User: admin  Cart ID#9996 From JW Marriott To <Plant> SR-155494
+2022/10/11 14:36:32 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155495
+2022/10/11 14:37:00 User: admin  Cart ID#2345 From JW Marriott To <Plant> SR-155495
+2022/10/11 14:42:57 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155496
+2022/10/11 14:43:13 User: admin  Cart ID#2345 From JW Marriott To <Plant> SR-155496
+2022/10/11 14:48:52 User: admin  Cart ID#2345 From JW Marriott To <Plant> SR-155497
+2022/10/11 14:49:19 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155497
+2022/10/11 14:54:36 User: admin  Cart ID#9996 From JW Marriott To <Plant> SR-155498
+2022/10/11 15:03:36 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-155499
+2022/10/11 15:04:04 User: admin  Cart ID#2234 From JW Marriott To <Plant> SR-155499
+2022/10/11 15:11:03 User: admin  Cart ID#9996 From JW Marriott To <Plant> SR-155500
+2022/10/11 15:15:15 User: admin  Cart ID#2344 From Hyatt MM To <Plant> SR-155501
+2022/10/11 15:15:39 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155501
+2022/10/11 15:24:38 User: admin  Cart ID#2345 From Hyatt MM To <Plant> SR-155502
+2022/10/11 15:31:32 User: admin  Cart ID#9997 From Langham To <Plant> SR-155503
+2022/10/11 15:32:06 User: admin  Cart ID#2345 From Langham To <Plant> SR-155503
+2022/10/11 15:36:46 User: admin  Cart ID#2345 From Hyatt MM To <Plant> SR-155504
+2022/10/11 15:37:15 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155504
+2022/10/14 16:53:09 User: admin  Cart ID#2345 From Hyatt MM To <Plant> SR-155506
+2022/10/14 16:53:37 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155506
+2022/10/14 17:04:51 User: admin  Cart ID#2345 From Hyatt MM To <Plant> SR-155507
+2022/10/14 17:47:30 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155508
+2022/10/14 17:47:56 User: admin  Cart ID#2345 From Hyatt MM To <Plant> SR-155508
+2022/10/14 17:51:15 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155509
+2022/10/17 13:33:53 User: admin  Cart ID#2345 From Hyatt MM To <Plant> SR-155509
+2022/10/17 13:38:26 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-155510
+2022/10/18 09:19:07 User: admin  Cart ID#2345 From Hyatt MM To <Plant> SR-155510
+2022/10/18 09:25:11 User: admin  Cart ID#2345 From Hyatt MM To <Plant> SR-155511
+2022/10/18 09:41:19 User: admin  Cart ID#2345 From Hyatt MM To <Plant> SR-155512
+2022/10/26 08:22:43 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-156375
+2022/10/26 08:35:05 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-156376

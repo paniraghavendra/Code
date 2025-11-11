@@ -1,0 +1,13 @@
+06/25/2024 09:58:48  User : admin  User Login
+06/25/2024 09:58:53  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+06/25/2024 10:04:27  User : admin  User Login
+06/25/2024 10:04:31  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+06/25/2024 10:05:04  User : admin  User Login
+06/25/2024 10:05:09  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+06/25/2024 10:08:05  User : admin  User Login
+06/25/2024 10:10:19  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+06/25/2024 10:12:25  User : admin  User Login
+06/25/2024 10:12:30  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+06/25/2024 18:21:13  User : admin  User Login
+06/25/2024 18:21:34  User : admin  Production\Delivery Manifests
+06/25/2024 18:47:44  User : admin  LogOut

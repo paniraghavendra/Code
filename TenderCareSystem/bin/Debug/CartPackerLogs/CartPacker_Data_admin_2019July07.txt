@@ -1,0 +1,44 @@
+
+2019/07/07 07:52:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/07/07 07:53:16 User: admin  Customer selected> The Talbott Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2019/07/07 07:55:53 User: admin  Cart identified> #5031  Tare: 135 lbs.  Record: CS-586831
+2019/07/07 07:55:57 User: admin  [Next Item] button programatically clicked
+2019/07/07 07:56:13 User: admin  Item selected> Flat sheet (King)    ACPW: 2.30 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/07/07 07:56:34 User: admin  Cart weighed> Gross: 342 lbs.  Tare: 135 lbs.    Actual net: 207 lbs.    Quantity (Estimated): 90
+2019/07/07 07:57:00 User: admin  [Next Item ] button clicked> 
+2019/07/07 07:57:04 User: admin  Item selected> Flat sheet (Double)    ACPW: 2.10 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/07/07 07:57:11 User: admin  Cart weighed> Gross: 463 lbs.  Prev. Gross: n 342    Actual net: 121 lbs.    Quantity (Estimated): 58
+2019/07/07 07:57:34 User: admin  [Next Item ] button clicked> 
+2019/07/07 07:57:40 User: admin  Item selected> Flat sheet (King Black line)    ACPW: 2.40 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/07/07 08:24:58 User: admin  Cart weighed> Gross: 510 lbs.  Prev. Gross: n 463    Actual net: 47 lbs.    Quantity (Estimated): 20
+2019/07/07 08:25:51 User: admin  [Next Item ] button clicked> 
+
+2019/07/07 09:19:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/07/07 09:20:04 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/07/07 10:27:30 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/07/07 10:27:32 User: admin  Customer selected> The Talbott Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2019/07/07 10:28:10 User: admin  Cart identified> #5031  Tare: 135 lbs.  Record: CS-586831
+2019/07/07 10:28:13 User: admin  [Next Item] button programatically clicked
+2019/07/07 10:28:28 User: admin  Item selected> Flat sheet (King)    ACPW: 2.30 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/07/07 10:28:37 User: admin  Cart weighed> Gross: 342 lbs.  Tare: 135 lbs.    Actual net: 207 lbs.    Quantity (Estimated): 90
+2019/07/07 10:28:59 User: admin  [Next Item ] button clicked> 
+2019/07/07 10:29:05 User: admin  Item selected> Flat sheet (Double)    ACPW: 2.10 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/07/07 10:29:18 User: admin  Cart weighed> Gross: 463 lbs.  Prev. Gross: 342    Actual net: 121 lbs.    Quantity (Estimated): 58
+2019/07/07 10:29:41 User: admin  [Next Item ] button clicked> 
+
+2019/07/07 11:01:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/07/07 11:01:37 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/07/07 11:01:46 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586831
+2019/07/07 11:01:51 User: admin  [Next Item] button programatically clicked
+2019/07/07 11:01:55 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/07/07 11:02:05 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/07/07 11:02:20 User: admin  [Next Item ] button clicked> 
+2019/07/07 11:02:30 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/07/07 11:02:37 User: admin  Cart weighed> Gross: 550 lbs.  Prev. Gross: 444    Actual net: 106 lbs.    Quantity (Estimated): 88
+2019/07/07 11:02:55 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 550 lbs.    Cart Net: 450 lbs.    CCT Printed: 414787
+
+2019/07/07 11:03:10 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/07/07 11:04:01 User: admin  Cart Packer program closed------------------------------------------------------

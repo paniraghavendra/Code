@@ -1,0 +1,14 @@
+
+2023/05/23 11:47:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/23 11:47:53 User: admin  Customer selected> Marriott MM    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/23 11:48:41 User: admin  Cart identified> #2145  Tare: 145 lbs.  Record: CS-870718
+2023/05/23 11:48:42 User: admin  [Next Item] button programatically clicked
+2023/05/23 11:48:44 User: admin  Item selected> Bath towel    ACPW: 1.45 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/05/23 11:48:46 User: admin  Cart weighed> Gross: 146 lbs.  Tare: 145 lbs.    Actual net: 1 lbs.    Quantity (Estimated): 1
+2023/05/23 11:49:02 User: admin  [Next Cart] button clicked> Cart ID#2145    Cart Gross: 146 lbs.    Cart Net: 1 lbs.    CCT Printed: 698676
+
+2023/05/23 11:49:11 User: admin  Marriott MM  Cart ID kbd#2145    CCT Printed: 698676   From <Plant> To Marriott MM
+
+2023/05/23 11:49:11 User: admin  Cart Packer program continued~~~~~~Customer: Marriott MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/05/23 11:54:12 User: admin  Cart Packer program closed------------------------------------------------------

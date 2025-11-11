@@ -1,0 +1,30 @@
+
+2025/09/25 17:23:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/25 17:24:00 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/25 17:24:41 User: admin  Cart identified> #3120  Tare: 45 lbs.  Record: CS-1142303
+2025/09/25 17:24:42 User: admin  [Next Item] button programatically clicked
+2025/09/25 17:24:45 User: admin  Item selected> Bath mat    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/09/25 17:24:48 User: admin  Cart weighed> Gross: 300 lbs.  Tare: 45 lbs.    Actual net: 255 lbs.    Quantity (Estimated): 255
+2025/09/25 17:24:55 User: admin  [Next Cart] button clicked> Cart ID#3120    Cart Gross: 300 lbs.    Cart Net: 255 lbs.    CCT Printed: 970261
+
+2025/09/25 17:25:17 User: admin  Four Seasons  Cart ID kbd#3120    CCT Printed: 970261   From <Plant> To Four Seasons
+
+2025/09/25 17:25:17 User: admin  Cart Packer program continued~~~~~~Customer: Four Seasons~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/09/25 17:26:57 User: admin  Customer selected> Four Seasons
+2025/09/25 17:26:57 User: admin  Cost center selected> Rooms
+2025/09/25 17:26:56 User: admin  Cart identified> #3121  Tare: 56 lbs.  Record: CS-1142303
+2025/09/25 17:26:57 User: admin  [Next Item] button programatically clicked
+2025/09/25 17:27:01 User: admin  Item selected> Bathrobe    ACPW: 2.67 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/25 17:27:04 User: admin  Quantity (Physical count): 20    Calc. net: 53.4 lbs.
+2025/09/25 17:27:19 User: admin  Cart weighed> Gross: 100 lbs.  Tare: 56 lbs.    Actual net: 44 lbs.    % Diff: -18 %
+2025/09/25 17:27:34 User: admin  [Next Item ] button clicked> 
+2025/09/25 17:27:37 User: admin  Item selected> Pillow    ACPW: 2.90 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/25 17:27:40 User: admin  Quantity (Physical count): 20    Calc. net: 58.0 lbs.
+2025/09/25 17:27:47 User: admin  Cart weighed> Gross: 160 lbs.  Prev. Gross: 100    Actual net: 60 lbs.    % Diff: 3 %
+2025/09/25 17:27:58 User: admin  [Next Cart] button clicked> Cart ID#3121    Cart Gross: 160 lbs.    Cart Net: 104 lbs.    CCT Printed: 970262
+
+2025/09/25 17:28:09 User: admin  Four Seasons  Cart ID kbd#3121    CCT Printed: 970262   From <Plant> To Four Seasons
+
+2025/09/25 17:28:09 User: admin  Cart Packer program continued~~~~~~Customer: Four Seasons~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/09/25 17:29:42 User: admin  Cart Packer program closed------------------------------------------------------

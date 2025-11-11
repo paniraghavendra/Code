@@ -1,0 +1,65 @@
+2022/07/01 11:30:48 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-151732
+2022/07/01 12:18:27 User: admin  Cart ID#9994 From Test Customer To <Plant> SR-151732
+2022/07/01 12:18:57 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-151732
+2022/07/09 07:03:23 User: admin  Hyatt Regency McCormick Place  Cart ID#9998    CCT Printed: 603791  From <Plant> To Pending Manifest for Hyatt Regency McCormick Place
+2022/07/09 07:43:21 User: admin  Hyatt Regency McCormick Place  Cart ID#9996    CCT Printed: 603791  From <Plant> To Pending Manifest for Hyatt Regency McCormick Place
+2022/07/09 07:51:46 User: admin  Heart-O-Chicago  Cart ID#9995    CCT Printed: 603792  From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/09 19:34:46 User: admin  Hyatt MM  Cart ID#9998    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/10 06:17:46 User: admin  Hyatt MM  Cart ID#9998    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/11 16:23:23 User: admin  Hyatt MM  Cart ID#9997    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/11 16:46:51 User: admin  Hyatt MM  Cart ID#9997    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/11 16:50:11 User: admin  Hyatt MM  Cart ID#9997    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/11 17:06:03 User: admin  Hyatt MM  Cart ID#9995    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/11 17:06:23 User: admin  Hyatt MM  Cart ID#9995    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/11 20:54:14 User: admin  Cart ID#9998 From Heart-O-Chicago To <Plant> SR-151732
+2022/07/11 20:58:50 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-151733
+2022/07/12 09:13:55 User: admin  Hyatt MM  Cart ID#9997    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/12 09:16:04 User: admin  Hyatt MM  Cart ID#9996    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/12 17:29:06 User: admin  Hyatt MM  Cart ID#9996    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/12 19:41:25 User: admin  Cart ID#9996 From Hyatt Regency McCormick Place To <Plant> SR-151734
+2022/07/12 20:34:47 User: admin  Heart-O-Chicago  Cart ID#9995    CCT Printed: 603797  From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/13 12:36:04 User: admin  Cart ID#9995 From <Plant> To Heart-O-Chicago DM-240094
+2022/07/13 13:25:13 User: admin  Hyatt MM  Cart ID#9999    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/13 13:25:53 User: admin  Hyatt MM  Cart ID#9999    CCT Printed: 603798  From <Plant> To Pending Manifest for Hyatt MM
+2022/07/13 13:28:20 User: admin  Hyatt MM  Cart ID#9999    CCT Printed: 603799  From <Plant> To Pending Manifest for Hyatt MM
+2022/07/13 13:28:51 User: admin  Cart ID#9998 From <Plant> To Hyatt MM DM-240095
+2022/07/13 13:28:51 User: admin  Cart ID#9995 From <Plant> To Hyatt MM DM-240095
+2022/07/13 13:28:51 User: admin  Cart ID#9997 From <Plant> To Hyatt MM DM-240095
+2022/07/13 13:28:51 User: admin  Cart ID#9996 From <Plant> To Hyatt MM DM-240095
+2022/07/13 13:28:51 User: admin  Cart ID#9999 From <Plant> To Hyatt MM DM-240095
+2022/07/13 13:34:23 User: admin  Cart ID#9998 From Hyatt MM To <Plant> SR-151735
+2022/07/14 20:50:28 User: admin  Hyatt MM  Cart ID#9998    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/14 20:50:55 User: admin  Hyatt MM  Cart ID#9998    CCT Printed: 603800  From <Plant> To Pending Manifest for Hyatt MM
+2022/07/15 15:45:22 User: admin  Hyatt MM  Cart ID#9996    CCT Printed: 603801  From <Plant> To Pending Manifest for Hyatt MM
+2022/07/15 15:46:21 User: admin  Hyatt MM  Cart ID#9996    CCT Printed: 603801  From <Plant> To Pending Manifest for Hyatt MM
+2022/07/15 15:46:57 User: admin  Hyatt MM  Cart ID#9995    CCT Printed: 603801  From <Plant> To Pending Manifest for Hyatt MM
+2022/07/15 15:47:24 User: admin  Hyatt MM  Cart ID#9996    CCT Printed: 603801  From <Plant> To Pending Manifest for Hyatt MM
+2022/07/15 15:49:56 User: admin  Heart-O-Chicago  Cart ID#9997    CCT Printed:   From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/15 15:50:58 User: admin  Heart-O-Chicago  Cart ID#9997    CCT Printed: 603802  From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/15 15:51:49 User: admin  Heart-O-Chicago  Cart ID#9999    CCT Printed: 603802  From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/15 15:57:26 User: admin  Heart-O-Chicago  Cart ID#9999    CCT Printed:   From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/15 15:58:21 User: admin  Heart-O-Chicago  Cart ID#9999    CCT Printed: 603803  From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/15 15:59:32 User: admin  Heart-O-Chicago  Cart ID#9998    CCT Printed: 603803  From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/15 16:00:03 User: admin  Heart-O-Chicago  Cart ID#9998    CCT Printed: 603804  From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/15 16:00:52 User: admin  Heart-O-Chicago  Cart ID#9996    CCT Printed: 603804  From <Plant> To Pending Manifest for Heart-O-Chicago
+2022/07/15 16:01:53 User: admin  Hyatt MM  Cart ID#9999    CCT Printed:   From <Plant> To Pending Manifest for Hyatt MM
+2022/07/15 16:02:31 User: admin  Hyatt MM  Cart ID#9999    CCT Printed: 603805  From <Plant> To Pending Manifest for Hyatt MM
+2022/07/15 17:23:15 User: admin  Hyatt West Loop  Cart ID#9998    CCT Printed:   From <Plant> To Pending Manifest for Hyatt West Loop
+2022/07/15 17:25:00 User: admin  Hyatt West Loop  Cart ID#9998    CCT Printed: 603806  From <Plant> To Pending Manifest for Hyatt West Loop
+2022/07/15 17:26:02 User: admin  Hyatt West Loop  Cart ID#9997    CCT Printed: 603806  From <Plant> To Pending Manifest for Hyatt West Loop
+2022/07/15 17:26:33 User: admin  JW Marriott  Cart ID#9995    CCT Printed:   From <Plant> To Pending Manifest for JW Marriott
+2022/07/15 17:26:39 User: admin  JW Marriott  Cart ID#9995    CCT Printed:   From <Plant> To Pending Manifest for JW Marriott
+2022/07/15 17:28:00 User: admin  Four Seasons  Cart ID#9998    CCT Printed:   From <Plant> To Pending Manifest for Four Seasons
+2022/07/15 17:29:50 User: admin  Hyatt West Loop  Cart ID#9996    CCT Printed:   From <Plant> To Pending Manifest for Hyatt West Loop
+2022/07/15 17:30:15 User: admin  Hyatt West Loop  Cart ID#9996    CCT Printed: 603807  From <Plant> To Pending Manifest for Hyatt West Loop
+2022/07/15 17:32:48 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-151736
+2022/07/15 18:51:42 User: admin  Four Seasons  Cart ID#9998    CCT Printed:   From <Plant> To Pending Manifest for Four Seasons
+2022/07/15 18:53:28 User: admin  Four Seasons  Cart ID#9996    CCT Printed: 603808  From <Plant> To Pending Manifest for Four Seasons
+2022/07/15 18:59:07 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-151737
+2022/07/18 10:00:26 User: admin  Hyatt Regency O'Hare  Cart ID#9996    CCT Printed:   From <Plant> To Pending Manifest for Hyatt Regency O'Hare
+2022/07/18 10:02:17 User: admin  Hyatt Regency O'Hare  Cart ID#9996    CCT Printed: 603809  From <Plant> To Pending Manifest for Hyatt Regency O'Hare
+2022/07/23 15:34:52 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-151738
+2022/07/24 22:20:08 User: admin  Cart ID#9997 From Conrad Chicago To <Plant> SR-151738
+2022/07/25 16:47:08 User: admin  Cart ID#9996 From JW Marriott To <Plant> SR-151738
+2022/07/28 20:16:28 User: admin  Cart ID#9997 From Hyatt MM To <Plant> SR-153607
+2022/07/28 20:21:25 User: admin  Cart ID#9996 From Hyatt MM To <Plant> SR-153607

@@ -1,0 +1,4 @@
+
+2024/07/18 09:16:11 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/07/18 09:16:28 User: admin  9993 Cart ID    Selected for customer Hyatt Regency Chicago East Tower
+

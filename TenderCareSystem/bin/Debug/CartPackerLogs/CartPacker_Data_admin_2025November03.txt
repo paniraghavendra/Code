@@ -1,0 +1,153 @@
+
+2025/11/03 12:38:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/03 12:47:20 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 12:47:20 User: admin  Quantity (Physical count): 4    Calc. net: 16 lbs.
+2025/11/03 12:49:54 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2025/11/03 12:49:54 User: admin  [Next Cart] button clicked> Cart ID#-3    Cart Gross: 4 lbs.    Cart Net: 4 lbs.    BCT Printed: 970273
+
+2025/11/03 12:58:56 User: admin  Renaissance Chicago  Cart ID#-3    BCT Printed: 970273   From <Plant> To Renaissance Chicago
+
+2025/11/03 12:58:56 User: admin  Cart Packer program continued~~~~~~Customer: Renaissance Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/11/03 13:15:07 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/03 15:14:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/03 15:16:46 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 15:16:46 User: admin  Quantity (Physical count): 3    Calc. net: 9 lbs.
+2025/11/03 15:22:00 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2025/11/03 15:22:00 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 
+
+2025/11/03 15:44:50 User: admin  21C Museum Hotel  Cart ID#-1    BCT Printed:    From <Plant> To 21C Museum Hotel
+
+2025/11/03 15:44:50 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/11/03 16:31:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/11/03 16:31:47 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/03 16:31:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/03 16:32:36 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 16:32:36 User: admin  Quantity (Physical count): 4    Calc. net: 16 lbs.
+2025/11/03 16:32:49 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2025/11/03 16:32:49 User: admin  [Discard Item ] button clicked> 
+2025/11/03 16:33:06 User: admin  Item selected> Guest Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 16:33:06 User: admin  Quantity (Physical count): 5    Calc. net: 25 lbs.
+2025/11/03 16:33:26 User: admin  Cart weighed> Gross: 5 lbs.  Prev. Gross: 4    Actual net: 1 lbs.    % Diff: 0 %
+2025/11/03 16:33:26 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 5 lbs.    Cart Net: 5 lbs.    BCT Printed: 
+
+2025/11/03 16:33:31 User: admin  Chicago Athletic Club  Cart ID#-1    BCT Printed:    From <Plant> To Chicago Athletic Club
+
+2025/11/03 16:33:31 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/11/03 16:56:31 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 16:56:31 User: admin  Quantity (Physical count): 3    Calc. net: 9 lbs.
+2025/11/03 16:57:12 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2025/11/03 16:57:12 User: admin  [Discard Item ] button clicked> 
+2025/11/03 16:57:41 User: admin  Item selected> Guest Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 16:57:41 User: admin  Quantity (Physical count): 2    Calc. net: 10 lbs.
+2025/11/03 17:04:43 User: admin  Cart weighed> Gross: 5 lbs.  Prev. Gross: 3    Actual net: 2 lbs.    % Diff: 0 %
+2025/11/03 17:04:43 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 5 lbs.    Cart Net: 5 lbs.    BCT Printed: 970276
+
+2025/11/03 17:08:40 User: admin  Chicago Athletic Club  Cart ID#-1    BCT Printed: 970276   From <Plant> To Chicago Athletic Club
+
+2025/11/03 17:08:40 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/11/03 17:51:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/03 17:52:46 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 17:52:46 User: admin  Quantity (Physical count): 4    Calc. net: 16 lbs.
+2025/11/03 17:52:58 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2025/11/03 17:52:58 User: admin  [Discard Item ] button clicked> 
+2025/11/03 17:53:25 User: admin  Item selected> Guest Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 17:53:25 User: admin  Quantity (Physical count): 2    Calc. net: 10 lbs.
+2025/11/03 17:53:37 User: admin  Cart weighed> Gross: 5 lbs.  Prev. Gross: 4    Actual net: 1 lbs.    % Diff: 0 %
+2025/11/03 17:53:37 User: admin  [Next Item ] button clicked> 
+2025/11/03 17:53:55 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 17:54:01 User: admin  Quantity (Physical count): 2    Calc. net: 6.0 lbs.
+2025/11/03 17:54:13 User: admin  Cart weighed> Gross: 5 lbs.  Prev. Gross: 5    Actual net: 0    % Diff: -100 %
+2025/11/03 17:54:31 User: admin  REASONABILITY TEST FAILED!!! -100% Diff. exceeds +/- 50% limit
+                                 Selected item: Bathrobe    Quantity: 2    ACPW: 3.00    Calc. Net Wt: 6.0
+                                 Curr. Gross Wt: 5    Prev. Gross Wt: 5  Yogesh Prev. Gross: : 5    Actual Net Wt: 0    % Diff: -100 %
+2025/11/03 17:54:31 User: admin  Item: Bathrobe programmatically deleted
+2025/11/03 17:53:55 User: admin  Item selected> Guest Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 17:54:01 User: admin  Quantity (Physical count): 2    Calc. net: 6.0 lbs.
+2025/11/03 17:54:13 User: admin  Cart weighed> Gross: 5 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2025/11/03 17:55:26 User: admin  Item Deleted: Guest Property
+2025/11/03 17:53:55 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 17:54:01 User: admin  Quantity (Physical count): 4    Calc. net: 6.0 lbs.
+2025/11/03 17:54:13 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2025/11/03 17:56:18 User: admin  Item Deleted: Hotel Property
+2025/11/03 17:56:44 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 17:56:44 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2025/11/03 17:54:13 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2025/11/03 17:56:55 User: admin  [Discard Item ] button clicked> 
+2025/11/03 17:57:16 User: admin  Item selected> Guest Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 17:57:16 User: admin  Quantity (Physical count): 1    Calc. net: 4 lbs.
+2025/11/03 17:54:13 User: admin  Cart weighed> Gross: 4 lbs.  Prev. Gross: 3    Actual net: 1 lbs.    % Diff: 0 %
+2025/11/03 17:57:38 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 4 lbs.    Cart Net: 4 lbs.    BCT Printed: 970277
+
+2025/11/03 17:58:42 User: admin  Marriott MM  Cart ID#-1    BCT Printed: 970277   From <Plant> To Marriott MM
+
+2025/11/03 17:58:42 User: admin  Cart Packer program continued~~~~~~Customer: Marriott MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/11/03 18:01:30 User: admin  Customer selected> Marriott MM
+2025/11/03 18:01:30 User: admin  Cost center selected> Rooms
+2025/11/03 18:01:29 User: admin  Cart identified> #3834  Tare: 119 lbs.  Record: CS-1142319
+2025/11/03 18:01:30 User: admin  [Next Item] button programatically clicked
+2025/11/03 18:01:36 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 18:01:44 User: admin  Quantity (Physical count): 2    Calc. net: 1.0 lbs.
+2025/11/03 18:01:47 User: admin  Cart weighed> Gross: 121 lbs.  Tare: 119 lbs.    Actual net: 2 lbs.    % Diff: 1000 %
+2025/11/03 18:02:12 User: admin  [Next Item ] button clicked> 
+2025/11/03 18:02:19 User: admin  Item selected> Blanket    ACPW: 3.33 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 18:02:23 User: admin  Quantity (Physical count): 4    Calc. net: 13.3 lbs.
+2025/11/03 18:02:29 User: admin  Cart weighed> Gross: 125 lbs.  Prev. Gross: 121    Actual net: 4    % Diff: -70 %
+2025/11/03 18:02:53 User: admin  REASONABILITY TEST FAILED!!! -70% Diff. exceeds +/- 50% limit
+                                 Selected item: Blanket    Quantity: 4    ACPW: 3.33    Calc. Net Wt: 13.3
+                                 Curr. Gross Wt: 125    Prev. Gross Wt: 121  Yogesh Prev. Gross: : 121    Actual Net Wt: 4    % Diff: -70 %
+2025/11/03 18:02:53 User: admin  Item: Blanket programmatically deleted
+2025/11/03 18:03:01 User: admin  Item selected> Blanket    ACPW: 3.33 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 18:03:06 User: admin  Quantity (Physical count): 10    Calc. net: 33.3 lbs.
+2025/11/03 18:03:17 User: admin  Cart weighed> Gross: 155 lbs.  Prev. Gross: 121    Actual net: 34 lbs.    % Diff: 2 %
+2025/11/03 18:03:29 User: admin  [Next Cart] button clicked> Cart ID#3834    Cart Gross: 155 lbs.    Cart Net: 36 lbs.    CCT Printed: 970278
+
+2025/11/03 18:04:00 User: admin  Marriott MM  Cart ID kbd#3834    CCT Printed: 970278   From <Plant> To Marriott MM
+
+2025/11/03 18:04:00 User: admin  Cart Packer program continued~~~~~~Customer: Marriott MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/11/03 18:04:58 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/03 18:13:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/03 18:14:08 User: admin  Item selected> Guest Property    ACPW: 5 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 18:14:08 User: admin  Quantity (Physical count): 3    Calc. net: 15 lbs.
+2025/11/03 18:14:17 User: admin  Cart weighed> Gross: 5 lbs.  Tare: 0 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2025/11/03 18:14:17 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 5 lbs.    Cart Net: 5 lbs.    BCT Printed: 970279
+
+2025/11/03 18:14:36 User: admin  Marriott MM  Cart ID#-2    BCT Printed: 970279   From <Plant> To Marriott MM
+
+2025/11/03 18:14:36 User: admin  Cart Packer program continued~~~~~~Customer: Marriott MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/11/03 18:15:56 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/03 18:17:39 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/11/03 18:17:40 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/11/03 18:20:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/03 18:20:22 User: admin  Customer selected> Marriott MM    Default cost center: Rooms    Default linen stage: Circulating
+2025/11/03 18:20:41 User: admin  Cart identified> #3835  Tare: 119 lbs.  Record: CS-1142322
+2025/11/03 18:20:41 User: admin  [Next Item] button programatically clicked
+2025/11/03 18:20:46 User: admin  Item selected> Blanket    ACPW: 4.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 18:20:48 User: admin  Quantity (Physical count): 10    Calc. net: 40.0 lbs.
+2025/11/03 18:20:55 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 119 lbs.    Actual net: 31 lbs.    % Diff: -22 %
+2025/11/03 18:21:01 User: admin  [Next Item ] button clicked> 
+2025/11/03 18:21:08 User: admin  Item selected> Pillow    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 18:21:10 User: admin  Quantity (Physical count): 10    Calc. net: 20.0 lbs.
+2025/11/03 18:21:28 User: admin  Cart weighed> Gross: 170 lbs.  Prev. Gross: 150    Actual net: 20 lbs.    % Diff: 0 %
+2025/11/03 18:21:49 User: admin  [Discard Item ] button clicked> 
+2025/11/03 18:22:10 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/03 18:22:12 User: admin  Quantity (Physical count): 2    Calc. net: 1.5 lbs.
+2025/11/03 18:22:25 User: admin  Cart weighed> Gross: 170 lbs.  Prev. Gross: 170    Actual net: 0    % Diff: 0 %
+2025/11/03 18:22:53 User: admin  [Next Cart] button clicked> Cart ID#3835    Cart Gross: 170 lbs.    Cart Net: 51 lbs.    CCT Printed: 970280
+
+2025/11/03 18:23:10 User: admin  Marriott MM  Cart ID kbd#3835    CCT Printed: 970280   From <Plant> To Marriott MM
+
+2025/11/03 18:23:10 User: admin  Cart Packer program continued~~~~~~Customer: Marriott MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/11/03 18:23:48 User: admin  Cart Packer program closed------------------------------------------------------

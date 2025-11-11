@@ -1,0 +1,38 @@
+
+2020/12/05 19:11:45 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/05 19:11:47 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/05 19:11:56 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669246
+2020/12/05 19:11:57 User: admin  [Next Item] button programatically clicked
+2020/12/05 19:12:00 User: admin  Item selected> Bath sheet    ACPW: 1.63 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/05 19:12:02 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 100 lbs.    Actual net: 50 lbs.    Quantity (Estimated): 31
+2020/12/05 19:12:08 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 150 lbs.    Cart Net: 50 lbs.    CCT Printed: 497203
+
+2020/12/05 19:12:23 User: admin  Conrad Chicago  Cart ID#9999    CCT Printed: 497203   From <Plant> To Conrad Chicago
+
+2020/12/05 19:12:23 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/12/05 19:14:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/05 19:14:53 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/05 19:14:58 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-669247
+2020/12/05 19:14:59 User: admin  [Next Item] button programatically clicked
+2020/12/05 19:15:02 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/05 19:15:05 User: admin  Cart weighed> Gross: 205 lbs.  Tare: 140 lbs.    Actual net: 65 lbs.    Quantity (Estimated): 81
+2020/12/05 19:15:11 User: admin  [Next Cart] button clicked> Cart ID#2323    Cart Gross: 205 lbs.    Cart Net: 65 lbs.    CCT Printed: 497204
+
+2020/12/05 19:15:25 User: admin  Conrad Chicago  Cart ID#2323    CCT Printed: 497204   From <Plant> To Conrad Chicago
+
+2020/12/05 19:15:25 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/12/05 19:21:29 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/05 19:21:31 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/05 19:21:41 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669248
+2020/12/05 19:21:42 User: admin  [Next Item] button programatically clicked
+2020/12/05 19:21:45 User: admin  Item selected> Bath towel    ACPW: 1.56 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/05 19:21:48 User: admin  Cart weighed> Gross: 230 lbs.  Tare: 100 lbs.    Actual net: 130 lbs.    Quantity (Estimated): 83
+2020/12/05 19:21:53 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 230 lbs.    Cart Net: 130 lbs.    CCT Printed: 497205
+
+2020/12/05 19:22:07 User: admin  Conrad Chicago  Cart ID#9999    CCT Printed: 497205   From <Plant> To Conrad Chicago
+
+2020/12/05 19:22:07 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/12/05 19:25:32 User: admin  Cart Packer program closed------------------------------------------------------

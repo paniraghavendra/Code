@@ -1,0 +1,48 @@
+
+2025/09/26 14:34:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/26 14:35:01 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/26 14:35:32 User: admin  Cart identified> #3823  Tare: 122 lbs.  Record: CS-1142305
+2025/09/26 14:35:33 User: admin  [Next Item] button programatically clicked
+2025/09/26 14:35:41 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/26 14:35:47 User: admin  Quantity (Physical count): 10    Calc. net: 5.0 lbs.
+2025/09/26 14:35:54 User: admin  Cart weighed> Gross: 130 lbs. Tare: 122 lbs.    Actual net: 8    % Diff: 60 %
+2025/09/26 14:36:38 User: admin  REASONABILITY TEST FAILED!!! 60% Diff. exceeds +/- 50% limit
+                                 Selected item: Baby blanket    Quantity: 10    ACPW: 0.50    Calc. Net Wt: 5.0
+                                 Curr. Gross Wt: 130  Tare: 122 lbs.    Actual Net Wt: 8    % Diff: 60 %
+2025/09/26 14:36:38 User: admin  Item: Baby blanket programmatically deleted
+Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/26 14:36:44 User: admin  [Next Item] button programatically clicked
+2025/09/26 14:36:50 User: admin  Item selected> Cushion    ACPW: 2.39 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/26 14:36:53 User: admin  Quantity (Physical count): 10    Calc. net: 23.9 lbs.
+2025/09/26 14:36:57 User: admin  Cart weighed> Gross: 145 lbs.  Tare: 122 lbs.    Actual net: 23 lbs.    % Diff: -4 %
+2025/09/26 14:37:45 User: admin  [Next Cart] button clicked> Cart ID#3823    Cart Gross: 145 lbs.    Cart Net: 23 lbs.    CCT Printed: 970263
+
+2025/09/26 14:38:11 User: admin  Chicago Athletic Club  Cart ID kbd#3823    CCT Printed: 970263   From <Plant> To Chicago Athletic Club
+
+2025/09/26 14:38:11 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/09/26 14:38:41 User: admin  Customer selected> Chicago Athletic Club
+2025/09/26 14:38:41 User: admin  Cost center selected> Rooms
+2025/09/26 14:38:40 User: admin  Cart identified> #3824  Tare: 123 lbs.  Record: CS-1142305
+2025/09/26 14:38:41 User: admin  [Next Item] button programatically clicked
+2025/09/26 14:38:50 User: admin  Item selected> Blanket    ACPW: 3.33 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/26 14:38:54 User: admin  Quantity (Physical count): 10    Calc. net: 33.3 lbs.
+2025/09/26 14:38:59 User: admin  Cart weighed> Gross: 123 lbs. Tare: 123 lbs.    Actual net: 0    % Diff: -100 %
+2025/09/26 14:39:18 User: admin  REASONABILITY TEST FAILED!!! -100% Diff. exceeds +/- 50% limit
+                                 Selected item: Blanket    Quantity: 10    ACPW: 3.33    Calc. Net Wt: 33.3
+                                 Curr. Gross Wt: 123  Tare: 123 lbs.    Actual Net Wt: 0    % Diff: -100 %
+2025/09/26 14:39:18 User: admin  Item: Blanket programmatically deleted
+2025/09/26 14:39:23 User: admin  [Next Item] button programatically clicked
+2025/09/26 14:39:44 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/26 14:39:47 User: admin  Quantity (Physical count): 10    Calc. net: 5.0 lbs.
+2025/09/26 14:39:58 User: admin  Cart weighed> Gross: 130 lbs.  Tare: 123 lbs.    Actual net: 7 lbs.    % Diff: 40 %
+2025/09/26 14:40:38 User: admin  [Next Cart] button clicked> Cart ID#3824    Cart Gross: 130 lbs.    Cart Net: 7 lbs.    CCT Printed: 970264
+
+2025/09/26 14:40:47 User: admin  Chicago Athletic Club  Cart ID kbd#3824    CCT Printed: 970264   From <Plant> To Chicago Athletic Club
+
+2025/09/26 14:40:47 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/09/26 14:43:42 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/26 19:37:30 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/09/26 19:48:56 User: admin  Cart Packer program closed------------------------------------------------------

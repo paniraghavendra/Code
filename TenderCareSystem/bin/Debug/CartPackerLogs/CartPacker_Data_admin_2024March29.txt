@@ -1,0 +1,188 @@
+
+2024/03/29 11:18:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/29 11:18:17 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2024/03/29 11:18:34 User: admin  Cart identified> #9996  Tare: 100 lbs.  Record: CS-968391
+2024/03/29 11:18:34 User: admin  [Next Item] button programatically clicked
+2024/03/29 11:18:53 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 11:18:53 User: admin  Quantity (Physical count): 5    Calc. net: 8.8 lbs.
+2024/03/29 11:18:55 User: admin  Cart weighed> Gross: 150 lbs. Tare: 100 lbs.    Actual net: 50    % Diff: 468 %
+2024/03/29 11:19:02 User: admin  REASONABILITY TEST FAILED!!! 468% Diff. exceeds +/- 50% limit
+                                 Selected item: Bath sheet    Quantity: 5    ACPW: 1.75    Calc. Net Wt: 8.8
+                                 Curr. Gross Wt: 150  Tare: 100 lbs.    Actual Net Wt: 50    % Diff: 468 %
+2024/03/29 11:19:02 User: admin  Item: Bath sheet programmatically deleted
+2024/03/29 11:19:12 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 11:19:12 User: admin  Quantity (Physical count): 5    Calc. net: 8.8 lbs.
+2024/03/29 11:19:14 User: admin  Cart weighed> Gross: 105 lbs. Tare: 100 lbs.    Actual net: 105 lbs.    % Diff: -43 %
+2024/03/29 11:19:35 User: admin  Item Deleted: Bath sheet
+2024/03/29 11:19:44 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 11:19:44 User: admin  Quantity (Physical count): 10    Calc. net: 17.5 lbs.
+2024/03/29 11:19:46 User: admin  Cart weighed> Gross: 120 lbs. Tare: 100 lbs.    Actual net: 120 lbs.    % Diff: 14 %
+2024/03/29 11:24:27 User: admin  Item Deleted: Bath sheet
+2024/03/29 11:35:17 User: admin  Item selected> Hotel Property    ACPW: 150 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 11:35:17 User: admin  Quantity (Physical count): 5    Calc. net: 750 lbs.
+2024/03/29 11:19:46 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 150 lbs.    % Diff: 0 %
+2024/03/29 11:36:30 User: admin  Item Deleted: Hotel Property
+2024/03/29 11:36:39 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 11:37:03 User: admin  Quantity (Physical count): 15    Calc. net: 26.2 lbs.
+2024/03/29 11:37:22 User: admin  Cart weighed> Gross: 120 lbs. Tare: 100 lbs.    Actual net: 120 lbs.    % Diff: -24 %
+2024/03/29 11:38:41 User: admin  Item Deleted: Bath sheet
+2024/03/29 11:38:50 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 11:38:56 User: admin  Quantity (Physical count): 8    Calc. net: 14.0 lbs.
+2024/03/29 11:39:00 User: admin  Cart weighed> Gross: 110 lbs. Tare: 100 lbs.    Actual net: 110 lbs.    % Diff: -29 %
+2024/03/29 11:55:16 User: admin  Item Deleted: Bath sheet
+2024/03/29 11:55:25 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 11:55:27 User: admin  Quantity (Physical count): 50    Calc. net: 87.5 lbs.
+2024/03/29 11:55:31 User: admin  Cart weighed> Gross: 160 lbs.  Tare: 100 lbs.    Actual net: 60 lbs.    % Diff: -31 %
+2024/03/29 11:55:56 User: admin  [Discard Item ] button clicked> 
+2024/03/29 11:56:10 User: admin  Item selected> Hotel Property    ACPW: 200 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 11:56:12 User: admin  Quantity (Physical count): 5    Calc. net: 1000 lbs.
+2024/03/29 11:55:31 User: admin  Cart weighed> Gross: 200 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/03/29 11:58:12 User: admin  Item Deleted: Hotel Property
+2024/03/29 11:56:10 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 11:56:12 User: admin  Quantity (Physical count): 50    Calc. net: 87.5 lbs.
+2024/03/29 11:55:31 User: admin  Cart weighed> Gross: 160 lbs. Tare: 100 lbs.    Actual net: 60 lbs.    % Diff: -31 %
+2024/03/29 12:00:51 User: admin  Item Deleted: Bath sheet
+2024/03/29 12:01:47 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:01:50 User: admin  Quantity (Physical count): 10    Calc. net: 17.5 lbs.
+2024/03/29 12:01:54 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 100 lbs.    Actual net: 20 lbs.    % Diff: 14 %
+2024/03/29 12:02:10 User: admin  [Discard Item ] button clicked> 
+2024/03/29 12:02:19 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:02:21 User: admin  Quantity (Physical count): 20    Calc. net: 35.0 lbs.
+2024/03/29 12:02:25 User: admin  Cart weighed> Gross: 150 lbs.    Actual net: 50 lbs.    % Diff: 43 %
+2024/03/29 12:02:58 User: admin  Item Deleted: Bath sheet
+2024/03/29 12:02:19 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:02:21 User: admin  Quantity (Physical count): 10    Calc. net: 17.5 lbs.
+2024/03/29 12:02:25 User: admin  Cart weighed> Gross: 120 lbs. Tare: 100 lbs.    Actual net: 20 lbs.    % Diff: 14 %
+2024/03/29 12:03:00 User: admin  Item Deleted: Bath sheet
+2024/03/29 12:03:10 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:03:12 User: admin  Quantity (Physical count): 50    Calc. net: 87.5 lbs.
+2024/03/29 12:03:16 User: admin  Cart weighed> Gross: 160 lbs.  Tare: 100 lbs.    Actual net: 60 lbs.    % Diff: -31 %
+2024/03/29 12:03:54 User: admin  [Discard Item ] button clicked> 
+2024/03/29 12:04:07 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:04:13 User: admin  Quantity (Physical count): 180    Calc. net: 315.0 lbs.
+2024/03/29 12:03:16 User: admin  Cart weighed> Gross: 160 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/03/29 12:07:55 User: admin  Item Deleted: Bath sheet
+2024/03/29 12:04:07 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:04:13 User: admin  Quantity (Physical count): 50    Calc. net: 87.5 lbs.
+2024/03/29 12:03:16 User: admin  Cart weighed> Gross: 160 lbs. Tare: 100 lbs.    Actual net: 60 lbs.    % Diff: -31 %
+2024/03/29 12:07:56 User: admin  Item Deleted: Bath sheet
+2024/03/29 12:08:05 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:08:15 User: admin  Quantity (Physical count): 12    Calc. net: 21.0 lbs.
+2024/03/29 12:08:23 User: admin  Cart weighed> Gross: 150 lbs. Tare: 100 lbs.    Actual net: 50    % Diff: 138 %
+2024/03/29 12:08:33 User: admin  REASONABILITY TEST FAILED!!! 138% Diff. exceeds +/- 50% limit
+                                 Selected item: Bath sheet    Quantity: 12    ACPW: 1.75    Calc. Net Wt: 21.0
+                                 Curr. Gross Wt: 150  Tare: 100 lbs.    Actual Net Wt: 50    % Diff: 138 %
+2024/03/29 12:08:33 User: admin  Item: Bath sheet programmatically deleted
+2024/03/29 12:08:43 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:08:45 User: admin  Quantity (Physical count): 20    Calc. net: 35.0 lbs.
+2024/03/29 12:08:55 User: admin  Cart weighed> Gross: 130 lbs.  Tare: 100 lbs.    Actual net: 30 lbs.    % Diff: -14 %
+2024/03/29 12:09:10 User: admin  [Discard Item ] button clicked> 
+2024/03/29 12:09:23 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:11:49 User: admin  Quantity (Physical count): 10    Calc. net: 17.5 lbs.
+2024/03/29 12:08:55 User: admin  Cart weighed> Gross: 130 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/03/29 12:11:56 User: admin  Item Deleted: Bath sheet
+2024/03/29 12:09:23 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:11:49 User: admin  Quantity (Physical count): 10    Calc. net: 17.5 lbs.
+2024/03/29 12:08:55 User: admin  Cart weighed> Gross: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/03/29 12:11:56 User: admin  Item Deleted: Bath sheet
+2024/03/29 12:09:23 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 12:11:49 User: admin  Quantity (Physical count): 20    Calc. net: 35.0 lbs.
+2024/03/29 12:08:55 User: admin  Cart weighed> Gross: 130 lbs. Tare: 100 lbs.    Actual net: 30 lbs.    % Diff: -14 %
+2024/03/29 12:11:57 User: admin  Item Deleted: Bath sheet
+
+2024/03/29 12:11:58 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/03/29 12:12:01 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/29 12:12:02 User: admin  Customer selected> Hyatt West Loop    Default cost center: Rooms    Default linen stage: Circulating
+2024/03/29 12:12:12 User: admin  Cart identified> #9995  Tare: 100 lbs.  Record: CS-968391
+2024/03/29 12:16:10 User: admin  [Next Item] button programatically clicked
+
+2024/03/29 14:20:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/29 14:21:03 User: admin  Customer selected> Graduate Evanston    Default cost center: Rooms    Default linen stage: Circulating
+2024/03/29 14:21:11 User: admin  Cart identified> #9996  Tare: 100 lbs.  Record: CS-968391
+2024/03/29 14:21:12 User: admin  [Next Item] button programatically clicked
+
+2024/03/29 14:24:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/29 14:24:21 User: admin  Customer selected> Hampton Inn && Suites / Homewood Suites    Default cost center: Rooms    Default linen stage: Circulating
+2024/03/29 14:24:30 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-968391
+2024/03/29 14:24:30 User: admin  [Next Item] button programatically clicked
+
+2024/03/29 20:34:35 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/29 20:34:37 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2024/03/29 20:34:49 User: admin  Cart identified> #9995  Tare: 100 lbs.  Record: CS-968391
+2024/03/29 20:34:51 User: admin  [Next Item] button programatically clicked
+2024/03/29 20:35:09 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 20:35:31 User: admin  Quantity (Physical count): 20    Calc. net: 14.0 lbs.
+2024/03/29 20:35:56 User: admin  Cart weighed> Gross: 130 lbs. Tare: 100 lbs.    Actual net: 30    % Diff: 114 %
+2024/03/29 20:36:09 User: admin  REASONABILITY TEST FAILED!!! 114% Diff. exceeds +/- 50% limit
+                                 Selected item: Bath mat    Quantity: 20    ACPW: 0.70    Calc. Net Wt: 14.0
+                                 Curr. Gross Wt: 130  Tare: 100 lbs.    Actual Net Wt: 30    % Diff: 114 %
+2024/03/29 20:36:09 User: admin  Item: Bath mat programmatically deleted
+2024/03/29 20:36:20 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 20:36:25 User: admin  Quantity (Physical count): 20    Calc. net: 14.0 lbs.
+2024/03/29 20:36:32 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 100 lbs.    Actual net: 20 lbs.    % Diff: 43 %
+2024/03/29 20:36:51 User: admin  [Discard Item ] button clicked> 
+2024/03/29 20:37:01 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 20:40:04 User: admin  Quantity (Physical count): 10    Calc. net: 7.0 lbs.
+2024/03/29 20:40:24 User: admin  Cart weighed> Gross: 140 lbs.  Prev. Gross: 120    Actual net: 20    % Diff: 186 %
+2024/03/29 20:40:39 User: admin  REASONABILITY TEST FAILED!!! 186% Diff. exceeds +/- 50% limit
+                                 Selected item: Bath mat    Quantity: 10    ACPW: 0.70    Calc. Net Wt: 7.0
+                                 Curr. Gross Wt: 140    Prev. Gross Wt: 120  Yogesh Prev. Gross: : 120    Actual Net Wt: 20    % Diff: 186 %
+2024/03/29 20:40:39 User: admin  Item: Bath mat programmatically deleted
+2024/03/29 20:41:01 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 20:41:06 User: admin  Quantity (Physical count): 2    Calc. net: 1.4 lbs.
+2024/03/29 20:41:13 User: admin  Cart weighed> Gross: 125 lbs.  Prev. Gross: 120    Actual net: 5 lbs.    % Diff: 257 %
+2024/03/29 20:42:36 User: admin  [Next Cart] button clicked> Cart ID#9995    Cart Gross: 125 lbs.    Cart Net: 25 lbs.    CCT Printed: 796349
+
+2024/03/29 20:43:01 User: admin  Hyatt MM  Cart ID kbd#9995    CCT Printed: 796349   From <Plant> To Hyatt MM
+
+2024/03/29 20:43:01 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/03/29 20:46:00 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/03/29 20:46:03 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/29 20:46:05 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2024/03/29 20:46:22 User: admin  Cart identified> #9995  Tare: 100 lbs.  Record: CS-968392
+2024/03/29 20:46:23 User: admin  [Next Item] button programatically clicked
+2024/03/29 20:46:41 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 20:46:44 User: admin  Quantity (Physical count): 5    Calc. net: 4.0 lbs.
+2024/03/29 20:46:53 User: admin  Cart weighed> Gross: 105 lbs.  Tare: 100 lbs.    Actual net: 5 lbs.    % Diff: 25 %
+2024/03/29 20:47:12 User: admin  [Discard Item ] button clicked> 
+
+2024/03/29 23:20:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/29 23:20:28 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2024/03/29 23:20:39 User: admin  Cart identified> #9996  Tare: 100 lbs.  Record: CS-968392
+2024/03/29 23:20:39 User: admin  [Next Item] button programatically clicked
+2024/03/29 23:20:54 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 23:20:59 User: admin  Quantity (Physical count): 10    Calc. net: 7.0 lbs.
+2024/03/29 23:22:02 User: admin  Cart weighed> Gross: 110 lbs.  Tare: 100 lbs.    Actual net: 10 lbs.    % Diff: 43 %
+2024/03/29 23:22:34 User: admin  [Discard Item ] button clicked> 
+2024/03/29 23:22:50 User: admin  Item selected> Bath towel    ACPW: 1.21 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 23:23:12 User: admin  Quantity (Physical count): 5    Calc. net: 6.1 lbs.
+2024/03/29 23:23:41 User: admin  Cart weighed> Gross: 115 lbs.  Prev. Gross: 110    Actual net: 5 lbs.    % Diff: -17 %
+2024/03/29 23:24:12 User: admin  [Next Cart] button clicked> Cart ID#9996    Cart Gross: 115 lbs.    Cart Net: 15 lbs.    CCT Printed: 796350
+
+2024/03/29 23:24:38 User: admin  Hyatt MM  Cart ID kbd#9996    CCT Printed: 796350   From <Plant> To Hyatt MM
+
+2024/03/29 23:24:38 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/03/29 23:33:57 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/29 23:33:58 User: admin  Customer selected> Langham Events    Default cost center: F&&B    Default linen stage: Circulating
+2024/03/29 23:34:09 User: admin  Cart identified> #9995  Tare: 100 lbs.  Record: CS-968393
+2024/03/29 23:34:09 User: admin  [Next Item] button programatically clicked
+2024/03/29 23:58:16 User: admin  Item selected> Discard    ACPW: 4.23 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 23:58:16 User: admin  Quantity (Physical count): 10    Calc. net: 42.3 lbs.
+2024/03/29 23:58:19 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 100 lbs.    Actual net: 50 lbs.    % Diff: 18 %
+2024/03/29 23:58:29 User: admin  [Discard Item ] button clicked> 
+2024/03/29 23:58:40 User: admin  Item selected> Discard    ACPW: 4.23 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 23:58:40 User: admin  Quantity (Physical count): 20    Calc. net: 84.6 lbs.
+2024/03/29 23:58:58 User: admin  Cart weighed> Gross: 240 lbs.    Actual net: 140 lbs.    % Diff: 66 %
+2024/03/29 23:59:25 User: admin  Item Deleted: Discard
+2024/03/29 23:58:40 User: admin  Item selected> Discard    ACPW: 4.23 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 23:58:40 User: admin  Quantity (Physical count): 10    Calc. net: 42.3 lbs.
+2024/03/29 23:58:58 User: admin  Cart weighed> Gross: 150 lbs. Tare: 100 lbs.    Actual net: 50 lbs.    % Diff: 18 %
+2024/03/29 23:59:26 User: admin  Item Deleted: Discard
+2024/03/29 23:59:38 User: admin  Item selected> Discard    ACPW: 4.23 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/29 23:59:38 User: admin  Quantity (Physical count): 10    Calc. net: 42.3 lbs.
+2024/03/29 23:59:40 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 100 lbs.    Actual net: 50 lbs.    % Diff: 18 %
+2024/03/29 23:59:47 User: admin  [Discard Item ] button clicked> 

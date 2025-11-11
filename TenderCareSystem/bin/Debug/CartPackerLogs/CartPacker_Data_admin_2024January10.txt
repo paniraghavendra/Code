@@ -1,0 +1,28 @@
+
+2024/01/10 08:11:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/10 08:11:06 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/10 08:11:17 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-951977
+2024/01/10 08:12:25 User: admin  [Next Item] button programatically clicked
+Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/10 08:34:46 User: admin  Cart identified> #2387  Tare: 143 lbs.  Record: CS-951977
+2024/01/10 08:34:49 User: admin  [Next Item] button programatically clicked
+
+2024/01/10 08:41:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/10 08:41:30 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/10 08:41:42 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-951977
+2024/01/10 08:41:47 User: admin  [Next Item] button programatically clicked
+Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/10 08:44:24 User: admin  Cart identified> #2343  Tare: 149 lbs.  Record: CS-951977
+2024/01/10 08:44:24 User: admin  [Next Item] button programatically clicked
+
+2024/01/10 08:44:57 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/10 11:32:00 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/01/10 12:00:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/01/10 12:31:21 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/10 22:57:33 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/01/10 22:57:36 User: admin  Cart Packer program closed------------------------------------------------------

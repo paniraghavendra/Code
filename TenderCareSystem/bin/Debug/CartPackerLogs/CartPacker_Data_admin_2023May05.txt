@@ -1,0 +1,15 @@
+
+2023/05/05 08:05:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/05/05 08:06:04 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/05 18:46:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/05 18:46:22 User: admin  Customer selected> Langham    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/05 18:46:33 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-848384
+2023/05/05 18:46:34 User: admin  [Next Item] button programatically clicked
+2023/05/05 18:46:36 User: admin  Item selected> Bath mat    ACPW: 0.94 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/05/05 18:46:38 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 146 lbs.    Actual net: 4 lbs.    Quantity (Estimated): 4
+
+2023/05/05 20:15:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/05/05 20:16:24 User: admin  Cart Packer program closed------------------------------------------------------

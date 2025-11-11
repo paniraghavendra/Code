@@ -1,0 +1,14 @@
+
+2023/12/26 21:14:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/12/26 21:14:46 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/26 21:14:50 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/26 21:14:53 User: admin  Customer selected> Langham Events    Default cost center: F&&B    Default linen stage: Circulating
+2023/12/26 21:15:18 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-946368
+2023/12/26 21:15:20 User: admin  [Next Item] button programatically clicked
+Customer selected> Langham Events    Default cost center: F&&B    Default linen stage: Circulating
+2023/12/26 21:20:06 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-946368
+2023/12/26 21:20:08 User: admin  [Next Item] button programatically clicked
+
+2023/12/26 21:20:27 User: admin  Cart Packer program closed------------------------------------------------------

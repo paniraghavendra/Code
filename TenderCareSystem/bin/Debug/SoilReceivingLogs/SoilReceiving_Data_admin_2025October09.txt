@@ -1,0 +1,22 @@
+
+2025/10/09 15:04:04 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/10/09 15:08:42 User: admin  Customer selected> 21C Museum Hotel
+2025/10/09 15:08:42 User: admin  Cost center selected> Rooms
+2025/10/09 15:08:42 User: admin  Cart identified> #3832    Tare: 121 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237666
+     Pick-up date: 10/09/2025
+     Weightmaster: admin
+     Driver: Rolando Jiminez
+     Truck: 20
+2025/10/09 15:08:42 User: admin  [Next Item ] button clicked>
+2025/10/09 15:08:42 User: admin  Customer selected> 21C Museum Hotel
+2025/10/09 15:08:42 User: admin  Cost center selected> Rooms
+2025/10/09 15:08:42 User: admin  Cart identified> #3822    Tare: 120 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237666
+     Pick-up date: 10/09/2025
+     Weightmaster: admin
+     Driver: Rolando Jiminez
+     Truck: 20
+2025/10/09 15:11:44 User: admin  [Next Item ] button clicked>

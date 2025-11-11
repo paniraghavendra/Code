@@ -1,0 +1,63 @@
+01/04/2024 04:30:18  User : admin  User Login
+01/04/2024 04:30:24  User : admin  Hanger Bar\Hanger Bar
+01/04/2024 04:31:13  User : admin  Hanger Bar\Hanger Bar
+01/04/2024 04:32:07  User : admin  Hanger Bar\Hanger Bar
+01/04/2024 04:35:18  User : admin  LogOut
+01/04/2024 12:07:04  User : admin  User Login
+01/04/2024 12:07:09  User : admin  Production\Cart Packer
+01/04/2024 12:11:48  User : admin  User Login
+01/04/2024 12:11:54  User : admin  Production\Cart Packer
+01/04/2024 12:14:42  User : admin  User Login
+01/04/2024 12:14:47  User : admin  Production\Cart Packer
+01/04/2024 12:16:39  User : admin  User Login
+01/04/2024 12:16:42  User : admin  Production\Cart Packer
+01/04/2024 12:19:00  User : admin  Production\Cart Packer
+01/04/2024 12:22:39  User : admin  LogOut
+01/04/2024 12:23:09  User : admin  LogOut
+01/04/2024 12:23:39  User : admin  LogOut
+01/04/2024 12:24:09  User : admin  LogOut
+01/04/2024 12:24:39  User : admin  LogOut
+01/04/2024 12:25:09  User : admin  LogOut
+01/04/2024 12:25:39  User : admin  LogOut
+01/04/2024 12:26:09  User : admin  LogOut
+01/04/2024 12:26:39  User : admin  LogOut
+01/04/2024 12:27:09  User : admin  LogOut
+01/04/2024 12:27:39  User : admin  LogOut
+01/04/2024 12:28:09  User : admin  LogOut
+01/04/2024 12:28:39  User : admin  LogOut
+01/04/2024 12:29:09  User : admin  LogOut
+01/04/2024 12:29:39  User : admin  LogOut
+01/04/2024 12:30:09  User : admin  LogOut
+01/04/2024 12:30:39  User : admin  LogOut
+01/04/2024 12:31:09  User : admin  LogOut
+01/04/2024 12:31:39  User : admin  LogOut
+01/04/2024 12:32:09  User : admin  LogOut
+01/04/2024 12:32:39  User : admin  LogOut
+01/04/2024 12:33:09  User : admin  LogOut
+01/04/2024 12:33:39  User : admin  LogOut
+01/04/2024 12:34:09  User : admin  LogOut
+01/04/2024 14:42:34  User : admin  User Login
+01/04/2024 14:42:40  User : admin  Production\Cart Packer
+01/04/2024 14:57:43  User : admin  User Login
+01/04/2024 14:57:50  User : admin  Production\Clean Shipping
+01/04/2024 14:59:20  User : admin  Production\Delivery Manifests
+01/04/2024 15:02:43  User : admin  LogOut
+01/04/2024 16:33:30  User : admin  User Login
+01/04/2024 16:33:40  User : admin  Production\Cart Packer
+01/04/2024 16:34:30  User : admin  Production\Cart Packer
+01/04/2024 16:59:13  User : admin  LogOut
+01/04/2024 17:00:02  User : admin  User Login
+01/04/2024 17:00:09  User : admin  Production\Cart Packer
+01/04/2024 17:04:32  User : admin  LogOut
+01/04/2024 17:44:37  User : admin  User Login
+01/04/2024 17:44:45  User : admin  Production\Reports\Production by Linen Item Category
+01/04/2024 17:45:53  User : admin  Production\Reports\Production by Linen Item Category
+01/04/2024 17:49:07  User : admin  LogOut
+01/04/2024 17:56:33  User : admin  User Login
+01/04/2024 17:56:39  User : admin  Production\Cart Packer
+01/04/2024 17:58:18  User : admin  Production\Clean Shipping
+01/04/2024 17:58:54  User : admin  Production\Delivery Manifests
+01/04/2024 18:00:09  User : admin  User Login
+01/04/2024 18:00:17  User : admin  Production\Soil Receiving\Carts
+01/04/2024 18:02:44  User : admin  User Login
+01/04/2024 18:02:52  User : admin  Production\Soil Receiving\Carts

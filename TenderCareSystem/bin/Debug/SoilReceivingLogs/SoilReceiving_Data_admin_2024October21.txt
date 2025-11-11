@@ -1,0 +1,12 @@
+
+2024/10/21 16:18:38 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/10/21 16:19:16 User: admin  Customer selected> Test Customer 1
+2024/10/21 16:19:16 User: admin  Cost center selected> Rooms
+2024/10/21 16:19:16 User: admin  Cart identified> #9992    Tare: 140 lbs.    Total Hanger Weight: 
+
+     Record: PU - 223521
+     Pick-up date: 10/21/2024
+     Weightmaster: admin
+     Driver: Albertina Gonzalez
+     Truck: 10
+2024/10/21 16:19:16 User: admin  [Next Item ] button clicked>

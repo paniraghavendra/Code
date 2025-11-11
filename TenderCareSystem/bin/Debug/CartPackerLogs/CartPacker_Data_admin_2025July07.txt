@@ -1,0 +1,91 @@
+
+2025/07/07 14:04:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/07 14:12:42 User: admin  Linen type selected> &Circulating
+2025/07/07 14:12:46 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/07 14:13:02 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-1142272
+2025/07/07 14:13:03 User: admin  [Next Item] button programatically clicked
+2025/07/07 14:14:01 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Quantity    Linen stage: Inventory
+2025/07/07 14:14:01 User: admin  Quantity (Physical count): 1    Calc. net: 0.9 lbs.
+2025/07/07 14:14:54 User: admin  Cart weighed> Gross: 145 lbs.  Tare: 143 lbs.    Actual net: 2 lbs.    % Diff: 122 %
+2025/07/07 14:15:14 User: admin  [Discard Item ] button clicked> 
+2025/07/07 14:16:14 User: admin  Item selected> Hotel Property    ACPW: 150 lbs.    Bill by: Quantity    Linen stage: Inventory
+2025/07/07 14:16:14 User: admin  Quantity (Physical count): 1    Calc. net: 150 lbs.
+2025/07/07 14:16:31 User: admin  Cart weighed> Gross: 155 lbs.  Prev. Gross: 145    Actual net: 5    % Diff: -97 %
+2025/07/07 14:16:51 User: admin  REASONABILITY TEST FAILED!!! -97% Diff. exceeds +/- 50% limit
+                                 Selected item: Hotel Property    Quantity: 1    ACPW: 150    Calc. Net Wt: 150
+                                 Curr. Gross Wt: 155    Prev. Gross Wt: 150  Yogesh Prev. Gross: : 145    Actual Net Wt: 5    % Diff: -97 %
+2025/07/07 14:16:51 User: admin  Item: Hotel Property programmatically deleted
+2025/07/07 14:16:14 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Quantity    Linen stage: Inventory
+2025/07/07 14:20:08 User: admin  Quantity (Physical count): 1    Calc. net: 0.9 lbs.
+2025/07/07 14:20:24 User: admin  Cart weighed> Gross: 145 lbs. Tare: 143 lbs.    Actual net: 150 lbs.    % Diff: 122 %
+2025/07/07 14:20:31 User: admin  Item Deleted: Bath mat
+2025/07/07 14:20:48 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Quantity    Linen stage: Inventory
+2025/07/07 14:20:48 User: admin  Quantity (Physical count): 2    Calc. net: 1.8 lbs.
+2025/07/07 14:20:50 User: admin  Cart weighed> Gross: 160 lbs. Tare: 143 lbs.    Actual net: 10 lbs.    % Diff: 456 %
+2025/07/07 14:21:36 User: admin  Item Deleted: Bath mat
+
+2025/07/07 14:21:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/07/07 14:51:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/07 14:51:57 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/07/07 16:58:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/07 17:04:59 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/07 17:06:34 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-1142272
+2025/07/07 17:06:35 User: admin  [Next Item] button programatically clicked
+2025/07/07 17:06:41 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/07/07 17:06:45 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 143 lbs.    Actual net: 7 lbs.    Quantity (Estimated): 8
+2025/07/07 17:07:05 User: admin  [Next Item ] button clicked> 
+2025/07/07 17:07:16 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/07 17:07:23 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/07/07 17:07:38 User: admin  Cart weighed> Gross: 180 lbs.  Prev. Gross: 150    Actual net: 30 lbs.    % Diff: 0 %
+2025/07/07 17:07:56 User: admin  [Discard Item ] button clicked> 
+2025/07/07 17:08:08 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/07 17:08:08 User: admin  Quantity (Physical count): 1    Calc. net: 0.9 lbs.
+2025/07/07 17:08:25 User: admin  Cart weighed> Gross: 220 lbs.  Prev. Gross: 180    Actual net: 40 lbs.    % Diff: 4344 %
+2025/07/07 17:08:47 User: admin  [Next Cart] button clicked> Cart ID#2377    Cart Gross: 220 lbs.    Cart Net: 77 lbs.    CCT Printed: 970230
+
+2025/07/07 17:09:50 User: admin  21C Museum Hotel  Cart ID kbd#2377    CCT Printed: 970230   From <Plant> To 21C Museum Hotel
+
+2025/07/07 17:09:50 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/07/07 17:14:23 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/07/07 19:07:30 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/07 19:07:44 User: admin  Linen type selected> Reclaimed
+2025/07/07 19:07:46 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/07 19:08:10 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-1142273
+2025/07/07 19:08:10 User: admin  [Next Item] button programatically clicked
+2025/07/07 19:09:01 User: admin  Item selected> Discard    ACPW: 0.10 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/07/07 19:09:01 User: admin  Quantity (Physical count): 2    Calc. net: 0.2 lbs.
+2025/07/07 19:09:09 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 945 %
+2025/07/07 19:09:26 User: admin  [Discard Item ] button clicked> 
+2025/07/07 19:09:42 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/07/07 19:09:42 User: admin  Quantity (Physical count): 2    Calc. net: 8 lbs.
+2025/07/07 19:09:09 User: admin  Cart weighed> Gross: 4 lbs.  Prev. Gross: 2    Actual net: 0    % Diff: 0 %
+2025/07/07 19:09:53 User: admin  [Next Item ] button clicked> 
+2025/07/07 19:09:56 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/07/07 19:10:08 User: admin  Cart weighed> Gross: 30 lbs.    Actual net: 26 lbs.    Quantity (Estimated): 29
+2025/07/07 19:11:06 User: admin  Item Deleted: Bath mat
+2025/07/07 19:09:56 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/07/07 19:11:18 User: admin  Cart weighed> Gross: 5 lbs.    Actual net: 5 lbs.    Quantity (Estimated): 
+2025/07/07 19:11:53 User: admin  Item Deleted: Hotel Property
+2025/07/07 19:12:05 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/07/07 19:12:08 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/07/07 19:12:21 User: admin  Cart weighed> Gross: 40 lbs.    Actual net: 40 lbs.    % Diff: 33 %
+2025/07/07 19:57:49 User: admin  Item Deleted: Bathrobe
+2025/07/07 19:12:05 User: admin  Item selected> Discard    ACPW: 0.10 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/07/07 19:12:08 User: admin  Quantity (Physical count): 2    Calc. net: 0.2 lbs.
+2025/07/07 19:12:21 User: admin  Cart weighed> Gross: 2 lbs. Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 945 %
+2025/07/07 19:57:51 User: admin  Item Deleted: Discard
+
+2025/07/07 19:57:53 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/07/07 20:25:02 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/07 20:25:10 User: admin  Linen type selected> Reclaimed
+2025/07/07 20:25:11 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/07 20:25:29 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-1142273
+2025/07/07 20:25:30 User: admin  [Next Item] button programatically clicked
+
+2025/07/07 20:51:42 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,36 @@
+04/28/2023 08:59:05  User : admin  User Login
+04/28/2023 09:00:15  User : admin  Email by Contacts\Email by Contacts
+04/28/2023 09:00:26  User : admin  Customers\Editor
+04/28/2023 13:52:08  User : admin  User Login
+04/28/2023 13:52:11  User : admin  Production\Clean Shipping
+04/28/2023 13:53:53  User : admin  Production\Cart Packer
+04/28/2023 18:28:34  User : admin  User Login
+04/28/2023 18:28:36  User : admin  Production\Cart Packer
+04/28/2023 18:40:47  User : admin  Carts\Editor
+04/28/2023 19:46:05  User : admin  User Login
+04/28/2023 19:46:09  User : admin  Production\Cart Packer
+04/28/2023 19:58:57  User : admin  Carts\Editor
+04/28/2023 20:31:52  User : admin  Production\Cart Packer
+04/28/2023 20:32:50  User : admin  Carts\Editor
+04/28/2023 20:35:54  User : admin  Production\Cart Packer
+04/28/2023 20:38:02  User : admin  Production\Clean Shipping
+04/28/2023 20:39:45  User : admin  Production\Clean Shipping
+04/28/2023 20:40:10  User : admin  Production\Clean Shipping
+04/28/2023 20:40:23  User : admin  Production\Cart Packer
+04/28/2023 20:40:59  User : admin  Production\Delivery Manifests
+04/28/2023 20:41:28  User : admin  Production\Clean Shipping
+04/28/2023 20:44:07  User : admin  Production\Delivery Manifests
+04/28/2023 20:46:41  User : admin  Production\Cart Packer
+04/28/2023 21:52:51  User : admin  Production\Cart Packer
+04/28/2023 21:53:14  User : admin  Production\Clean Shipping
+04/28/2023 23:04:01  User : admin  User Login
+04/28/2023 23:05:48  User : admin  Production\Clean Shipping
+04/28/2023 23:06:15  User : admin  Production\Clean Shipping
+04/28/2023 23:06:19  User : admin  Production\Cart Packer
+04/28/2023 23:08:17  User : admin  Production\Clean Shipping
+04/28/2023 23:12:37  User : admin  Production\Cart Packer
+04/28/2023 23:12:40  User : admin  Production\Clean Shipping
+04/28/2023 23:19:46  User : admin  Production\Clean Shipping
+04/28/2023 23:48:19  User : admin  User Login
+04/28/2023 23:48:22  User : admin  Production\Delivery Manifests
+04/28/2023 23:54:55  User : admin  System\Settings

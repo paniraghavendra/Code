@@ -1,0 +1,74 @@
+
+2020/12/19 12:11:01 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/19 12:11:04 User: admin  Customer selected> Heart-O-Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/19 12:11:37 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669250
+2020/12/19 12:11:39 User: admin  [Next Item] button programatically clicked
+2020/12/19 12:12:01 User: admin   Cart #9999 cancelled
+2020/12/19 12:11:54 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/19 12:12:05 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2020/12/19 12:12:05 User: admin  Item Deleted: Bath mat
+2020/12/19 12:12:07 User: admin   Cart #9999 cancelled
+
+2020/12/19 12:12:31 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/19 12:12:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/19 12:17:18 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/19 12:17:30 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/19 12:17:31 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/19 12:18:29 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-669250
+2020/12/19 12:18:30 User: admin  [Next Item] button programatically clicked
+2020/12/19 12:19:10 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/19 12:19:13 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2020/12/19 12:19:13 User: admin  Item Deleted: Bath sheet
+2020/12/19 12:19:15 User: admin   Cart #9998 cancelled
+Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/19 12:19:36 User: admin  [Next Item] button programatically clicked
+
+2020/12/19 13:12:15 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/19 13:12:22 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/19 13:13:22 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/19 13:13:23 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/19 13:13:45 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669250
+2020/12/19 13:13:46 User: admin  [Next Item] button programatically clicked
+2020/12/19 13:14:01 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/19 13:14:04 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 100 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 27
+2020/12/19 13:14:10 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 120 lbs.    Cart Net: 20 lbs.    CCT Printed: 497207
+
+2020/12/19 13:14:28 User: admin  Chicago Athletic Club  Cart ID#9999    CCT Printed: 497207   From <Plant> To Chicago Athletic Club
+
+2020/12/19 13:14:28 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/12/19 13:24:19 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/19 13:24:39 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/19 13:26:36 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/19 13:26:49 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/19 13:26:51 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/19 13:27:01 User: admin  Cart identified> #3063  Tare: 122 lbs.  Record: CS-669251
+2020/12/19 13:27:01 User: admin  [Next Item] button programatically clicked
+2020/12/19 13:27:18 User: admin  Item selected> Bath mat    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/19 13:27:20 User: admin  Cart weighed> Gross: 152 lbs.  Tare: 122 lbs.    Actual net: 30 lbs.    Quantity (Estimated): 30
+2020/12/19 13:27:27 User: admin  [Next Cart] button clicked> Cart ID#3063    Cart Gross: 152 lbs.    Cart Net: 30 lbs.    CCT Printed: 497208
+
+2020/12/19 13:27:42 User: admin  Hotel Lincoln  Cart ID#3063    CCT Printed: 497208   From <Plant> To Hotel Lincoln
+
+2020/12/19 13:27:42 User: admin  Cart Packer program continued~~~~~~Customer: Hotel Lincoln~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2020/12/19 13:28:29 User: admin  Customer selected> Hotel Lincoln
+2020/12/19 13:28:29 User: admin  Cost center selected> Rooms
+2020/12/19 13:28:29 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669251
+2020/12/19 13:28:29 User: admin  [Next Item] button programatically clicked
+2020/12/19 13:28:32 User: admin  Item selected> Bath mat    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/12/19 13:28:35 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 100 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 20
+2020/12/19 13:28:41 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 120 lbs.    Cart Net: 20 lbs.    CCT Printed: 497209
+
+2020/12/19 13:28:57 User: admin  Hotel Lincoln  Cart ID#9999    CCT Printed: 497209   From <Plant> To Hotel Lincoln
+
+2020/12/19 13:28:57 User: admin  Cart Packer program continued~~~~~~Customer: Hotel Lincoln~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/12/19 13:32:19 User: admin  Cart Packer program closed------------------------------------------------------

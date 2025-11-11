@@ -1,0 +1,17 @@
+06/12/2023 20:48:46  User : admin  User Login
+06/12/2023 20:49:33  User : admin  Production\Reports\Production Statistics
+06/12/2023 21:01:35  User : admin  Production\Reports\Production Statistics
+06/12/2023 21:16:23  User : admin  User Login
+06/12/2023 21:17:23  User : admin  System\Settings
+06/12/2023 21:17:54  User : admin  Labor Projection Report\Reports\Labor Projection Report
+06/12/2023 21:20:44  User : admin  Labor Projection Report\Reports\Labor Projection Report
+06/12/2023 21:23:58  User : admin  Production\Reports\Percentile Report
+06/12/2023 21:24:20  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+06/12/2023 21:31:16  User : admin  User Login
+06/12/2023 21:31:20  User : admin  Service Requests\Service Requests
+06/12/2023 21:51:10  User : admin  User Login
+06/12/2023 21:51:21  User : admin  Service Requests\Service Requests
+06/12/2023 21:53:59  User : admin  User Login
+06/12/2023 21:54:07  User : admin  Service Requests\Service Requests
+06/12/2023 21:55:43  User : admin  User Login
+06/12/2023 21:55:47  User : admin  Service Requests\Service Requests

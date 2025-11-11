@@ -1,0 +1,33 @@
+
+2023/02/07 13:13:29 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/07 13:13:31 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/07 13:15:12 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/07 13:15:12 User: admin  [Next Item] button programatically clicked
+Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/07 13:15:34 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/07 13:15:34 User: admin  [Next Item] button programatically clicked
+2023/02/07 13:15:53 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/07 13:15:59 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/07 13:15:59 User: admin  [Next Item] button programatically clicked
+
+2023/02/07 13:16:30 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/02/07 13:20:21 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/07 13:20:58 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/07 13:21:21 User: admin  Cart identified> #9996  Tare: 100 lbs.  Record: CS-838483
+2023/02/07 13:21:22 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/07 13:23:04 User: admin  Cart identified> #9996  Tare: 100 lbs.  Record: CS-838483
+2023/02/07 13:23:04 User: admin  [Next Item] button programatically clicked
+
+2023/02/07 13:53:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/07 13:53:29 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/07 13:53:41 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/07 13:53:43 User: admin  [Next Item] button programatically clicked
+
+2023/02/07 13:54:27 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/02/07 15:34:35 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/07 15:34:36 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/07 15:34:49 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-838483
+2023/02/07 15:34:50 User: admin  [Next Item] button programatically clicked

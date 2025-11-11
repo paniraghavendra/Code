@@ -1,0 +1,36 @@
+
+2024/01/14 12:34:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/14 12:35:04 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/14 12:35:04 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/01/14 12:38:12 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 6 lbs.    % Diff: 0 %
+2024/01/14 12:40:19 User: admin  Item Deleted: Hotel Property
+2024/01/14 12:40:28 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/14 12:40:28 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/01/14 12:40:49 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: -50 %
+2024/01/14 12:45:10 User: admin  Item Deleted: Hotel Property
+
+2024/01/14 12:45:11 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/14 12:45:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/14 12:45:28 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/14 12:45:28 User: admin  Quantity (Physical count): 2    Calc. net: 3 lbs.
+2024/01/14 12:45:35 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: -50 %
+2024/01/14 12:52:09 User: admin  [Next Cart] button clicked> Cart ID#-4    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 781300
+
+2024/01/14 12:52:30 User: admin  21C Museum Hotel  Cart ID#-4    BCT Printed: 781300   From <Plant> To 21C Museum Hotel
+
+2024/01/14 12:52:30 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/01/14 12:52:44 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/14 19:21:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/14 19:21:58 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/14 19:21:58 User: admin  Quantity (Physical count): 2    Calc. net: 3 lbs.
+2024/01/14 19:22:04 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: -50 %
+2024/01/14 19:22:32 User: admin  [Next Cart] button clicked> Cart ID#-5    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 781301
+
+2024/01/14 19:22:48 User: admin  21C Museum Hotel  Cart ID#-5    BCT Printed: 781301   From <Plant> To 21C Museum Hotel
+
+2024/01/14 19:22:48 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/01/14 19:22:52 User: admin  Cart Packer program closed------------------------------------------------------

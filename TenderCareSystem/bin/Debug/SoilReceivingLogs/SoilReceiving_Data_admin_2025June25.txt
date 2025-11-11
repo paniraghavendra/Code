@@ -1,0 +1,34 @@
+
+2025/06/25 13:50:09 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/25 13:58:00 User: admin  Customer selected> AC Chicago Hotel
+2025/06/25 13:58:00 User: admin  Cost center selected> Rooms
+2025/06/25 13:58:00 User: admin  Cart identified> #3924    Tare: 120 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237655
+     Pick-up date: 06/25/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/06/25 13:58:00 User: admin  [Next Item ] button clicked>
+2025/06/25 13:58:00 User: admin  Customer selected> AC Chicago Hotel
+2025/06/25 13:58:00 User: admin  Cost center selected> Rooms
+2025/06/25 13:58:00 User: admin  Cart identified> #2877    Tare: 126 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237655
+     Pick-up date: 06/25/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/06/25 14:01:13 User: admin  [Next Item ] button clicked>
+
+2025/06/25 15:07:46 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/25 15:15:13 User: admin  Customer selected> Four Seasons
+2025/06/25 15:15:13 User: admin  Cost center selected> F&B 
+2025/06/25 15:15:13 User: admin  Cart identified> #3621    Tare: 121 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237656
+     Pick-up date: 06/25/2025
+     Weightmaster: admin
+     Driver: admin
+     Truck: 10
+2025/06/25 15:15:13 User: admin  [Next Item ] button clicked>

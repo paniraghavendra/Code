@@ -1,0 +1,19 @@
+07/04/2022 11:22:54  User : admin  User Login
+07/04/2022 11:23:11  User : admin  Carts\Editor
+07/04/2022 11:36:45  User : admin  Carts\Maintenance
+07/04/2022 11:41:10  User : admin  Carts\Size
+07/04/2022 11:41:17  User : admin  Carts\Cart Colors Editor
+07/04/2022 11:41:32  User : admin  CartsCart Audit Log
+07/04/2022 11:47:44  User : admin  Customers\Editor
+07/04/2022 11:49:11  User : admin  Customers\Customer Divisions
+07/04/2022 11:51:42  User : admin  Linen Items\Editor
+07/04/2022 12:01:46  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+07/04/2022 12:01:55  User : admin  Linen Items\Initial Scan
+07/04/2022 12:01:58  User : admin  Linen Items\Linen Item Categories
+07/04/2022 12:02:04  User : admin  Linen Items\New Linen &Inventory On Hand
+07/04/2022 12:03:22  User : admin  Linen Items\Tracked Items Editor
+07/04/2022 12:04:51  User : admin  Production\Assign Carts
+07/04/2022 12:40:44  User : admin  Linen Items\Tracked Items Editor
+07/04/2022 12:41:53  User : admin  Production\Assign Carts
+07/04/2022 12:41:59  User : admin  Production\Cart Packer
+07/04/2022 14:13:19  User : admin  User Login

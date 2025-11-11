@@ -1,0 +1,10 @@
+12/1/2019 10:00:48 AM  User : admin  User Login
+12/1/2019 10:00:52 AM  User : admin  System\Settings
+12/1/2019 10:01:02 AM  User : admin  Production\Reports\Production by Linen Item
+12/1/2019 10:02:09 AM  User : admin  Exit
+12/1/2019 10:13:30 AM  User : admin  User Login
+12/1/2019 10:13:38 AM  User : admin  Production\Reports\Production by Linen Item
+12/1/2019 10:19:48 AM  User : admin  Production\Reports\Production by Linen Item Category
+12/1/2019 10:42:55 AM  User : admin  User Login
+12/1/2019 10:43:01 AM  User : admin  Production\Reports\Production by Linen Item
+12/1/2019 10:45:12 AM  User : admin  Production\Reports\Production by Linen Item Category

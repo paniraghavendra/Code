@@ -1,0 +1,30 @@
+2021/03/25 14:39:36 User: admin  Test Customer  Cart ID#9997    CCT Printed: 497220  From <Plant> To Pending Manifest for Test Customer
+2021/03/25 14:41:19 User: admin  Test Customer  Cart ID#9996    CCT Printed: 497221  From <Plant> To Pending Manifest for Test Customer
+2021/03/25 14:43:39 User: admin  Cart ID# From <Plant> To Test Customer DM-220171
+2021/03/25 14:44:09 User: admin  Cart ID#9999 From <Plant> To Test Customer DM-220171
+2021/03/25 14:44:09 User: admin  Cart ID#9998 From <Plant> To Test Customer DM-220171
+2021/03/25 17:58:50 User: admin  Cart ID#2323 From <Plant> To Test Customer DM-220172
+2021/03/25 17:58:50 User: admin  Cart ID#9997 From <Plant> To Test Customer DM-220172
+2021/03/25 17:58:50 User: admin  Cart ID#9996 From <Plant> To Test Customer DM-220172
+2021/03/25 18:06:33 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-137383
+2021/03/25 18:32:50 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-137384
+2021/03/26 10:59:44 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-137385
+2021/03/26 11:09:12 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-137385
+2021/03/26 13:48:57 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-137381
+2021/03/26 14:42:51 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-137382
+2021/03/26 15:07:05 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-137383
+2021/03/26 16:13:44 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-137381
+2021/03/26 17:17:33 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-137382
+2021/03/26 17:28:41 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-137383
+2021/03/30 17:37:28 User: admin  Cart ID#9999 From <Plant> To Test Customer DM-220173
+2021/03/30 17:42:45 User: admin  Cart ID#9999 From <Plant> To Test Customer DM-220174
+2021/03/31 13:08:18 User: admin  Cart ID# From <Plant> To <Canceled> DM-220175
+2021/03/31 13:46:43 User: admin  Cart ID# From <Plant> To <Canceled> DM-220175
+2021/03/31 13:46:50 User: admin  Cart ID# From <Plant> To <Canceled> DM-220175
+2021/03/31 13:59:03 User: admin  Cart ID#9999 From <Plant> To Test Customer DM-220175
+2021/03/31 16:26:05 User: admin  Cart ID# From <Plant> To Test Customer DM-220176
+2021/03/31 16:26:42 User: admin  Cart ID# From <Plant> To Test Customer DM-220176
+2021/03/31 16:26:58 User: admin  Cart ID#9997 From <Plant> To Test Customer DM-220176
+2021/03/31 17:27:38 User: admin  Cart ID#9998 From <Plant> To Test Customer DM-220177
+2021/09/11 14:52:10 User: admin  Cart ID#2005 From <Plant> To Test Customer DM-228619
+2021/09/11 18:02:39 User: admin  Cart ID#2005 From <Plant> To Test Customer DM-228620

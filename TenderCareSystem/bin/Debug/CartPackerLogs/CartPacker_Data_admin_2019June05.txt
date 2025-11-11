@@ -1,0 +1,48 @@
+
+2019/06/05 13:24:09 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/05 13:24:40 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/05 13:24:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/05 13:24:43 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/05 13:24:52 User: admin  Cart identified> #3789  Tare: 120 lbs.  Record: CS-586737
+2019/06/05 13:24:53 User: admin  [Next Item] button programatically clicked
+2019/06/05 13:25:46 User: admin  Item Deleted: Bath mat
+2019/06/05 13:30:14 User: admin  Customer selected> Conrad Chicago
+2019/06/05 13:30:14 User: admin  Cost center selected> Rooms
+2019/06/05 13:30:14 User: admin  Cart identified> #3789  Tare: 120 lbs.  Record: CS-586737
+2019/06/05 13:30:14 User: admin  [Next Item] button programatically clicked
+2019/06/05 13:30:23 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/05 13:30:32 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 120 lbs.    Actual net: 80 lbs.    Quantity (Estimated): 100
+2019/06/05 13:30:47 User: admin  [Next Cart] button clicked> Cart ID#3789    Cart Gross: 200 lbs.    Cart Net: 80 lbs.    CCT Printed: 414693
+
+2019/06/05 13:31:13 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~
+2019/06/05 14:00:40 User: admin  Customer selected> Conrad Chicago
+2019/06/05 14:00:40 User: admin  Cost center selected> Rooms
+2019/06/05 14:00:39 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586737
+2019/06/05 14:00:40 User: admin  [Next Item] button programatically clicked
+2019/06/05 14:00:48 User: admin  Item selected> Hand towel    ACPW: 0.33 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/05 14:00:52 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,042
+2019/06/05 14:01:03 User: admin  [Next Item ] button clicked> 
+2019/06/05 14:01:10 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/05 14:01:14 User: admin  Cart weighed> Gross: 550 lbs.    Prev. Gross: 444 lbs.    Actual net: 106 lbs.    Quantity (Estimated): 132
+2019/06/05 14:01:25 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 550 lbs.    Cart Net: 450 lbs.    CCT Printed: 414694
+
+2019/06/05 14:01:34 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~
+2019/06/05 14:02:02 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/05 18:29:25 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/05 18:29:27 User: admin  Customer selected> Ace Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/05 18:29:30 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586739
+2019/06/05 18:29:30 User: admin  [Next Item] button programatically clicked
+2019/06/05 18:29:50 User: admin  Item Deleted: Hand towel
+2019/06/05 18:29:52 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/05 18:30:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/05 18:30:05 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/05 18:30:16 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586739
+2019/06/05 18:30:16 User: admin  [Next Item] button programatically clicked
+2019/06/05 18:30:58 User: admin   Hanger bar added to cart
+2019/06/05 18:31:07 User: admin   Hanger bar removed from cart
+2019/06/05 18:31:40 User: admin  Item Deleted: Hand towel (Test)
+2019/06/05 18:34:14 User: admin   Cart #9998 cancelled
+2019/06/05 18:34:16 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,176 @@
+
+2023/03/30 00:51:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/30 00:51:53 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 00:51:57 User: admin  Quantity (Physical count): 1    Calc. net: 1.0 lbs.
+2023/03/30 00:52:00 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 00:52:11 User: admin  [Next Cart] button clicked> Cart ID#-44    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 
+
+2023/03/30 00:52:14 User: admin  Test Customer 1  Cart ID#-44    BCT Printed:    From <Plant> To Test Customer 1
+
+2023/03/30 00:52:14 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 00:53:35 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 00:53:38 User: admin  Quantity (Physical count): 1    Calc. net: 1.0 lbs.
+2023/03/30 00:53:41 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+
+2023/03/30 00:58:03 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/30 00:58:12 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 00:58:14 User: admin  Quantity (Physical count): 1    Calc. net: 1.0 lbs.
+2023/03/30 00:58:17 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 00:58:28 User: admin  [Next Cart] button clicked> Cart ID#-46    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676295
+
+2023/03/30 00:59:40 User: admin  Test Customer 1  Cart ID#-46    BCT Printed: 676295   From <Plant> To Test Customer 1
+
+2023/03/30 00:59:40 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 01:01:56 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 01:02:04 User: admin  Quantity (Physical count): 3    Calc. net: 3.0 lbs.
+2023/03/30 01:02:07 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 01:02:41 User: admin  [Next Cart] button clicked> Cart ID#-47    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676296
+
+2023/03/30 01:03:08 User: admin  Test Customer 1  Cart ID#-47    BCT Printed: 676296   From <Plant> To Test Customer 1
+
+2023/03/30 01:03:08 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 01:04:32 User: admin  Item selected> Hotel Property    ACPW: 4 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 01:04:32 User: admin  Quantity (Physical count): 3    Calc. net: 12 lbs.
+2023/03/30 01:04:43 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 01:04:43 User: admin  [Next Cart] button clicked> Cart ID#-48    Cart Gross: 4 lbs.    Cart Net: 4 lbs.    BCT Printed: 676297
+
+2023/03/30 01:05:04 User: admin  Test Customer 1  Cart ID#-48    BCT Printed: 676297   From <Plant> To Test Customer 1
+
+2023/03/30 01:05:04 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/03/30 01:10:31 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/30 01:10:43 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/30 09:30:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/30 09:30:25 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 09:30:38 User: admin  Quantity (Physical count): 1    Calc. net: 1.0 lbs.
+2023/03/30 09:30:40 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 09:30:52 User: admin  [Next Cart] button clicked> Cart ID#-49    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676298
+
+2023/03/30 09:31:11 User: admin  Test Customer 1  Cart ID#-49    BCT Printed: 676298   From <Plant> To Test Customer 1
+
+2023/03/30 09:31:11 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 09:31:43 User: admin  Item selected> Shower curtain    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 09:31:43 User: admin  Quantity (Physical count): 5    Calc. net: 2.5 lbs.
+2023/03/30 09:31:45 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 09:31:56 User: admin  [Next Cart] button clicked> Cart ID#-50    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676299
+
+2023/03/30 09:32:30 User: admin  Test Customer 1  Cart ID#-50    BCT Printed: 676299   From <Plant> To Test Customer 1
+
+2023/03/30 09:32:30 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 09:32:52 User: admin  Item selected> Bathrobe (Child)    ACPW: 1.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 09:32:52 User: admin  Quantity (Physical count): 5    Calc. net: 7.5 lbs.
+2023/03/30 09:32:53 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 09:33:00 User: admin  [Next Cart] button clicked> Cart ID#-51    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676300
+
+2023/03/30 09:35:01 User: admin  Test Customer 1  Cart ID#-51    BCT Printed: 676300   From <Plant> To Test Customer 1
+
+2023/03/30 09:35:01 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 09:35:20 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 09:35:20 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/30 09:35:22 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 09:35:28 User: admin  [Next Cart] button clicked> Cart ID#-52    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676301
+
+2023/03/30 09:51:29 User: admin  Test Customer 1  Cart ID#-52    BCT Printed: 676301   From <Plant> To Test Customer 1
+
+2023/03/30 09:51:29 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/03/30 16:15:30 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/30 16:15:50 User: admin  Item selected> Flat sheet (Double Test)    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 16:15:50 User: admin  Quantity (Physical count): 1    Calc. net: 2.0 lbs.
+2023/03/30 16:15:52 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 16:15:56 User: admin  [Next Cart] button clicked> Cart ID#-53    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676302
+
+2023/03/30 16:16:09 User: admin  Test Customer 1  Cart ID#-53    BCT Printed: 676302   From <Plant> To Test Customer 1
+
+2023/03/30 16:16:09 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 16:17:31 User: admin  Item selected> Bathrobe (Child)    ACPW: 1.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 16:17:31 User: admin  Quantity (Physical count): 1    Calc. net: 1.5 lbs.
+2023/03/30 16:17:32 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 16:18:30 User: admin  [Discard Item ] button clicked> 
+2023/03/30 16:30:02 User: admin  [Next Cart] button clicked> Cart ID#-54    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676303
+
+2023/03/30 16:30:15 User: admin  Test Customer 1  Cart ID#-54    BCT Printed: 676303   From <Plant> To Test Customer 1
+
+2023/03/30 16:30:15 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 17:06:54 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 17:06:54 User: admin  Quantity (Physical count): 1    Calc. net: 1.0 lbs.
+2023/03/30 17:06:56 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 17:07:02 User: admin  [Next Cart] button clicked> Cart ID#-55    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676304
+
+2023/03/30 17:07:14 User: admin  Test Customer 1  Cart ID#-55    BCT Printed: 676304   From <Plant> To Test Customer 1
+
+2023/03/30 17:07:14 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 17:07:22 User: admin  Item selected> Cart diovider    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 17:07:22 User: admin  Quantity (Physical count): 5    Calc. net: 5.0 lbs.
+2023/03/30 17:07:23 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 17:07:31 User: admin  [Next Cart] button clicked> Cart ID#-56    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676305
+
+2023/03/30 17:07:55 User: admin  Test Customer 1  Cart ID#-56    BCT Printed: 676305   From <Plant> To Test Customer 1
+
+2023/03/30 17:07:55 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/03/30 17:13:29 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/30 17:28:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/30 17:28:56 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/30 18:31:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/30 18:31:38 User: admin  Item selected> Cart diovider    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 18:31:38 User: admin  Quantity (Physical count): 4    Calc. net: 4.0 lbs.
+2023/03/30 18:31:51 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 18:31:59 User: admin  [Next Cart] button clicked> Cart ID#-57    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676306
+
+2023/03/30 18:32:16 User: admin  Test Customer 1  Cart ID#-57    BCT Printed: 676306   From <Plant> To Test Customer 1
+
+2023/03/30 18:32:16 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/03/30 20:49:40 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/30 20:49:49 User: admin  Item selected> Discard    ACPW: 1.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 20:49:49 User: admin  Quantity (Physical count): 2    Calc. net: 3.0 lbs.
+2023/03/30 20:49:50 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+
+2023/03/30 20:52:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/30 20:55:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/30 20:55:21 User: admin  Item selected> Flat sheet (Double Test)    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 20:55:21 User: admin  Quantity (Physical count): 3    Calc. net: 6.0 lbs.
+2023/03/30 20:55:24 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/30 21:01:26 User: admin  Item Deleted: Flat sheet (Double Test)
+2023/03/30 21:01:38 User: admin  Item selected> Flat sheet (King Test)    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 21:01:38 User: admin  Quantity (Physical count): 4    Calc. net: 8.0 lbs.
+2023/03/30 21:01:39 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/30 21:02:43 User: admin  Item Deleted: Flat sheet (King Test)
+
+2023/03/30 21:07:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/30 21:10:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/30 21:10:57 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 21:10:57 User: admin  Quantity (Physical count): 4    Calc. net: 4.0 lbs.
+2023/03/30 21:10:58 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 0 %
+2023/03/30 21:11:14 User: admin  [Next Cart] button clicked> Cart ID#-59    Cart Gross: 4 lbs.    Cart Net: 4 lbs.    BCT Printed: 676308
+
+2023/03/30 21:11:27 User: admin  Test Customer 1  Cart ID#-59    BCT Printed: 676308   From <Plant> To Test Customer 1
+
+2023/03/30 21:11:27 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 21:11:35 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/30 21:11:35 User: admin  Quantity (Physical count): 1    Calc. net: 1.0 lbs.
+2023/03/30 21:11:37 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/03/30 21:11:48 User: admin  [Next Cart] button clicked> Cart ID#-60    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 676309
+
+2023/03/30 21:12:00 User: admin  Test Customer 1  Cart ID#-60    BCT Printed: 676309   From <Plant> To Test Customer 1
+
+2023/03/30 21:12:00 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/30 21:47:29 User: admin   Cart #-61 cancelled
+
+2023/03/30 21:47:31 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/30 21:50:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/30 21:50:21 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/30 21:56:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/30 21:56:52 User: admin  Cart Packer program closed------------------------------------------------------

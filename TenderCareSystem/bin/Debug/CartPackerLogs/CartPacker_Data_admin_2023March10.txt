@@ -1,0 +1,84 @@
+
+2023/03/10 00:16:31 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/10 00:16:32 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/10 00:16:49 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-848262
+2023/03/10 00:16:50 User: admin  [Next Item] button programatically clicked
+2023/03/10 00:16:52 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/10 00:16:55 User: admin  Quantity (Physical count): 1    Calc. net: 3.0 lbs.
+2023/03/10 00:16:58 User: admin  Cart weighed>  Tare: 140 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/10 00:16:58 User: admin  Item Deleted: Bathrobe
+
+2023/03/10 00:16:59 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/10 09:59:46 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/10 09:59:46 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/10 10:00:02 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-848262
+2023/03/10 10:00:02 User: admin  [Next Item] button programatically clicked
+2023/03/10 10:00:05 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/10 10:00:07 User: admin  Quantity (Physical count): 1    Calc. net: 3.0 lbs.
+2023/03/10 10:00:10 User: admin  Cart weighed> Gross: 143 lbs. Tare: 140 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2023/03/10 10:00:18 User: admin  Item Deleted: Bathrobe
+
+2023/03/10 10:00:19 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/10 10:03:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/10 10:04:15 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/10 10:13:16 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/10 10:13:17 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/10 10:13:30 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-848262
+2023/03/10 10:13:31 User: admin  [Next Item] button programatically clicked
+2023/03/10 10:13:33 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/10 10:13:36 User: admin  Quantity (Physical count): 4    Calc. net: 12.0 lbs.
+2023/03/10 10:13:40 User: admin  Cart weighed>  Tare: 140 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/03/10 10:13:40 User: admin  Item Deleted: Bathrobe
+
+2023/03/10 10:13:41 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/10 15:55:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/10 15:55:18 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/10 16:01:32 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-848262
+2023/03/10 16:01:32 User: admin  [Next Item] button programatically clicked
+
+2023/03/10 16:15:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/10 16:15:22 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/10 16:16:05 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-848262
+2023/03/10 16:16:06 User: admin  [Next Item] button programatically clicked
+2023/03/10 16:16:09 User: admin  Item selected> Fitness towel    ACPW: 0.31 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/03/10 16:16:19 User: admin  Cart weighed> Gross: 123 lbs.  Tare: 100 lbs.    Actual net: 23 lbs.    Quantity (Estimated): 73
+2023/03/10 16:16:30 User: admin  [Next Item ] button clicked> 
+2023/03/10 16:16:33 User: admin  Item selected> Down comforter    ACPW: 6.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/10 16:16:56 User: admin  Quantity (Physical count): 1    Calc. net: 6.5 lbs.
+2023/03/10 16:17:27 User: admin  Cart weighed> Gross: 132 lbs.  Prev. Gross: 123    Actual net: 9 lbs.    % Diff: 38 %
+2023/03/10 16:17:37 User: admin  [Discard Item ] button clicked> 
+2023/03/10 16:19:13 User: admin  Item selected> Guest Property    ACPW: 1 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/10 16:19:13 User: admin  Quantity (Physical count): 3    Calc. net: 3 lbs.
+2023/03/10 16:17:27 User: admin  Cart weighed> Gross: 1 lbs.    Actual net: -131 lbs.    % Diff: 0 %
+2023/03/10 16:19:22 User: admin  Item Deleted: Guest Property
+
+2023/03/10 16:49:29 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/10 16:52:09 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/10 16:52:20 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-848262
+2023/03/10 16:52:21 User: admin  [Next Item] button programatically clicked
+2023/03/10 16:52:25 User: admin  Item selected> Fitness towel    ACPW: 0.31 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/03/10 16:52:27 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 140 lbs.    Actual net: 60 lbs.    Quantity (Estimated): 192
+2023/03/10 16:52:35 User: admin  [Discard Item ] button clicked> 
+
+2023/03/10 17:17:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/10 17:17:57 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/10 17:18:07 User: admin  Cart identified> #2323  Tare: 140 lbs.  Record: CS-848262
+2023/03/10 17:18:07 User: admin  [Next Item] button programatically clicked
+2023/03/10 17:18:14 User: admin  Item selected> Fitness towel    ACPW: 0.31 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/03/10 17:18:16 User: admin  Cart weighed> Gross: 170 lbs.  Tare: 140 lbs.    Actual net: 30 lbs.    Quantity (Estimated): 96
+2023/03/10 17:18:20 User: admin  [Discard Item ] button clicked> 
+2023/03/10 17:19:10 User: admin  Item selected> Guest Property    ACPW: 175 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/10 17:19:10 User: admin  Quantity (Physical count): 3    Calc. net: 525 lbs.
+2023/03/10 17:18:16 User: admin  Cart weighed> Gross: 175 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2023/03/10 17:19:22 User: admin  Item Deleted: Guest Property
+2023/03/10 17:19:10 User: admin  Item selected> Fitness towel    ACPW: 0.31 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/10 17:19:10 User: admin  Quantity (Physical count):     Calc. net: 525 lbs.
+2023/03/10 17:18:16 User: admin  Cart weighed> Gross: 170 lbs. Tare: 140 lbs.    Actual net: 30 lbs.    % Diff: 0 %
+2023/03/10 17:19:23 User: admin  Item Deleted: Fitness towel
+
+2023/03/10 17:19:24 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,70 @@
+03/28/2024 10:34:30  User : admin  User Login
+03/28/2024 10:34:48  User : admin  Email Settings\Email Settings
+03/28/2024 10:34:54  User : admin  System\Settings
+03/28/2024 10:38:50  User : admin  PPOH By LIC\PPOH By LIC
+03/28/2024 10:39:15  User : admin  PPOH By LIC\PPOH By LIC
+03/28/2024 17:16:31  User : admin  User Login
+03/28/2024 17:16:35  User : admin  System\Users
+03/28/2024 17:32:16  User : admin  User Login
+03/28/2024 17:33:05  User : admin  System\Users
+03/28/2024 17:59:16  User : admin  LogOut
+03/28/2024 18:54:53  User : admin  User Login
+03/28/2024 18:55:04  User : admin  System\Customer Users
+03/28/2024 18:55:40  User : admin  System\Settings
+03/28/2024 19:01:06  User : admin  System\Logs\Email Log
+03/28/2024 19:01:45  User : admin  System\Logs\Event Log
+03/28/2024 19:02:13  User : admin  System\Logs\Pickup Email Log
+03/28/2024 19:03:11  User : admin  Carts\Editor
+03/28/2024 19:07:29  User : admin  Carts\Maintenance
+03/28/2024 19:07:58  User : admin  Carts\Size
+03/28/2024 19:08:37  User : admin  Carts\Cart Colors Editor
+03/28/2024 19:09:23  User : admin  Carts\Reports\Cart Tracking
+03/28/2024 19:11:51  User : admin  Hanger Bar\Hanger Bar
+03/28/2024 19:12:48  User : admin  CartsCart Audit Log
+03/28/2024 19:13:44  User : admin  Carts\Direct Transfer
+03/28/2024 19:14:15  User : admin  Customers\Cost Centers
+03/28/2024 19:14:35  User : admin  Customers\Editor
+03/28/2024 19:23:19  User : admin  Service Requests\Service Requests
+03/28/2024 19:27:40  User : admin  Linen Items\Editor
+03/28/2024 19:29:09  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+03/28/2024 19:31:40  User : admin  Linen Items\Data Change Tracking
+03/28/2024 19:32:13  User : admin  Linen Items\Initial Scan
+03/28/2024 19:32:43  User : admin  Linen Items\Linen Item Categories
+03/28/2024 19:33:33  User : admin  Linen Items\New Linen &Inventory On Hand
+03/28/2024 19:34:32  User : admin  Linen Items\New Linen &Inventory On Hand
+03/28/2024 19:35:52  User : admin  Linen Items\Reports\% Avg. Representation
+03/28/2024 19:36:52  User : admin  Linen Items\Reports\Key Items Evaluator
+03/28/2024 19:38:39  User : admin  Contracted Linen Items Report\Reports\Contracted Linen Items Report
+03/28/2024 19:40:38  User : admin  Contracted Linen Items Report\Reports\Contracted Linen Items Report
+03/28/2024 19:40:51  User : admin  Linen Items\Tracked Items Editor
+03/28/2024 19:44:17  User : admin  Production\Reports\Clean Shipping
+03/28/2024 19:44:49  User : admin  Production\Reports\Delivery Volume by Net Weight
+03/28/2024 19:45:38  User : admin  Production\Reports\Discards Report - Wear-out
+03/28/2024 19:46:10  User : admin  Labor Projection Report\Reports\Labor Projection Report
+03/28/2024 19:47:18  User : admin  Production\Reports\Percentile Report
+03/28/2024 19:50:10  User : admin  Production\Reports\Production by Linen Item
+03/28/2024 19:51:44  User : admin  Production\Soil Receiving\Tracked Items
+03/28/2024 19:52:28  User : admin  Production\&Inspection
+03/28/2024 21:18:08  User : admin  User Login
+03/28/2024 21:18:12  User : admin  Invoicing\Invoicing
+03/28/2024 21:20:22  User : admin  Invoicing\Ancillary Charges Editor
+03/28/2024 21:21:08  User : admin  Invoicing\Ancillary Charges Applier
+03/28/2024 21:22:05  User : admin  Plant Efficiency\Supplies\Editor
+03/28/2024 21:22:50  User : admin  Plant Efficiency\Supplies\Inventory Level
+03/28/2024 21:23:34  User : admin  Plant Efficiency\Utilities\Editor
+03/28/2024 21:24:00  User : admin  Plant Efficiency\Utilities\Meter Readings
+03/28/2024 21:24:25  User : admin  Plant Efficiency\Labor\Daily Values
+03/28/2024 21:24:42  User : admin  Plant Efficiency\Parking Lot
+03/28/2024 21:25:12  User : admin  To Do's List\To Do's List
+03/28/2024 21:25:17  User : admin  Plant Maintenance\Assets
+03/28/2024 21:28:07  User : admin  Plant Maintenance\Vendor
+03/28/2024 21:28:17  User : admin  Plant Maintenance\Asset Group
+03/28/2024 21:28:47  User : admin  Plant Maintenance\Category
+03/28/2024 21:29:08  User : admin  Plant Maintenance\Type
+03/28/2024 21:29:25  User : admin  Plant Maintenance\Subassembly
+03/28/2024 21:29:46  User : admin  Plant Maintenance\Designation
+03/28/2024 21:30:17  User : admin  Help\Diagnostics\Serial Communications
+03/28/2024 21:30:48  User : admin  Version History\Version History
+03/28/2024 21:37:06  User : admin  System\Users
+03/28/2024 21:40:14  User : admin  System\Customer Users
+03/28/2024 22:06:38  User : admin  LogOut

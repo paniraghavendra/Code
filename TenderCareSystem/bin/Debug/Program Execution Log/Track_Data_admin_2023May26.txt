@@ -1,0 +1,22 @@
+05/26/2023 08:46:49  User : admin  User Login
+05/26/2023 08:46:52  User : admin  Service Requests\Service Requests
+05/26/2023 08:54:59  User : admin  User Login
+05/26/2023 08:55:01  User : admin  Service Requests\Service Requests
+05/26/2023 08:59:10  User : admin  User Login
+05/26/2023 08:59:13  User : admin  Service Requests\Service Requests
+05/26/2023 09:20:20  User : admin  User Login
+05/26/2023 09:20:26  User : admin  Service Requests\Service Requests
+05/26/2023 10:30:01  User : admin  User Login
+05/26/2023 10:30:43  User : admin  System\Settings
+05/26/2023 10:31:00  User : admin  User Login
+05/26/2023 10:33:00  User : admin  LogOut
+05/26/2023 10:33:10  User : admin  User Login
+05/26/2023 10:33:31  User : admin  Service Requests\Service Requests
+05/26/2023 10:35:40  User : admin  LogOut
+05/26/2023 10:35:50  User : admin  User Login
+05/26/2023 10:35:52  User : admin  Service Requests\Service Requests
+05/26/2023 10:38:20  User : admin  LogOut
+05/26/2023 16:59:26  User : admin  User Login
+05/26/2023 17:01:27  User : admin  LogOut
+05/26/2023 17:05:02  User : admin  User Login
+05/26/2023 17:05:05  User : admin  Service Requests\Service Requests

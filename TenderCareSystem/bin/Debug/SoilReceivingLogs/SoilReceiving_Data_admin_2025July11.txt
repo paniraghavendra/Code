@@ -1,0 +1,26 @@
+
+2025/07/11 14:44:35 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/11 16:00:03 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/11 16:07:15 User: admin  Customer selected> AC Chicago Hotel
+2025/07/11 16:07:15 User: admin  Cost center selected> Rooms
+2025/07/11 16:07:15 User: admin  Cart identified> #2388    Tare: 133 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237664
+     Pick-up date: 07/11/2025
+     Weightmaster: Rolando Jiminez
+     Driver: Daniel Corona
+     Truck: 10
+2025/07/11 16:07:15 User: admin  [Next Item ] button clicked>
+
+2025/07/11 16:08:36 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/11 16:11:15 User: admin  Customer selected> JW Marriott
+2025/07/11 16:11:15 User: admin  Cost center selected> F&B 
+2025/07/11 16:11:15 User: admin  Cart identified> #3832    Tare: 121 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237665
+     Pick-up date: 07/11/2025
+     Weightmaster: Julio Leal
+     Driver: Miguel Once
+     Truck: 20
+2025/07/11 16:11:15 User: admin  [Next Item ] button clicked>

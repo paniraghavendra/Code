@@ -1,0 +1,2 @@
+2025/05/20 20:30:18 User: admin  Test Customer 1  Cart ID#2699    CCT Printed: 939979  From <Plant> To Pending Manifest for Test Customer 1
+2025/05/20 20:47:21 User: admin  Cart ID#2699 From <Plant> To Test Customer 1 DM-295868

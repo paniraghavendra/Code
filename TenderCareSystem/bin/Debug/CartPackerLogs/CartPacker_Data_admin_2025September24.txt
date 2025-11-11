@@ -1,0 +1,20 @@
+
+2025/09/24 13:25:49 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/24 13:27:23 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/24 13:27:33 User: admin  Cart identified> #1829  Tare: 153 lbs.  Record: CS-1142302
+2025/09/24 13:27:34 User: admin  [Next Item] button programatically clicked
+2025/09/24 13:27:36 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/09/24 13:27:41 User: admin  Cart weighed> Gross: 529 lbs.  Tare: 153 lbs.    Actual net: 376 lbs.    Quantity (Estimated): 418
+2025/09/24 13:27:51 User: admin  [Next Item ] button clicked> 
+2025/09/24 13:27:55 User: admin  Item selected> Bathrobe(Belt)    ACPW: 0.20 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/09/24 13:27:59 User: admin  Quantity (Physical count): 10    Calc. net: 2.0 lbs.
+2025/09/24 13:28:05 User: admin  Cart weighed> Gross: 505 lbs.  Prev. Gross: 529    Actual net: -24 lbs.    % Diff: 0 %
+2025/09/24 13:28:39 User: admin  [Next Cart] button clicked> Cart ID#1829    Cart Gross: 505 lbs.    Cart Net: 352 lbs.    CCT Printed: 970260
+
+2025/09/24 13:29:02 User: admin  21C Museum Hotel  Cart ID kbd#1829    CCT Printed: 970260   From <Plant> To 21C Museum Hotel
+
+2025/09/24 13:29:02 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/09/24 13:30:56 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/24 14:52:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

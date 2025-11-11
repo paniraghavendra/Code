@@ -1,0 +1,13 @@
+10/17/2025 12:31:43 PM  User : admin  User Login
+10/17/2025 12:32:27 PM  User : admin  Production\Delivery Manifests
+10/17/2025 1:21:27 PM  User : admin  User Login
+10/17/2025 3:04:52 PM  User : admin  User Login
+10/17/2025 3:09:12 PM  User : admin  User Login
+10/17/2025 3:26:51 PM  User : admin  Production\Soil Receiving\Carts
+10/17/2025 3:54:08 PM  User : admin  User Login
+10/17/2025 3:54:11 PM  User : admin  System\Settings
+10/17/2025 4:05:10 PM  User : admin  User Login
+10/17/2025 4:12:10 PM  User : admin  System\Settings
+10/17/2025 6:35:06 PM  User : admin  User Login
+10/17/2025 6:37:40 PM  User : admin  Billing\Ancillary Charges Editor
+10/17/2025 6:37:57 PM  User : admin  Billing\Ancillary Charges Applier

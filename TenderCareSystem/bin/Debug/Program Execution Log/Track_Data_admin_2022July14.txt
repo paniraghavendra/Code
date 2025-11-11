@@ -1,0 +1,17 @@
+07/14/2022 20:22:47  User : admin  User Login
+07/14/2022 20:23:02  User : admin  Production\Cart Packer
+07/14/2022 20:28:08  User : admin  Production\Reports\Soil Receiving
+07/14/2022 20:49:50  User : admin  User Login
+07/14/2022 20:50:00  User : admin  Production\Cart Packer
+07/14/2022 20:51:29  User : admin  Production\Reports\Soil Receiving
+07/14/2022 21:25:51  User : admin  User Login
+07/14/2022 21:25:54  User : admin  Production\Reports\Soil Receiving
+07/14/2022 21:31:10  User : admin  Production\Reports\Soil Receiving
+07/14/2022 22:11:36  User : admin  Production\Reports\Soil Receiving
+07/14/2022 22:18:51  User : admin  User Login
+07/14/2022 22:18:58  User : admin  Production\Reports\Soil Receiving
+07/14/2022 22:28:05  User : admin  User Login
+07/14/2022 22:28:09  User : admin  Production\Reports\Clean Shipping
+07/14/2022 22:33:30  User : admin  User Login
+07/14/2022 22:33:33  User : admin  Production\Reports\Clean Shipping
+07/14/2022 22:36:15  User : admin  Production\Reports\Soil Receiving

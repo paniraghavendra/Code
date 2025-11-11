@@ -1,0 +1,48 @@
+2024/02/01 09:41:04 User: admin  Chicago Athletic Club  Cart ID#2356    CCT Printed: 783967  From <Plant> To Pending Manifest for Chicago Athletic Club
+2024/02/02 08:23:49 User: admin  Cart ID#9998 From <Plant> To Test Customer 1 DM-270950
+2024/02/02 10:41:46 User: admin  21C Museum Hotel  Cart ID#9996    CCT Printed: 783969  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/02/05 19:51:29 User: admin  Cart ID#9997 From Test Customer 1 To <Plant> SR-173048
+2024/02/05 20:47:26 User: admin  21C Museum Hotel  Cart ID#9997    CCT Printed:   From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/02/12 06:13:03 User: admin  Cart ID#9997 From Test Customer 1 To <Plant> SR-173049
+2024/02/12 06:16:36 User: admin  Cart ID#9996 From Test Customer 1 To <Plant> SR-173049
+2024/02/12 10:02:13 User: admin  Cart ID#9995 From 21C Museum Hotel To <Plant> SR-173049
+2024/02/12 10:04:28 User: admin  Cart ID#2346 From 21C Museum Hotel To <Plant> SR-173049
+2024/02/12 13:16:11 User: admin  Cart ID#2346 From Four Seasons To <Plant> SR-173050
+2024/02/12 14:14:05 User: admin  Cart ID#2346 From JW Marriott To <Plant> SR-173050
+2024/02/12 14:15:28 User: admin  Cart ID#9992 From JW Marriott To <Plant> SR-173050
+2024/02/12 20:19:27 User: admin  Cart ID#9996 From JW Marriott To <Plant> SR-173050
+2024/02/12 20:20:30 User: admin  Cart ID#2347 From JW Marriott To <Plant> SR-173050
+2024/02/15 06:20:02 User: admin  21C Museum Hotel  Cart ID#2345    CCT Printed: 786845  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/02/16 06:30:39 User: admin  21C Museum Hotel  Cart ID#2346    CCT Printed: 786846  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/02/16 06:36:27 User: admin  21C Museum Hotel  Cart ID#2347    CCT Printed: 786847  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/02/16 06:38:12 User: admin  21C Museum Hotel  Cart ID#9995    CCT Printed: 786848  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/02/19 12:32:39 User: admin  Graduate Evanston  Cart ID#2345    CCT Printed: 786849  From <Plant> To Pending Manifest for Graduate Evanston
+2024/02/19 12:38:43 User: admin  21C Museum Hotel  Cart ID#9998    CCT Printed: 786850  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/02/19 12:51:54 User: admin  Hyatt West Loop  Cart ID#2345    CCT Printed: 786851  From <Plant> To Pending Manifest for Hyatt West Loop
+2024/02/19 15:52:26 User: admin  21C Museum Hotel  Cart ID#2349    CCT Printed: 786852  From <Plant> To Pending Manifest for 21C Museum Hotel
+2024/02/19 15:58:39 User: admin  Conrad Chicago  Cart ID#2346    CCT Printed: 786853  From <Plant> To Pending Manifest for Conrad Chicago
+2024/02/21 07:47:07 User: admin  Cart ID#2345 From Hampton Inn && Suites / Homewood Suites To <Plant> SR-173050
+2024/02/21 08:12:33 User: admin  Cart ID#2347 From Hampton Inn && Suites / Homewood Suites To <Plant> SR-173050
+2024/02/21 08:17:16 User: admin  Cart ID#2343 From Hyatt Regency O'Hare To <Plant> SR-173050
+2024/02/21 17:03:59 User: admin  Cart ID#2347 From Test Customer 1 To <Plant> SR-173050
+2024/02/21 17:41:41 User: admin  Cart ID#2343 From Hampton Inn && Suites / Homewood Suites To <Plant> SR-173050
+2024/02/22 05:41:28 User: admin  Cart ID#2345 From JW Marriott To <Plant> SR-173050
+2024/02/22 06:01:22 User: admin  Cart ID#2356 From Graduate Evanston To <Plant> SR-173050
+2024/02/22 06:31:00 User: admin  Cart ID#9995 From The Robey Hotel To <Plant> SR-173052
+2024/02/22 06:34:38 User: admin  Cart ID#2357 From The Robey Hotel To <Plant> SR-173053
+2024/02/22 06:44:54 User: admin  Cart ID#9995 From Hyatt Regency Chicago East Tower To <Plant> SR-173052
+2024/02/22 06:57:06 User: admin  Cart ID#2345 From Sheraton Grand Chicago To <Plant> SR-173053
+2024/02/22 06:59:29 User: admin  Cart ID#9994 From Sheraton Grand Chicago To <Plant> SR-173054
+2024/02/22 07:07:14 User: admin  Cart ID#9994 From Hyatt Regency Chicago West Tower To <Plant> SR-173053
+2024/02/22 07:15:15 User: admin  Cart ID#9997 From Radisson Blu To <Plant> SR-173053
+2024/02/22 07:21:57 User: admin  Cart ID#9993 From JW Marriott To <Plant> SR-173053
+2024/02/22 07:29:31 User: admin  Cart ID#9998 From Conrad Chicago To <Plant> SR-173055
+2024/02/22 07:31:03 User: admin  Cart ID#2358 From Conrad Chicago To <Plant> SR-173056
+2024/02/22 07:34:30 User: admin  Cart ID#2357 From Langham To <Plant> SR-173057
+2024/02/22 07:45:17 User: admin  Cart ID#9997 From Hyatt West Loop To <Plant> SR-173058
+2024/02/22 07:49:24 User: admin  Cart ID#2346 From Hyatt West Loop To <Plant> SR-173059
+2024/02/22 07:50:33 User: admin  Cart ID#9996 From Hyatt West Loop To <Plant> SR-173060
+2024/02/22 09:18:29 User: admin  Cart ID#9996 From Heart-O-Chicago To <Plant> SR-173061
+2024/02/23 13:56:03 User: admin  Cart ID#9996 From Graduate Evanston To <Plant> SR-173062
+2024/02/23 14:00:39 User: admin  Cart ID#9995 From Graduate Evanston To <Plant> SR-173063
+2024/02/23 23:07:44 User: admin  Cart ID#2345 From Conrad Chicago To <Plant> SR-173064

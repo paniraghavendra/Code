@@ -1,0 +1,47 @@
+
+2024/02/16 06:29:40 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/16 06:29:42 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/16 06:29:54 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-958888
+2024/02/16 06:29:56 User: admin  [Next Item] button programatically clicked
+Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/16 06:30:03 User: admin  Cart identified> #2346  Tare: 154 lbs.  Record: CS-958888
+2024/02/16 06:30:03 User: admin  [Next Item] button programatically clicked
+2024/02/16 06:30:11 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/02/16 06:30:13 User: admin  Cart weighed> Gross: 170 lbs.  Tare: 154 lbs.    Actual net: 16 lbs.    Quantity (Estimated): 18
+2024/02/16 06:30:21 User: admin  [Next Cart] button clicked> Cart ID#2346    Cart Gross: 170 lbs.    Cart Net: 16 lbs.    CCT Printed: 786846
+
+2024/02/16 06:30:39 User: admin  21C Museum Hotel  Cart ID kbd#2346    CCT Printed: 786846   From <Plant> To 21C Museum Hotel
+
+2024/02/16 06:30:39 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/02/16 06:31:05 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/16 06:34:25 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/16 06:34:25 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/16 06:34:40 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-958889
+2024/02/16 06:34:41 User: admin  [Next Item] button programatically clicked
+Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/16 06:34:53 User: admin  Cart identified> #2347  Tare: 140 lbs.  Record: CS-958889
+2024/02/16 06:34:53 User: admin  [Next Item] button programatically clicked
+2024/02/16 06:34:56 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/02/16 06:34:58 User: admin  Cart weighed> Gross: 160 lbs.  Tare: 140 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 22
+2024/02/16 06:35:07 User: admin  [Next Cart] button clicked> Cart ID#2347    Cart Gross: 160 lbs.    Cart Net: 20 lbs.    CCT Printed: 786847
+
+2024/02/16 06:36:27 User: admin  21C Museum Hotel  Cart ID kbd#2347    CCT Printed: 786847   From <Plant> To 21C Museum Hotel
+
+2024/02/16 06:36:27 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2024/02/16 06:36:56 User: admin  Customer selected> 21C Museum Hotel
+2024/02/16 06:36:56 User: admin  Cost center selected> Rooms
+2024/02/16 06:36:53 User: admin  Cart identified> #9995  Tare: 100 lbs.  Record: CS-958889
+2024/02/16 06:36:56 User: admin  [Next Item] button programatically clicked
+2024/02/16 06:37:08 User: admin  Customer selected> 21C Museum Hotel
+2024/02/16 06:37:08 User: admin  Cost center selected> Rooms
+2024/02/16 06:37:08 User: admin  Cart identified> #9995  Tare: 107 lbs.  Record: CS-958889
+2024/02/16 06:37:08 User: admin  [Next Item] button programatically clicked
+2024/02/16 06:37:11 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/02/16 06:37:12 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 107 lbs.    Actual net: 13 lbs.    Quantity (Estimated): 14
+2024/02/16 06:37:24 User: admin  [Next Cart] button clicked> Cart ID#9995    Cart Gross: 120 lbs.    Cart Net: 13 lbs.    CCT Printed: 786848
+
+2024/02/16 06:38:12 User: admin  21C Museum Hotel  Cart ID kbd#9995    CCT Printed: 786848   From <Plant> To 21C Museum Hotel
+
+2024/02/16 06:38:12 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~

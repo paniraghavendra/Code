@@ -1,0 +1,8 @@
+2024/07/01 18:35:00 User: admin   Driver -  9992 Cart ID  Cart color - Blue  Cost center -Rooms Customer - Test Customer 1 HB Scaled in B0009 HB Wt .7
+
+2024/07/01 18:35:17 User: admin   Driver -  9992 Cart ID  Cart color - Blue  Cost center -Rooms Customer - Test Customer 1 HB Scaled in B0010 HB Wt .7
+
+2024/07/01 18:37:29 User: admin   Driver -  9992 Cart ID , Cart color - Blue,  Cost center -Rooms, Customer - Test Customer 1, HB Scaled in B0009 HB Wt .7
+
+2024/07/01 18:37:29 User: admin   Driver -  9992 Cart ID , Cart color - Blue,  Cost center -Rooms, Customer - Test Customer 1, HB Scaled in B0010 HB Wt .7
+

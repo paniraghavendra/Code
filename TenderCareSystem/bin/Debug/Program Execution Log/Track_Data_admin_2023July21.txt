@@ -1,0 +1,60 @@
+07/21/2023 00:06:04  User : admin  User Login
+07/21/2023 00:06:08  User : admin  Production\Clean Shipping
+07/21/2023 00:23:10  User : admin  User Login
+07/21/2023 00:23:21  User : admin  Production\Clean Shipping
+07/21/2023 00:26:17  User : admin  User Login
+07/21/2023 00:26:21  User : admin  Production\Clean Shipping
+07/21/2023 00:30:01  User : admin  User Login
+07/21/2023 00:30:04  User : admin  Production\Clean Shipping
+07/21/2023 01:06:52  User : admin  User Login
+07/21/2023 01:06:56  User : admin  Production\Clean Shipping
+07/21/2023 01:08:53  User : admin  User Login
+07/21/2023 01:08:57  User : admin  Production\Clean Shipping
+07/21/2023 01:21:38  User : admin  User Login
+07/21/2023 01:21:42  User : admin  Production\Clean Shipping
+07/21/2023 01:24:45  User : admin  User Login
+07/21/2023 01:24:49  User : admin  Production\Clean Shipping
+07/21/2023 01:29:14  User : admin  User Login
+07/21/2023 01:29:18  User : admin  Production\Clean Shipping
+07/21/2023 01:30:45  User : admin  User Login
+07/21/2023 01:30:48  User : admin  Production\Clean Shipping
+07/21/2023 01:33:51  User : admin  User Login
+07/21/2023 01:33:54  User : admin  Production\Clean Shipping
+07/21/2023 01:34:29  User : admin  User Login
+07/21/2023 01:34:32  User : admin  Production\Clean Shipping
+07/21/2023 01:41:53  User : admin  User Login
+07/21/2023 01:41:57  User : admin  Production\Clean Shipping
+07/21/2023 07:57:36  User : admin  User Login
+07/21/2023 07:57:44  User : admin  Production\Delivery Manifests
+07/21/2023 08:19:06  User : admin  LogOut
+07/21/2023 08:59:21  User : admin  User Login
+07/21/2023 08:59:27  User : admin  Production\Clean Shipping
+07/21/2023 08:59:47  User : admin  Production\Delivery Manifests
+07/21/2023 09:05:06  User : admin  User Login
+07/21/2023 09:05:10  User : admin  Production\Cart Packer
+07/21/2023 09:06:49  User : admin  Production\Delivery Manifests
+07/21/2023 10:00:03  User : admin  LogOut
+07/21/2023 10:18:50  User : admin  User Login
+07/21/2023 10:30:18  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+07/21/2023 10:30:44  User : admin  Linen Items\Data Change Tracking
+07/21/2023 10:31:04  User : admin  Linen Items\Initial Scan
+07/21/2023 10:31:37  User : admin  Linen Items\New Linen &Inventory On Hand
+07/21/2023 10:52:51  User : admin  LogOut
+07/21/2023 13:22:13  User : admin  User Login
+07/21/2023 13:22:21  User : admin  Production\Delivery Manifests
+07/21/2023 13:31:01  User : admin  Production\Clean Shipping
+07/21/2023 13:31:10  User : admin  Production\Cart Packer
+07/21/2023 13:31:18  User : admin  Production\Clean Shipping
+07/21/2023 13:31:31  User : admin  Production\Cart Packer
+07/21/2023 13:33:31  User : admin  Production\Delivery Manifests
+07/21/2023 13:54:44  User : admin  LogOut
+07/21/2023 15:07:47  User : admin  User Login
+07/21/2023 15:07:53  User : admin  Production\Clean Shipping
+07/21/2023 15:08:05  User : admin  Production\Cart Packer
+07/21/2023 15:13:06  User : admin  User Login
+07/21/2023 15:13:13  User : admin  Production\Delivery Manifests
+07/21/2023 15:34:37  User : admin  LogOut
+07/21/2023 19:04:20  User : admin  User Login
+07/21/2023 19:16:58  User : admin  User Login
+07/21/2023 19:23:06  User : admin  Production\Clean Shipping
+07/21/2023 19:27:32  User : admin  Production\Delivery Manifests

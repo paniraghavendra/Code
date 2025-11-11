@@ -1,0 +1,29 @@
+
+2023/04/05 17:39:31 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/05 17:39:32 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/05 17:39:45 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-848356
+2023/04/05 17:39:45 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/05 17:39:49 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-848356
+2023/04/05 17:39:49 User: admin  [Next Item] button programatically clicked
+2023/04/05 17:39:51 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/05 17:39:53 User: admin  Quantity (Physical count): 1    Calc. net: 3.0 lbs.
+2023/04/05 17:39:54 User: admin  Cart weighed> Gross: 145 lbs. Tare: 142 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2023/04/05 17:40:03 User: admin  Item Deleted: Bathrobe
+2023/04/05 17:40:08 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/05 17:40:20 User: admin  Quantity (Physical count): 1    Calc. net: 1.0 lbs.
+2023/04/05 17:39:54 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/04/05 17:40:23 User: admin  Item Deleted: Bath towel (Test)
+
+2023/04/05 19:09:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/05 19:10:04 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/05 19:10:08 User: admin  Quantity (Physical count): 1    Calc. net: 1.0 lbs.
+2023/04/05 19:10:12 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/04/05 19:10:12 User: admin  Item Deleted: Bath towel (Test)
+2023/04/05 19:09:38 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/05 19:10:21 User: admin  [Next Item] button programatically clicked
+2023/04/05 19:10:23 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/04/05 19:10:30 User: admin  Cart weighed> Gross: 150 lbs. Tare: 142 lbs.    Actual net: 8 lbs.    Quantity (Estimated): 8
+2023/04/05 19:10:42 User: admin  Item Deleted: Bath towel (Test)
+
+2023/04/05 19:11:00 User: admin  Cart Packer program closed------------------------------------------------------

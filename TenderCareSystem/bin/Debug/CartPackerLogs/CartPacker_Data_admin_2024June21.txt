@@ -1,0 +1,11 @@
+
+2024/06/21 08:53:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/06/21 08:58:23 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/06/21 16:31:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/06/21 16:32:04 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2024/06/21 16:32:21 User: admin  Cart identified> #3998  Tare: 136 lbs.  Record: CS-996884
+2024/06/21 16:32:21 User: admin  [Next Item] button programatically clicked
+
+2024/06/21 16:33:04 User: admin  Cart Packer program closed------------------------------------------------------

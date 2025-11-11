@@ -1,0 +1,38 @@
+
+2024/02/09 13:18:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/02/09 13:18:53 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/09 13:19:18 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-958887
+2024/02/09 13:19:18 User: admin  [Next Item] button programatically clicked
+Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2024/02/09 13:19:32 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-958887
+2024/02/09 13:19:32 User: admin  [Next Item] button programatically clicked
+2024/02/09 13:19:34 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/02/09 13:19:38 User: admin  Cart weighed>  Tare: 142 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2024/02/09 13:19:38 User: admin  Item Deleted: Bath mat
+2024/02/09 13:19:39 User: admin   Cart #2343 cancelled
+
+2024/02/09 13:19:44 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/09 13:24:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/02/09 13:48:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/09 13:53:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/02/09 13:54:05 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/09 13:56:32 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/02/09 13:56:51 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/09 13:58:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/02/09 14:01:12 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/02/09 14:05:03 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/02/09 14:06:50 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/02/09 15:22:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/02/09 15:25:53 User: admin  Cart Packer program closed------------------------------------------------------

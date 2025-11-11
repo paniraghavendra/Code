@@ -1,0 +1,65 @@
+
+2021/02/26 11:52:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2021/02/26 17:16:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2021/02/26 17:16:36 User: admin  Linen type selected> New Linen
+2021/02/26 17:16:37 User: admin  Customer selected> Ace Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2021/02/26 17:17:48 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-669258
+2021/02/26 17:18:00 User: admin  [Next Item] button programatically clicked
+2021/02/26 17:18:02 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: New Linen
+2021/02/26 17:18:06 User: admin  Quantity (Physical count): 34    Calc. net: 102.0 lbs.
+2021/02/26 17:18:26 User: admin  Cart weighed> Gross: 100 lbs.  Tare: 0 lbs.    Actual net: 100 lbs.    % Diff: -2 %
+2021/02/26 17:18:32 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 100 lbs.    Cart Net: 100 lbs.    BCT Printed: 
+
+2021/02/26 17:20:40 User: admin  Ace Hotel  Cart ID kbd#-1    BCT Printed:    From <Plant> To Ace Hotel
+
+2021/02/26 17:20:40 User: admin  Cart Packer program continued~~~~~~Customer: Ace Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: New Linen~~~~~~
+2021/02/26 17:20:46 User: admin  Linen type selected> Hypoallergenic
+2021/02/26 17:20:52 User: admin  Customer selected> Ace Hotel
+2021/02/26 17:20:52 User: admin  Cost center selected> Rooms
+2021/02/26 17:20:46 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-669258
+2021/02/26 17:20:52 User: admin  [Next Item] button programatically clicked
+2021/02/26 17:20:54 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Hypoallergenic
+2021/02/26 17:20:56 User: admin  Quantity (Physical count): 5    Calc. net: 15.0 lbs.
+2021/02/26 17:20:58 User: admin  Cart weighed> Gross: 555 lbs. Tare: 0 lbs.    Actual net: 555    % Diff: 3600 %
+2021/02/26 17:21:05 User: admin  REASONABILITY TEST FAILED!!! 3600% Diff. exceeds +/- 45% limit
+                                 Selected item: Bathrobe    Quantity: 5    ACPW: 3.00    Calc. Net Wt: 15.0
+                                 Curr. Gross Wt: 555  Tare: 0 lbs.    Actual Net Wt: 555    % Diff: 3600 %
+2021/02/26 17:21:05 User: admin  Item: Bathrobe programmatically deleted
+2021/02/26 17:21:09 User: admin  [Next Item] button programatically clicked
+2021/02/26 17:21:09 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 
+
+2021/02/26 17:22:51 User: admin  Ace Hotel  Cart ID kbd#-1    BCT Printed:    From <Plant> To Ace Hotel
+
+2021/02/26 17:22:51 User: admin  Cart Packer program continued~~~~~~Customer: Ace Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Hypoallergenic~~~~~~
+2021/02/26 17:22:55 User: admin  Linen type selected> New Linen
+2021/02/26 17:23:02 User: admin  Customer selected> Ace Hotel
+2021/02/26 17:23:02 User: admin  Cost center selected> Rooms
+2021/02/26 17:23:02 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-669258
+2021/02/26 17:23:02 User: admin  [Next Item] button programatically clicked
+2021/02/26 17:23:03 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Quantity    Linen stage: New Linen
+2021/02/26 17:23:07 User: admin  Quantity (Physical count): 56    Calc. net: 50.4 lbs.
+2021/02/26 17:23:08 User: admin  Cart weighed> Gross: 100 lbs. Tare: 0 lbs.    Actual net: 100    % Diff: 98 %
+2021/02/26 17:23:12 User: admin  REASONABILITY TEST FAILED!!! 98% Diff. exceeds +/- 45% limit
+                                 Selected item: Bath mat    Quantity: 56    ACPW: 0.90    Calc. Net Wt: 50.4
+                                 Curr. Gross Wt: 100  Tare: 0 lbs.    Actual Net Wt: 100    % Diff: 98 %
+2021/02/26 17:23:12 User: admin  Item: Bath mat programmatically deleted
+2021/02/26 17:23:15 User: admin  [Next Item] button programatically clicked
+2021/02/26 17:23:15 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 
+
+2021/02/26 17:24:12 User: admin  Ace Hotel  Cart ID kbd#-1    BCT Printed:    From <Plant> To Ace Hotel
+
+2021/02/26 17:24:12 User: admin  Cart Packer program continued~~~~~~Customer: Ace Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: New Linen~~~~~~
+
+2021/02/26 17:37:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2021/02/26 17:37:15 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2021/02/26 18:06:06 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669259
+2021/02/26 18:06:10 User: admin  [Next Item] button programatically clicked
+2021/02/26 18:06:24 User: admin   Hanger bar added to cart - Tare Wt. = 107
+2021/02/26 18:06:25 User: admin   Hanger bar removed from cart
+2021/02/26 18:06:26 User: admin   Hanger bar added to cart - Tare Wt. = 107
+2021/02/26 18:06:27 User: admin   Hanger bar removed from cart
+2021/02/26 18:06:29 User: admin   Hanger bar added to cart - Tare Wt. = 107
+2021/02/26 18:06:19 User: admin  Item selected> Bath towel    ACPW: 1.56 lbs.    Bill by: Weight    Linen stage: Circulating
+2021/02/26 18:06:40 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 107 lbs.    Actual net: -107    Quantity (Estimated): 
+2021/02/26 18:06:40 User: admin  [Discard Item ] button clicked> 

@@ -1,0 +1,28 @@
+
+2025/07/08 18:53:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/08 18:53:45 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/08 18:54:02 User: admin  Cart identified> #3832  Tare: 121 lbs.  Record: CS-1142273
+2025/07/08 18:54:03 User: admin  [Next Item] button programatically clicked
+2025/07/08 18:54:16 User: admin  Item selected> Turn-down mat    ACPW: 0.24 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/08 18:54:19 User: admin  Quantity (Physical count): 10    Calc. net: 2.4 lbs.
+2025/07/08 18:54:32 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 121 lbs.    Actual net: -121    % Diff: 0 %
+2025/07/08 18:54:32 User: admin  [Next Cart] button clicked> Cart ID#3832    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 
+
+2025/07/08 18:54:35 User: admin  Four Seasons  Cart ID kbd#3832    CCT Printed:    From <Plant> To Four Seasons
+
+2025/07/08 18:54:35 User: admin  Cart Packer program continued~~~~~~Customer: Four Seasons~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/07/08 18:54:56 User: admin  Cost center selected> F&B 
+2025/07/08 18:55:19 User: admin  Customer selected> Four Seasons
+2025/07/08 18:54:56 User: admin  Cost center selected> F&B 
+2025/07/08 18:55:18 User: admin  Cart identified> #3832  Tare: 121 lbs.  Record: CS-1142273
+2025/07/08 18:55:19 User: admin  [Next Item] button programatically clicked
+2025/07/08 18:55:28 User: admin  Item selected> Round TC    ACPW: 5.86 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/08 18:55:33 User: admin  Quantity (Physical count): 10    Calc. net: 58.6 lbs.
+2025/07/08 18:55:36 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 121 lbs.    Actual net: 79 lbs.    % Diff: 35 %
+2025/07/08 18:56:17 User: admin  [Next Cart] button clicked> Cart ID#3832    Cart Gross: 200 lbs.    Cart Net: 79 lbs.    CCT Printed: 970231
+
+2025/07/08 18:56:31 User: admin  Four Seasons  Cart ID kbd#3832    CCT Printed: 970231   From <Plant> To Four Seasons
+
+2025/07/08 18:56:31 User: admin  Cart Packer program continued~~~~~~Customer: Four Seasons~~~~~~Cost Center: F&B~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/07/08 18:58:53 User: admin  Cart Packer program closed------------------------------------------------------

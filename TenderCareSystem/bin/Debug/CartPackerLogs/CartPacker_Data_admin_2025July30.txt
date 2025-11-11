@@ -1,0 +1,37 @@
+
+2025/07/30 01:42:22 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/30 01:42:24 User: admin  Customer selected> Renaissance Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/30 01:42:37 User: admin  Cost center selected> F&B 
+2025/07/30 01:42:51 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-1142279
+2025/07/30 01:42:52 User: admin  [Next Item] button programatically clicked
+2025/07/30 01:42:55 User: admin  Item selected> Fitted Felt Table Cover (Black)    ACPW: 6.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/30 01:42:58 User: admin  Quantity (Physical count): 10    Calc. net: 60.0 lbs.
+2025/07/30 01:43:11 User: admin  Cart weighed> Gross: 300 lbs. Tare: 143 lbs.    Actual net: 157    % Diff: 162 %
+2025/07/30 01:43:21 User: admin  REASONABILITY TEST FAILED!!! 162% Diff. exceeds +/- 50% limit
+                                 Selected item: Fitted Felt Table Cover (Black)    Quantity: 10    ACPW: 6.00    Calc. Net Wt: 60.0
+                                 Curr. Gross Wt: 300  Tare: 143 lbs.    Actual Net Wt: 157    % Diff: 162 %
+2025/07/30 01:43:21 User: admin  Item: Fitted Felt Table Cover (Black) programmatically deleted
+Customer selected> Renaissance Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/30 01:43:32 User: admin  [Next Item] button programatically clicked
+2025/07/30 01:43:34 User: admin  Item selected> Fitted Felt Table Cover (Black)    ACPW: 6.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/30 01:43:38 User: admin  Quantity (Physical count): 10    Calc. net: 60.0 lbs.
+2025/07/30 01:43:52 User: admin  Cart weighed> Gross: 210 lbs.  Tare: 143 lbs.    Actual net: 67 lbs.    % Diff: 12 %
+2025/07/30 01:44:15 User: admin  [Next Cart] button clicked> Cart ID#2377    Cart Gross: 210 lbs.    Cart Net: 67 lbs.    CCT Printed: 970237
+
+2025/07/30 01:44:27 User: admin  Renaissance Chicago  Cart ID kbd#2377    CCT Printed: 970237   From <Plant> To Renaissance Chicago
+
+2025/07/30 01:44:27 User: admin  Cart Packer program continued~~~~~~Customer: Renaissance Chicago~~~~~~Cost Center: F&B~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/07/30 01:44:32 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/07/30 14:41:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/30 14:42:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/07/30 16:05:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/30 16:07:37 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/07/30 16:15:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/07/30 16:16:57 User: admin  Cart Packer program closed------------------------------------------------------

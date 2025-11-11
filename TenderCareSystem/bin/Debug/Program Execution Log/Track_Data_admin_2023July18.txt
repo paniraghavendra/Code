@@ -1,0 +1,15 @@
+07/18/2023 07:35:51  User : admin  User Login
+07/18/2023 07:36:21  User : admin  User Login
+07/18/2023 07:37:23  User : admin  Production\Delivery Manifests
+07/18/2023 08:17:55  User : admin  User Login
+07/18/2023 08:18:08  User : admin  Production\Delivery Manifests
+07/18/2023 09:47:50  User : admin  User Login
+07/18/2023 09:47:56  User : admin  Production\Delivery Manifests
+07/18/2023 10:25:03  User : admin  User Login
+07/18/2023 10:25:09  User : admin  Production\Delivery Manifests
+07/18/2023 10:26:58  User : admin  User Login
+07/18/2023 10:27:01  User : admin  Production\Delivery Manifests
+07/18/2023 11:32:52  User : admin  User Login
+07/18/2023 11:32:57  User : admin  Production\Clean Shipping
+07/18/2023 18:03:01  User : admin  User Login
+07/18/2023 18:04:51  User : admin  Production\Delivery Manifests

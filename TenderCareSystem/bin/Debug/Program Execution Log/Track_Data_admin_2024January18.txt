@@ -1,0 +1,10 @@
+01/18/2024 02:20:15  User : admin  User Login
+01/18/2024 02:20:19  User : admin  Production\Cart Packer
+01/18/2024 02:24:29  User : admin  Production\Cart Packer
+01/18/2024 02:50:45  User : admin  LogOut
+01/18/2024 15:40:15  User : admin  User Login
+01/18/2024 15:41:41  User : admin  User Login
+01/18/2024 15:42:25  User : admin  Production\Reports\Clean Shipping
+01/18/2024 15:42:31  User : admin  Production\Cart Packer
+01/18/2024 15:48:32  User : admin  User Login
+01/18/2024 15:48:35  User : admin  Production\Cart Packer

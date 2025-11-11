@@ -1,0 +1,70 @@
+
+2019/05/29 17:40:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/29 17:40:42 User: admin  Customer selected> Trump    Default cost center: Rooms    Default linen stage: Circulating
+2019/05/29 17:40:58 User: admin  Cart identified> #1122  Tare: 135 lbs.  Record: CS-586726
+2019/05/29 17:41:03 User: admin  [Next Item] button programatically clicked
+2019/05/29 17:41:08 User: admin  Item selected> Bathrobe    ACPW: 3.7250 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/05/29 17:41:10 User: admin  Quantity (Physical count): 34    Calc. net: 126.6 lbs.
+2019/05/29 17:41:11 User: admin  Cart weighed> Gross: 254 lbs.  Tare: 135 lbs.    Actual net: 119 lbs.    % Diff: -6 %
+2019/05/29 17:41:48 User: admin  [Next Item ] button clicked> 
+2019/05/29 17:41:51 User: admin  Item selected> Bathrobe (Child)    ACPW: 1.5000 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/05/29 17:41:53 User: admin  Quantity (Physical count): 1    Calc. net: 1.5 lbs.
+2019/05/29 17:41:55 User: admin  Cart weighed> Gross: 256 lbs.    Prev. Gross: 254 lbs.    Actual net: 2 lbs.    % Diff: 33 %
+2019/05/29 17:42:30 User: admin  [Next Item ] button clicked> 
+2019/05/29 17:42:54 User: admin   Cart #1122 cancelled
+2019/05/29 17:42:58 User: admin  Item Deleted: Bathrobe (Child)
+2019/05/29 17:43:04 User: admin  Item Deleted: Bathrobe
+2019/05/29 17:43:06 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/05/29 18:00:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/29 18:00:19 User: admin  Customer selected> Park Hyatt    Default cost center: Rooms    Default linen stage: Circulating
+2019/05/29 18:00:40 User: admin  Cost center selected> F&B 
+2019/05/29 18:00:42 User: admin  Cart identified> #3145  Tare: 42 lbs.  Record: CS-586726
+2019/05/29 18:00:42 User: admin  [Next Item] button programatically clicked
+2019/05/29 18:01:02 User: admin  Item selected> Napkin    ACPW: 0.1510 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/05/29 18:01:05 User: admin  Quantity (Physical count): 325    Calc. net: 49.1 lbs.
+2019/05/29 18:01:07 User: admin  Cart weighed> Gross: 96 lbs.  Tare: 42 lbs.    Actual net: 54 lbs.    % Diff: 10 %
+2019/05/29 18:01:36 User: admin  [Next Item ] button clicked> 
+2019/05/29 18:01:40 User: admin  Item selected> Tablecloth (64 x 64)    ACPW: 1.3890 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/05/29 18:01:42 User: admin  Quantity (Physical count): 15    Calc. net: 20.8 lbs.
+2019/05/29 18:01:44 User: admin  Cart weighed> Gross: 114 lbs.    Prev. Gross: 96 lbs.    Actual net: 18 lbs.    % Diff: -13 %
+2019/05/29 18:02:18 User: admin  [Next Item ] button clicked> 
+2019/05/29 18:02:21 User: admin  Item selected> Kitchen rags    ACPW: 0.1000 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/05/29 18:02:22 User: admin  Quantity (Physical count): 5    Calc. net: 0.5 lbs.
+2019/05/29 18:03:07 User: admin  Cart weighed> Gross: 0 lbs.    Prev. Gross: 114 lbs.    Actual net: 18    % Diff: -13 %
+2019/05/29 18:04:12 User: admin  [Next Item ] button clicked> 
+2019/05/29 18:04:12 User: admin  Item Deleted: Kitchen rags
+2019/05/29 18:04:15 User: admin  Item Deleted: Tablecloth (64 x 64)
+2019/05/29 18:04:18 User: admin  Item Deleted: Napkin
+2019/05/29 18:04:21 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/05/29 18:42:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/29 18:42:41 User: admin  Customer selected> Marriott MM    Default cost center: Rooms    Default linen stage: Circulating
+2019/05/29 18:42:46 User: admin  Cart identified> #3366  Tare: 115 lbs.  Record: CS-586726
+2019/05/29 18:42:46 User: admin  [Next Item] button programatically clicked
+
+2019/05/29 20:46:50 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/29 20:46:51 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/05/29 20:46:56 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586726
+2019/05/29 20:46:56 User: admin  [Next Item] button programatically clicked
+
+2019/05/29 20:48:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/29 20:48:19 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/05/29 20:48:27 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586726
+2019/05/29 20:48:27 User: admin  [Next Item] button programatically clicked
+
+2019/05/29 21:13:21 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/29 21:13:22 User: admin  Customer selected> Trump    Default cost center: Rooms    Default linen stage: Circulating
+2019/05/29 21:13:32 User: admin  Cart identified> #2805  Tare: 133 lbs.  Record: CS-586726
+2019/05/29 21:13:32 User: admin  [Next Item] button programatically clicked
+
+2019/05/29 21:30:31 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/29 21:30:32 User: admin  Customer selected> Trump    Default cost center: Rooms    Default linen stage: Circulating
+2019/05/29 21:30:39 User: admin  Cart identified> #2805  Tare: 133 lbs.  Record: CS-586726
+2019/05/29 21:30:39 User: admin  [Next Item] button programatically clicked
+2019/05/29 21:31:35 User: admin   Cart #2805 cancelled
+2019/05/29 21:30:55 User: admin  Item selected> Bath mat    ACPW: 0.8000 lbs.    Bill by: Weight    Linen stage: Circulating
+Cart weighed> Gross: 0 lbs.  Tare: 133 lbs.    Actual net: 0    Quantity (Estimated): 
+2019/05/29 21:31:40 User: admin  [Next Item ] button clicked> 
+2019/05/29 21:31:41 User: admin  Item Deleted: Bath mat
+2019/05/29 21:34:54 User: admin  Cart Packer program closed------------------------------------------------------

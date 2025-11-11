@@ -1,0 +1,13 @@
+12/17/2024 1:47:17 PM  User : admin  User Login
+12/17/2024 2:41:58 PM  User : admin  User Login
+12/17/2024 2:42:06 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/17/2024 2:44:25 PM  User : admin  Production\Delivery Manifests
+12/17/2024 2:45:47 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/17/2024 3:11:58 PM  User : admin  LogOut
+12/17/2024 3:48:25 PM  User : admin  User Login
+12/17/2024 3:50:53 PM  User : admin  Customers\Editor
+12/17/2024 3:55:59 PM  User : admin  Production\Cart Packer
+12/17/2024 4:27:25 PM  User : admin  LogOut
+12/17/2024 7:49:27 PM  User : admin  User Login
+12/17/2024 7:50:02 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/17/2024 7:54:28 PM  User : admin  User Login

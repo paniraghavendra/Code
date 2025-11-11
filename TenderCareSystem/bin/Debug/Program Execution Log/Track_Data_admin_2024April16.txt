@@ -1,0 +1,9 @@
+04/16/2024 00:28:22  User : admin  User Login
+04/16/2024 00:28:28  User : admin  Production\Soil Receiving\Carts
+04/16/2024 00:36:42  User : admin  User Login
+04/16/2024 00:36:49  User : admin  Production\Soil Receiving\Carts
+04/16/2024 08:22:59  User : admin  User Login
+04/16/2024 08:23:02  User : admin  Production\Cart Packer
+04/16/2024 08:49:29  User : admin  LogOut
+04/16/2024 13:22:59  User : admin  User Login
+04/16/2024 13:23:07  User : admin  Production\Cart Packer

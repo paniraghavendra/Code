@@ -1,0 +1,19 @@
+09/07/2022 10:15:48  User : admin  User Login
+09/07/2022 10:15:50  User : admin  Production\Clean Shipping
+09/07/2022 10:56:37  User : admin  User Login
+09/07/2022 10:56:45  User : admin  Production\Soil Receiving\Carts
+09/07/2022 11:33:00  User : admin  User Login
+09/07/2022 11:33:03  User : admin  Production\Clean Shipping
+09/07/2022 11:34:18  User : admin  Production\Clean Shipping
+09/07/2022 11:35:02  User : admin  Production\Clean Shipping
+09/07/2022 11:39:18  User : admin  Production\Clean Shipping
+09/07/2022 11:43:16  User : admin  Production\Clean Shipping
+09/07/2022 11:50:30  User : admin  User Login
+09/07/2022 11:50:33  User : admin  Production\Clean Shipping
+09/07/2022 13:29:18  User : admin  User Login
+09/07/2022 13:29:32  User : admin  Production\Reports\Production Statistics 2
+09/07/2022 14:57:04  User : admin  Production\Clean Shipping
+09/07/2022 14:58:14  User : admin  Production\Clean Shipping
+09/07/2022 18:06:16  User : admin  Production\Reports\Production Statistics 2
+09/07/2022 19:28:24  User : admin  User Login
+09/07/2022 19:28:29  User : admin  Production\Reports\Production Statistics 2

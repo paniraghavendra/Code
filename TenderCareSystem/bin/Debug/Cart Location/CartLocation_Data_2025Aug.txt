@@ -1,0 +1,117 @@
+2025/08/05 02:09:10 User: admin  Cart ID#8307 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 02:09:10 User: admin  Cart ID#1125 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 02:09:10 User: admin  Cart ID#4842 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 02:09:10 User: admin  Cart ID#3592 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 02:09:10 User: admin  Cart ID#3751 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 02:09:10 User: admin  Cart ID#3941 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 02:09:10 User: admin  Cart ID#3913 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 02:09:10 User: admin  Cart ID#3870 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 02:09:10 User: admin  Cart ID#2125 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 02:09:10 User: admin  Cart ID#4729 From <Plant> To The St. Regis Chicago DM-300067
+2025/08/05 17:25:31 User: admin  Cart ID# From <Plant> To <Canceled> DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#2125 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#4729 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#3751 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#4842 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#8307 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#1125 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#3592 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#3941 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#3870 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 17:28:37 User: admin  Cart ID#3913 From <Plant> To The St. Regis Chicago DM-300068
+2025/08/05 20:36:54 User: admin  Cart ID#2377 From <Plant> To Renaissance Chicago DM-300099
+2025/08/05 20:38:00 User: admin  Cart ID#-2 From <Plant> To Langham DM-300070
+2025/08/05 20:38:00 User: admin  Cart ID#-3 From <Plant> To Langham DM-300070
+2025/08/05 20:38:00 User: admin  Cart ID#-1 From <Plant> To Langham DM-300070
+2025/08/07 01:32:21 User: admin  Cart ID#2004 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#2027 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#2485 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#2961 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#2966 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#2972 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#1357 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#1374 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#1391 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#5057 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#3013 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#3054 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#9534 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#8995 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#9547 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#8834 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#4073 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#3547 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#3553 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#3940 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:32:21 User: admin  Cart ID#3877 From <Plant> To Marriott MM DM-300071
+2025/08/07 01:37:22 User: admin  Cart ID#2004 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#2027 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#2485 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#2961 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#2966 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#2972 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#1357 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#1374 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#1391 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#5057 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#3013 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#3054 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#9534 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#8995 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#9547 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#8834 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#4073 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#3547 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#3553 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#3940 From <Plant> To Marriott MM DM-300072
+2025/08/07 01:37:22 User: admin  Cart ID#3877 From <Plant> To Marriott MM DM-300072
+2025/08/17 17:10:46 User: admin  Cart ID#1329 From <Plant> To Hyatt Regency McCormick Place DM-300073
+2025/08/17 17:10:46 User: admin  Cart ID#3002 From <Plant> To Hyatt Regency McCormick Place DM-300073
+2025/08/17 17:10:46 User: admin  Cart ID#3638 From <Plant> To Hyatt Regency McCormick Place DM-300073
+2025/08/17 17:10:46 User: admin  Cart ID#-1 From <Plant> To Hyatt Regency McCormick Place DM-300073
+2025/08/17 17:14:18 User: admin  Cart ID#2125 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/17 17:14:18 User: admin  Cart ID#4729 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/17 17:14:18 User: admin  Cart ID#3751 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/17 17:14:18 User: admin  Cart ID#4842 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/17 17:14:18 User: admin  Cart ID#8307 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/17 17:14:18 User: admin  Cart ID#1125 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/17 17:14:18 User: admin  Cart ID#3592 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/17 17:14:18 User: admin  Cart ID#3941 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/17 17:14:18 User: admin  Cart ID#3870 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/17 17:14:18 User: admin  Cart ID#3913 From <Plant> To The St. Regis Chicago DM-300074
+2025/08/18 15:46:32 User: admin  Cart ID#8307 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 15:46:32 User: admin  Cart ID#1125 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 15:46:32 User: admin  Cart ID#4842 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 15:46:32 User: admin  Cart ID#3592 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 15:46:32 User: admin  Cart ID#3751 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 15:46:32 User: admin  Cart ID#3941 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 15:46:32 User: admin  Cart ID#3913 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 15:46:32 User: admin  Cart ID#3870 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 15:46:32 User: admin  Cart ID#2125 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 15:46:32 User: admin  Cart ID#4729 From <Plant> To The St. Regis Chicago DM-300075
+2025/08/18 16:11:27 User: admin  Cart ID#3067 From <Plant> To Hyatt Regency O'Hare DM-300076
+2025/08/18 16:19:43 User: admin  Cart ID#3067 From <Plant> To Hyatt Regency O'Hare DM-300077
+2025/08/18 16:22:12 User: admin  Cart ID#8307 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:22:12 User: admin  Cart ID#1125 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:22:12 User: admin  Cart ID#4842 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:22:12 User: admin  Cart ID#3592 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:22:12 User: admin  Cart ID#3751 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:22:12 User: admin  Cart ID#3941 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:22:12 User: admin  Cart ID#3913 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:22:12 User: admin  Cart ID#3870 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:22:12 User: admin  Cart ID#2125 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:22:12 User: admin  Cart ID#4729 From <Plant> To The St. Regis Chicago DM-300078
+2025/08/18 16:24:51 User: admin  Cart ID#2454 From <Plant> To Westin O'Hare Rosemont DM-300079
+2025/08/18 16:24:51 User: admin  Cart ID#5048 From <Plant> To Westin O'Hare Rosemont DM-300079
+2025/08/22 16:53:46 User: admin  Cart ID#8307 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:53:46 User: admin  Cart ID#1125 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:53:46 User: admin  Cart ID#4842 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:53:46 User: admin  Cart ID#3592 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:53:46 User: admin  Cart ID#3751 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:53:46 User: admin  Cart ID#3941 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:53:46 User: admin  Cart ID#3913 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:53:46 User: admin  Cart ID#3870 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:53:46 User: admin  Cart ID#2125 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:53:46 User: admin  Cart ID#4729 From <Plant> To The St. Regis Chicago DM-300080
+2025/08/22 16:56:16 User: admin  Cart ID#3067 From <Plant> To Hyatt Regency O'Hare DM-300081
+2025/08/28 13:50:09 User: admin  Hyatt Regency McCormick Place  Cart ID#3079    CCT Printed: 970238  From <Plant> To Pending Manifest for Hyatt Regency McCormick Place

@@ -1,0 +1,37 @@
+
+2019/08/03 12:43:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/08/03 12:43:59 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/08/03 12:44:32 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/08/03 12:44:33 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/08/03 12:44:38 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586844
+2019/08/03 12:44:38 User: admin  [Next Item] button programatically clicked
+2019/08/03 12:44:42 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/08/03 12:44:44 User: admin  Quantity (Physical count): 50    Calc. net: 150.0 lbs.
+2019/08/03 12:44:49 User: admin  Cart weighed> Gross: 260 lbs.  Tare: 100 lbs.    Actual net: 160 lbs.    % Diff: 7 %
+2019/08/03 12:45:06 User: admin  [Next Item ] button clicked> 
+
+2019/08/03 12:46:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/08/03 12:46:38 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/08/03 12:46:47 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586844
+2019/08/03 12:46:52 User: admin  [Next Item] button programatically clicked
+
+2019/08/03 14:15:19 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/08/03 14:15:22 User: admin  Customer selected> The Hotel Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2019/08/03 14:15:51 User: admin  Cart identified> #2826  Tare: 126 lbs.  Record: CS-586844
+2019/08/03 14:15:53 User: admin  [Next Item] button programatically clicked
+2019/08/03 14:16:03 User: admin  Item selected> Duvet cover (Double)    ACPW: 2.60 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/08/03 14:16:06 User: admin  Quantity (Physical count): 104    Calc. net: 270.4 lbs.
+2019/08/03 14:18:38 User: admin  Cart weighed> Gross: 420 lbs. Tare: 126 lbs.    Actual net: 294 lbs.    % Diff: 0 %
+2019/08/03 14:19:59 User: admin  REASONABILITY TEST FAILED!!! -100% Diff. exceeds +/- 50% limit
+                                 Selected item: Duvet cover (Double)    Quantity: 104    ACPW: 2.60    Calc. Net Wt: 270.4
+                                 Curr. Gross Wt: 420  Tare: 126 lbs.    Actual Net Wt: 0    % Diff: -100 %
+2019/08/03 14:19:59 User: admin  Item: Duvet cover (Double) programmatically deleted
+Customer selected> The Hotel Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2019/08/03 14:20:23 User: admin  [Next Item] button programatically clicked
+2019/08/03 14:20:38 User: admin   Cart #2826 cancelled
+2019/08/03 14:20:26 User: admin  Item selected> Duvet cover (Double)    ACPW: 2.60 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/08/03 14:20:28 User: admin  Quantity (Physical count): 104    Calc. net: 270.4 lbs.
+2019/08/03 14:18:38 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 126 lbs.    Actual net: 294    % Diff: 0 %
+2019/08/03 14:20:45 User: admin  [Discard Item ] button clicked> 

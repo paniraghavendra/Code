@@ -1,0 +1,70 @@
+
+2024/01/23 15:25:10 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/23 15:25:17 User: admin  Customer selected> Viceroy    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/23 15:25:37 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-956001
+2024/01/23 15:25:38 User: admin  [Next Item] button programatically clicked
+2024/01/23 15:25:47 User: admin  Item selected> Pillow sham (Double)    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/23 15:25:52 User: admin  Quantity (Physical count): 63    Calc. net: 31.5 lbs.
+2024/01/23 15:25:56 User: admin  Cart weighed> Gross: 170 lbs. Tare: 100 lbs.    Actual net: 70    % Diff: 122 %
+2024/01/23 15:26:24 User: admin  REASONABILITY TEST FAILED!!! 122% Diff. exceeds +/- 50% limit
+                                 Selected item: Pillow sham (Double)    Quantity: 63    ACPW: 0.50    Calc. Net Wt: 31.5
+                                 Curr. Gross Wt: 170  Tare: 100 lbs.    Actual Net Wt: 70    % Diff: 122 %
+2024/01/23 15:26:24 User: admin  Item: Pillow sham (Double) programmatically deleted
+
+2024/01/23 15:26:28 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/23 15:26:31 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/23 15:26:36 User: admin  Customer selected> Viceroy    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/23 15:26:48 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-956001
+2024/01/23 15:26:49 User: admin  [Next Item] button programatically clicked
+2024/01/23 15:26:57 User: admin  Item selected> Pillow slip (Double)    ACPW: 0.35 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/01/23 15:27:19 User: admin  Cart weighed> Gross: 163 lbs. Tare: 100 lbs.    Actual net: 63 lbs.    Quantity (Estimated): 180
+2024/01/23 15:28:10 User: admin  Item Deleted: Pillow slip (Double)
+
+2024/01/23 15:28:11 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/23 15:28:16 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/23 15:28:17 User: admin  Customer selected> Viceroy    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/23 15:28:30 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-956001
+2024/01/23 15:28:31 User: admin  [Next Item] button programatically clicked
+2024/01/23 15:28:37 User: admin  Item selected> Pillow sham (Double)    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/23 15:28:48 User: admin  Quantity (Physical count): 126    Calc. net: 63.0 lbs.
+2024/01/23 15:28:59 User: admin  Cart weighed> Gross: 165 lbs. Tare: 100 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/01/23 15:41:22 User: admin  Item Deleted: Pillow sham (Double)
+
+2024/01/23 15:41:24 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/23 15:41:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/23 15:41:29 User: admin  Customer selected> Viceroy    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/23 15:41:41 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-956001
+2024/01/23 15:41:41 User: admin  [Next Item] button programatically clicked
+2024/01/23 15:41:47 User: admin  Item selected> Pillow sham (Double)    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/23 15:41:52 User: admin  Quantity (Physical count): 123    Calc. net: 61.5 lbs.
+2024/01/23 15:41:54 User: admin  Cart weighed> Gross: 165 lbs. Tare: 100 lbs.    Actual net: 65 lbs.    % Diff: 6 %
+2024/01/23 15:45:07 User: admin  Item Deleted: Pillow sham (Double)
+
+2024/01/23 15:45:09 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/23 15:45:13 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/23 15:45:18 User: admin  Customer selected> Viceroy    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/23 15:45:38 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-956001
+2024/01/23 15:45:38 User: admin  [Next Item] button programatically clicked
+
+2024/01/23 15:52:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/23 15:52:19 User: admin  Customer selected> Viceroy    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/23 15:52:32 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-956001
+2024/01/23 15:52:33 User: admin  [Next Item] button programatically clicked
+2024/01/23 15:52:40 User: admin  Item selected> Pillow sham (Double)    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/01/23 15:52:51 User: admin  Quantity (Physical count): 63    Calc. net: 31.5 lbs.
+2024/01/23 15:52:53 User: admin  Cart weighed> Gross: 165 lbs. Tare: 100 lbs.    Actual net: 65    % Diff: 106 %
+2024/01/23 15:53:11 User: admin  REASONABILITY TEST FAILED!!! 106% Diff. exceeds +/- 50% limit
+                                 Selected item: Pillow sham (Double)    Quantity: 63    ACPW: 0.50    Calc. Net Wt: 31.5
+                                 Curr. Gross Wt: 165  Tare: 100 lbs.    Actual Net Wt: 65    % Diff: 106 %
+2024/01/23 15:53:11 User: admin  Item: Pillow sham (Double) programmatically deleted
+
+2024/01/23 15:53:19 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/23 15:53:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/23 15:53:30 User: admin  Customer selected> Viceroy    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/23 15:53:50 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-956001
+2024/01/23 15:53:51 User: admin  [Next Item] button programatically clicked

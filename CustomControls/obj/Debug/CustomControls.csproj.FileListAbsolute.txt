@@ -1,0 +1,143 @@
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\bin\Debug\CustomControls.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\bin\Debug\CustomControls.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomBaseLookupTextBox.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomButton.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckBox.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckedListBox.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomComboBox.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDataGridView.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDateTimePicker.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBox.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBoxWithFourDecimals.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomLabel.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListBox.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListView.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBox.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBoxWODefaultValue.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomRadioButton.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTextbox.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTimePicker.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomMultilineTextBox.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.csproj.GenerateResource.Cache
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CustomControls\obj\Debug\CustomControls.csprojResolveAssemblyReference.cache
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\bin\Debug\CustomControls.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\bin\Debug\CustomControls.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomBaseLookupTextBox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomButton.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckBox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckedListBox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomComboBox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDataGridView.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDateTimePicker.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBoxWithFourDecimals.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomLabel.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListBox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListView.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBoxWODefaultValue.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomRadioButton.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTextbox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTimePicker.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomMultilineTextBox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.csproj.GenerateResource.Cache
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\CustomControls\obj\Debug\CustomControls.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\bin\Debug\CustomControls.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\bin\Debug\CustomControls.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomBaseLookupTextBox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomButton.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckBox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckedListBox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomComboBox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDataGridView.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDateTimePicker.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBoxWithFourDecimals.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomLabel.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListBox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListView.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBoxWODefaultValue.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomRadioButton.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTextbox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTimePicker.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomMultilineTextBox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.csproj.GenerateResource.Cache
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\CustomControls\obj\Debug\CustomControls.csprojResolveAssemblyReference.cache
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\bin\Debug\CustomControls.dll
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\bin\Debug\CustomControls.pdb
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.csprojResolveAssemblyReference.cache
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomBaseLookupTextBox.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomButton.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckBox.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckedListBox.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomComboBox.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDataGridView.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDateTimePicker.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBox.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBoxWithFourDecimals.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomLabel.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListBox.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListView.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBox.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBoxWODefaultValue.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomRadioButton.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTextbox.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTimePicker.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomMultilineTextBox.resources
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.csproj.GenerateResource.Cache
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.dll
+C:\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\bin\Debug\CustomControls.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\bin\Debug\CustomControls.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomBaseLookupTextBox.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomButton.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckBox.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckedListBox.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomComboBox.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDataGridView.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDateTimePicker.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBox.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBoxWithFourDecimals.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomLabel.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListBox.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListView.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBox.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBoxWODefaultValue.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomRadioButton.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTextbox.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTimePicker.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomMultilineTextBox.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.csproj.GenerateResource.Cache
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.csprojResolveAssemblyReference.cache
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\bin\Debug\CustomControls.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\bin\Debug\CustomControls.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomBaseLookupTextBox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomButton.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckBox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomCheckedListBox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomComboBox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDataGridView.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDateTimePicker.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomDecimalTextBoxWithFourDecimals.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomLabel.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListBox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomListView.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomNumericTextBoxWODefaultValue.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomRadioButton.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTextbox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomTimePicker.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.CustomMultilineTextBox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.csproj.GenerateResource.Cache
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\CustomControls\obj\Debug\CustomControls.csprojResolveAssemblyReference.cache

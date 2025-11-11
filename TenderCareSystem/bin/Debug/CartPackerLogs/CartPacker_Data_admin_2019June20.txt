@@ -1,0 +1,263 @@
+
+2019/06/20 14:02:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/06/20 14:03:00 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 14:03:16 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 14:03:18 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 14:03:23 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586796
+2019/06/20 14:03:24 User: admin  [Next Item] button programatically clicked
+2019/06/20 14:03:29 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 14:03:33 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 14:03:46 User: admin  [Next Item ] button clicked> 
+2019/06/20 14:03:51 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 14:05:36 User: admin  Cart weighed> Gross: 500 lbs.    Prev. Gross: 444 lbs.    Actual net: 56 lbs.    Quantity (Estimated): 47
+2019/06/20 14:05:54 User: admin  [Next Item ] button clicked> 
+2019/06/20 14:05:59 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/20 14:06:05 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2019/06/20 14:06:10 User: admin  Cart weighed> Gross: 535 lbs.    Prev. Gross: 500 lbs.    Actual net: 35 lbs.    % Diff: 17 %
+2019/06/20 14:06:22 User: admin  [Next Item ] button clicked> 
+2019/06/20 14:06:33 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 535 lbs.    Cart Net: 435 lbs.    CCT Printed: 414752
+
+2019/06/20 14:08:54 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 14:08:57 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 14:09:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 14:09:15 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 14:09:20 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586797
+2019/06/20 14:09:21 User: admin  [Next Item] button programatically clicked
+2019/06/20 14:09:30 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 14:09:34 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 14:09:39 User: admin  [Next Item ] button clicked> 
+2019/06/20 14:09:43 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 14:09:50 User: admin  Cart weighed> Gross: 500 lbs.    Prev. Gross: 444 lbs.    Actual net: 56 lbs.    Quantity (Estimated): 47
+2019/06/20 14:09:55 User: admin  [Next Item ] button clicked> 
+2019/06/20 14:09:58 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/20 14:10:02 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2019/06/20 14:10:05 User: admin  Cart weighed> Gross: 535 lbs.    Prev. Gross: 500 lbs.    Actual net: 35 lbs.    % Diff: 17 %
+2019/06/20 14:10:13 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 535 lbs.    Cart Net: 435 lbs.    CCT Printed: 414753
+
+2019/06/20 14:10:26 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 14:10:54 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 14:10:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/06/20 14:11:00 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 14:11:09 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 14:11:10 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 14:11:14 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586798
+2019/06/20 14:11:16 User: admin  [Next Item] button programatically clicked
+2019/06/20 14:11:27 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 14:11:32 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 14:11:39 User: admin  [Next Item ] button clicked> 
+2019/06/20 14:11:47 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 14:11:52 User: admin  Cart weighed> Gross: 500 lbs.    Prev. Gross: 444 lbs.    Actual net: 56 lbs.    Quantity (Estimated): 47
+2019/06/20 14:12:03 User: admin  [Next Item ] button clicked> 
+2019/06/20 14:12:07 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/20 14:12:14 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2019/06/20 14:12:17 User: admin  Cart weighed> Gross: 535 lbs.    Prev. Gross: 500 lbs.    Actual net: 35 lbs.    % Diff: 17 %
+2019/06/20 14:12:27 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 535 lbs.    Cart Net: 435 lbs.    CCT Printed: 414754
+
+2019/06/20 14:16:23 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 14:16:25 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 14:18:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 14:19:00 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 14:19:05 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586799
+2019/06/20 14:19:07 User: admin  [Next Item] button programatically clicked
+2019/06/20 14:19:13 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/20 14:19:17 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2019/06/20 14:19:20 User: admin  Cart weighed> Gross: 125 lbs.  Tare: 100 lbs.    Actual net: 25 lbs.    % Diff: -17 %
+2019/06/20 14:19:33 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 125 lbs.    Cart Net: 25 lbs.    CCT Printed: 414755
+
+2019/06/20 14:39:41 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 15:13:09 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/06/20 15:13:11 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 15:13:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 15:13:25 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 15:13:33 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586800
+2019/06/20 15:13:34 User: admin  [Next Item] button programatically clicked
+2019/06/20 15:13:38 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 15:13:43 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 15:13:51 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414756
+
+2019/06/20 15:14:04 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 15:26:15 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 15:26:17 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 15:26:21 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586801
+2019/06/20 15:26:22 User: admin  [Next Item] button programatically clicked
+2019/06/20 15:26:27 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 15:26:30 User: admin  Cart weighed> Gross: 344 lbs.  Tare: 100 lbs.    Actual net: 244 lbs.    Quantity (Estimated): 718
+2019/06/20 15:26:38 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 344 lbs.    Cart Net: 244 lbs.    CCT Printed: 414757
+
+2019/06/20 15:26:50 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 15:27:09 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 15:28:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 15:28:05 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 15:28:10 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586802
+2019/06/20 15:28:11 User: admin  [Next Item] button programatically clicked
+2019/06/20 15:28:15 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 15:28:20 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 15:28:25 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414758
+
+2019/06/20 15:28:35 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 15:47:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 15:47:57 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 15:48:05 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586803
+2019/06/20 15:48:07 User: admin  [Next Item] button programatically clicked
+2019/06/20 15:48:11 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 15:48:16 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 15:48:27 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414759
+
+2019/06/20 15:48:40 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2019/06/20 15:50:00 User: admin  Customer selected> Test Customer      Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 15:50:07 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586803
+2019/06/20 15:50:09 User: admin  [Next Item] button programatically clicked
+2019/06/20 15:50:14 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 15:50:29 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 15:50:36 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414760
+
+2019/06/20 15:50:47 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer  ~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 16:00:16 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 16:00:29 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 16:00:31 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 16:00:49 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586805
+2019/06/20 16:00:52 User: admin  [Next Item] button programatically clicked
+2019/06/20 16:01:04 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Quantity    Linen stage: Hypoallergenic
+2019/06/20 16:01:25 User: admin  Quantity (Physical count): 1110    Calc. net: 377.4 lbs.
+2019/06/20 16:01:32 User: admin  Cart weighed> Gross: 480 lbs.  Tare: 100 lbs.    Actual net: 380 lbs.    % Diff: 1 %
+2019/06/20 16:02:02 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 480 lbs.    Cart Net: 380 lbs.    CCT Printed: 414761
+
+2019/06/20 16:02:12 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Hypoallergenic~~~~~~
+
+2019/06/20 16:06:10 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 16:33:06 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 16:33:07 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 16:33:11 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586806
+2019/06/20 16:33:13 User: admin  [Next Item] button programatically clicked
+2019/06/20 16:33:20 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 16:33:27 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 16:33:36 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414762
+
+2019/06/20 16:33:47 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 16:42:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 16:42:19 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 16:42:24 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586807
+2019/06/20 16:42:25 User: admin  [Next Item] button programatically clicked
+2019/06/20 16:42:29 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 16:42:33 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 16:42:42 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414763
+
+2019/06/20 16:42:53 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 17:25:24 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 17:26:15 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 17:26:16 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 17:26:20 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586808
+2019/06/20 17:26:22 User: admin  [Next Item] button programatically clicked
+2019/06/20 17:26:26 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 17:26:31 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 17:26:40 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414764
+
+2019/06/20 17:26:50 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2019/06/20 17:27:26 User: admin  Customer selected> Test Customer
+2019/06/20 17:27:26 User: admin  Cost center selected> Rooms
+2019/06/20 17:27:25 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586808
+2019/06/20 17:27:26 User: admin  [Next Item] button programatically clicked
+2019/06/20 17:27:30 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 17:27:35 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 17:27:40 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414765
+
+2019/06/20 17:27:50 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/06/20 17:30:43 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 17:41:46 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 17:41:47 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 17:41:52 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586810
+2019/06/20 17:41:55 User: admin  [Next Item] button programatically clicked
+2019/06/20 17:42:00 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/20 17:42:16 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/20 17:42:28 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414766
+
+2019/06/20 17:42:39 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2019/06/20 17:44:24 User: admin  Customer selected> Test Customer
+2019/06/20 17:44:24 User: admin  Cost center selected> Rooms
+2019/06/20 17:44:21 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586810
+2019/06/20 17:44:24 User: admin  [Next Item] button programatically clicked
+2019/06/20 17:44:28 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Quantity    Linen stage: Soil Counts
+2019/06/20 17:44:34 User: admin  Quantity (Physical count): 444    Calc. net: 151.0 lbs.
+2019/06/20 17:44:45 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 100 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2019/06/20 17:44:45 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 414766
+
+2019/06/20 17:44:52 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Soil Counts~~~~~~
+2019/06/20 17:45:00 User: admin  Customer selected> Test Customer
+2019/06/20 17:45:00 User: admin  Cost center selected> Rooms
+2019/06/20 17:45:00 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586810
+2019/06/20 17:45:00 User: admin  [Next Item] button programatically clicked
+2019/06/20 17:45:04 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Quantity    Linen stage: Soil Counts
+2019/06/20 17:45:19 User: admin  Quantity (Physical count): 1110    Calc. net: 377.4 lbs.
+2019/06/20 17:45:25 User: admin  Cart weighed> Gross: 480 lbs.  Tare: 100 lbs.    Actual net: 380 lbs.    % Diff: 1 %
+2019/06/20 17:45:35 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 480 lbs.    Cart Net: 380 lbs.    CCT Printed: 414767
+
+2019/06/20 17:45:45 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Soil Counts~~~~~~
+
+2019/06/20 17:49:13 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 17:49:14 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 17:49:26 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586812
+2019/06/20 17:49:28 User: admin  [Next Item] button programatically clicked
+2019/06/20 17:49:33 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Quantity    Linen stage: Soil Counts
+2019/06/20 17:49:49 User: admin  Quantity (Physical count): 1110    Calc. net: 377.4 lbs.
+2019/06/20 17:49:53 User: admin  Cart weighed> Gross: 480 lbs.  Tare: 100 lbs.    Actual net: 380 lbs.    % Diff: 1 %
+2019/06/20 17:50:04 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 480 lbs.    Cart Net: 380 lbs.    CCT Printed: 414768
+
+2019/06/20 17:50:14 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Soil Counts~~~~~~
+2019/06/20 18:06:35 User: admin  Customer selected> Test Customer
+2019/06/20 18:06:35 User: admin  Cost center selected> Rooms
+2019/06/20 18:06:34 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586812
+2019/06/20 18:06:35 User: admin  [Next Item] button programatically clicked
+2019/06/20 18:06:40 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Quantity    Linen stage: Hypoallergenic
+2019/06/20 18:06:47 User: admin  Quantity (Physical count): 1110    Calc. net: 377.4 lbs.
+2019/06/20 18:06:51 User: admin  Cart weighed> Gross: 480 lbs.  Tare: 100 lbs.    Actual net: 380 lbs.    % Diff: 1 %
+2019/06/20 18:07:10 User: admin  [Next Item ] button clicked> 
+2019/06/20 18:07:22 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Quantity    Linen stage: Hypoallergenic
+2019/06/20 18:07:29 User: admin  Quantity (Physical count): 50    Calc. net: 60.0 lbs.
+2019/06/20 18:07:35 User: admin  Cart weighed> Gross: 550 lbs.    Prev. Gross: 480 lbs.    Actual net: 70 lbs.    % Diff: 17 %
+2019/06/20 18:07:53 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 550 lbs.    Cart Net: 450 lbs.    CCT Printed: 414769
+
+2019/06/20 18:08:04 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Hypoallergenic~~~~~~
+
+2019/06/20 18:08:57 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/20 18:11:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/20 18:11:49 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/20 18:11:58 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586814
+2019/06/20 18:12:00 User: admin  [Next Item] button programatically clicked
+2019/06/20 18:12:03 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Quantity    Linen stage: Hypoallergenic
+2019/06/20 18:12:09 User: admin  Quantity (Physical count): 1110    Calc. net: 377.4 lbs.
+2019/06/20 18:12:11 User: admin  Cart weighed> Gross: 480 lbs.  Tare: 100 lbs.    Actual net: 380 lbs.    % Diff: 1 %
+2019/06/20 18:12:20 User: admin  [Next Item ] button clicked> 
+2019/06/20 18:12:22 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Quantity    Linen stage: Hypoallergenic
+2019/06/20 18:12:26 User: admin  Quantity (Physical count): 50    Calc. net: 60.0 lbs.
+2019/06/20 18:12:32 User: admin  Cart weighed> Gross: 550 lbs.    Prev. Gross: 480 lbs.    Actual net: 70 lbs.    % Diff: 17 %
+2019/06/20 18:12:54 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 550 lbs.    Cart Net: 450 lbs.    CCT Printed: 414770
+
+2019/06/20 18:13:04 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Hypoallergenic~~~~~~
+
+2019/06/20 18:14:32 User: admin  Cart Packer program closed------------------------------------------------------

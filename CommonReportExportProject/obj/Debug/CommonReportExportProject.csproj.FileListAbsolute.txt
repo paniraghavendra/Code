@@ -1,0 +1,97 @@
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe.config
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.pdb
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\BarcodeLib.dll
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\CustomControls.dll
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\Entities.dll
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\itextsharp.dll
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\TCIS.exe
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\Entities.pdb
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\TCIS.pdb
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\bin\Debug\CustomControls.pdb
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csprojResolveAssemblyReference.cache
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.Properties.Resources.resources
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csproj.GenerateResource.Cache
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.exe
+E:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.pdb
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe.config
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.pdb
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\BarcodeLib.dll
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\CustomControls.dll
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\Entities.dll
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\itextsharp.dll
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\TCIS.exe
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\Newtonsoft.Json.dll
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\Entities.pdb
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\TCIS.pdb
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\CustomControls.pdb
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\bin\Debug\Newtonsoft.Json.xml
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csprojResolveAssemblyReference.cache
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.Properties.Resources.resources
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csproj.GenerateResource.Cache
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.exe
+E:\Tender Care GITLAB\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe.config
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\BarcodeLib.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\CustomControls.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\Entities.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\itextsharp.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\TCIS.exe
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\Newtonsoft.Json.dll
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\Entities.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\TCIS.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\CustomControls.pdb
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\bin\Debug\Newtonsoft.Json.xml
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csprojResolveAssemblyReference.cache
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.Properties.Resources.resources
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csproj.GenerateResource.Cache
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.exe
+E:\TenderCare_BeforeEntityChanges\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe.config
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\BarcodeLib.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\CustomControls.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\Entities.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\itextsharp.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\TCIS.exe
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\Newtonsoft.Json.dll
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\Entities.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\TCIS.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\CustomControls.pdb
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\bin\Debug\Newtonsoft.Json.xml
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csprojResolveAssemblyReference.cache
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.Properties.Resources.resources
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csproj.GenerateResource.Cache
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.exe
+E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe.config
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.exe
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\CommonReportExportProject.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\BarcodeLib.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\CustomControls.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\Entities.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\itextsharp.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\TCIS.exe
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\DocumentFormat.OpenXml.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\Newtonsoft.Json.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\Entities.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\TCIS.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\CustomControls.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\DocumentFormat.OpenXml.xml
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\bin\Debug\Newtonsoft.Json.xml
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csprojResolveAssemblyReference.cache
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.Properties.Resources.resources
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.csproj.GenerateResource.Cache
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.exe
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\CommonReportExportProject\obj\Debug\CommonReportExportProject.pdb

@@ -1,0 +1,13 @@
+06/20/2023 10:39:14  User : admin  User Login
+06/20/2023 10:39:18  User : admin  Production\Delivery Manifests
+06/20/2023 11:36:21  User : admin  LogOut
+06/20/2023 14:15:42  User : admin  User Login
+06/20/2023 14:15:50  User : admin  Production\Delivery Manifests
+06/20/2023 18:06:58  User : admin  User Login
+06/20/2023 18:07:03  User : admin  Production\Delivery Manifests
+06/20/2023 18:31:35  User : admin  LogOut
+06/20/2023 18:32:19  User : admin  User Login
+06/20/2023 18:32:41  User : admin  Production\Delivery Manifests
+06/20/2023 18:53:49  User : admin  LogOut
+06/20/2023 22:42:32  User : admin  User Login
+06/20/2023 22:43:22  User : admin  Production\Delivery Manifests

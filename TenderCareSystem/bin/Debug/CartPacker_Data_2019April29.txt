@@ -1,0 +1,15 @@
+
+Date : 4/29/2019 5:25:40 PM    OC-Number : OC - 586732    Cart ID : 9999    Customer : Test Customer    Division : Rooms
+
+Date : 4/29/2019 5:26:54 PM    OC-Number : OC - 586732    Cart ID : 9999    Customer : Test Customer    Division : Rooms
+
+Item : Hand towel (Test)  Type :  No   Est. Qty : 1,012  Physical Cnt : 0   Gross Wt : 444  Cal wt : 0   Actual wt : 344  % Diff : 
+____________________________________[Next Item] <Enter>_____________________________________________________
+
+Item : Bath towel (Test)  Type :  No   Est. Qty : 47  Physical Cnt : 0   Gross Wt : 500  Cal wt : 0   Actual wt : 56  % Diff : 
+____________________________________[Next Item] <Enter>_____________________________________________________
+
+___[Next Cart] <Enter>__________________________________________________________________________________
+
+Tot. Gross Wt : 500    Tare Wt : 100    Total Net Wt : 400
+===================================End=======================================================================

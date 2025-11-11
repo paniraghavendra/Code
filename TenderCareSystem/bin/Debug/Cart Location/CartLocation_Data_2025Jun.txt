@@ -1,0 +1,54 @@
+2025/06/23 17:40:38 User: admin  Cart ID#-1 From <Plant> To Westin O'Hare Rosemont DM-298795
+2025/06/25 13:58:00 User: admin  Cart ID#3924 From AC Chicago Hotel To <Plant> SR-335810
+2025/06/25 14:01:13 User: admin  Cart ID#2877 From AC Chicago Hotel To <Plant> SR-335811
+2025/06/25 14:18:08 User: admin  AC Chicago Hotel  Cart ID#3924    CCT Printed: 970217  From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/06/25 14:31:55 User: admin  Cart ID#3924 From <Plant> To AC Chicago Hotel DM-300042
+2025/06/25 14:44:44 User: admin  AC Chicago Hotel  Cart ID#2877    CCT Printed: 970218  From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/06/25 14:47:23 User: admin  Cart ID#2877 From <Plant> To AC Chicago Hotel DM-300043
+2025/06/25 14:47:23 User: admin  Cart ID#3621 From <Plant> To AC Chicago Hotel DM-300043
+2025/06/25 15:15:13 User: admin  Cart ID#3621 From Four Seasons To <Plant> SR-335812
+2025/06/25 15:23:19 User: admin  Four Seasons  Cart ID#3621    CCT Printed:   From <Plant> To Pending Manifest for Four Seasons
+2025/06/25 15:26:12 User: admin  Four Seasons  Cart ID#2655    CCT Printed: 970220  From <Plant> To Pending Manifest for Four Seasons
+2025/06/25 15:27:54 User: admin  Cart ID#2655 From <Plant> To Four Seasons DM-300044
+2025/06/26 15:05:14 User: admin  JW Marriott  Cart ID#2877    CCT Printed: 970221  From <Plant> To Pending Manifest for JW Marriott
+2025/06/26 15:06:34 User: admin  Cart ID#2877 From <Plant> To JW Marriott DM-300045
+2025/06/26 15:17:25 User: admin  Cart ID#2485 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#3940 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#3877 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#1357 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#4073 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#8995 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#9547 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#5057 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#8834 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#2961 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#3553 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#2004 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#2966 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#9534 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#3054 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#2027 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#3013 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#3547 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#2972 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#1374 From <Plant> To Marriott MM DM-300046
+2025/06/26 15:17:25 User: admin  Cart ID#1391 From <Plant> To Marriott MM DM-300046
+2025/06/26 17:59:36 User: admin  EcoBrite  Cart ID#3424    CCT Printed: 970222  From <Plant> To Pending Manifest for EcoBrite
+2025/06/26 18:01:45 User: admin  Cart ID#3424 From <Plant> To EcoBrite DM-300047
+2025/06/27 15:40:15 User: admin  21C Museum Hotel  Cart ID#2877    CCT Printed: 970223  From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/06/27 15:41:14 User: admin  Cart ID#2877 From <Plant> To 21C Museum Hotel DM-300048
+2025/06/27 15:44:50 User: admin  AC Chicago Hotel  Cart ID#2877    CCT Printed:   From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/06/27 15:48:13 User: admin  Chicago Athletic Club  Cart ID#2877    CCT Printed:   From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/06/27 15:50:10 User: admin  AC Chicago Hotel  Cart ID#2877    CCT Printed:   From <Plant> To Pending Manifest for AC Chicago Hotel
+2025/06/27 15:52:56 User: admin  21C Museum Hotel  Cart ID#2877    CCT Printed: 970224  From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/06/27 15:53:35 User: admin  Cart ID#2877 From <Plant> To 21C Museum Hotel DM-300049
+2025/06/27 15:56:11 User: admin  Chicago Athletic Club  Cart ID#2877    CCT Printed: 970225  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/06/27 15:56:44 User: admin  Cart ID#2877 From <Plant> To Chicago Athletic Club DM-300050
+2025/06/30 14:25:26 User: admin  21C Museum Hotel  Cart ID#-1    BCT Printed: 970226  From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/06/30 14:54:35 User: admin  21C Museum Hotel  Cart ID#2788    CCT Printed:   From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/06/30 14:58:08 User: admin  JW Marriott  Cart ID#2788    CCT Printed: 970227  From <Plant> To Pending Manifest for JW Marriott
+2025/06/30 15:09:02 User: admin  Cart ID#2788 From <Plant> To JW Marriott DM-300051
+2025/06/30 16:39:55 User: admin  21C Museum Hotel  Cart ID#2788    CCT Printed:   From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/06/30 16:43:32 User: admin  21C Museum Hotel  Cart ID#2788    CCT Printed: 970228  From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/06/30 16:44:21 User: admin  Cart ID#-1 From <Plant> To 21C Museum Hotel DM-300052
+2025/06/30 16:44:21 User: admin  Cart ID#2788 From <Plant> To 21C Museum Hotel DM-300052

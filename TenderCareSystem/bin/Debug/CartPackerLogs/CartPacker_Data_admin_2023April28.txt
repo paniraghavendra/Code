@@ -1,0 +1,70 @@
+
+2023/04/28 13:53:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/28 13:53:54 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/28 13:54:18 User: admin  Cart identified> #2387  Tare: 143 lbs.  Record: CS-848377
+2023/04/28 13:54:19 User: admin  [Next Item] button programatically clicked
+2023/04/28 13:54:22 User: admin  Item selected> Bath towel    ACPW: 1.22 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/04/28 13:54:24 User: admin  Cart weighed> Gross: 145 lbs.  Tare: 143 lbs.    Actual net: 2 lbs.    Quantity (Estimated): 2
+2023/04/28 13:54:29 User: admin  [Next Cart] button clicked> Cart ID#2387    Cart Gross: 145 lbs.    Cart Net: 2 lbs.    CCT Printed: 676334
+
+2023/04/28 13:54:48 User: admin  Hyatt MM  Cart ID kbd#2387    CCT Printed: 676334   From <Plant> To Hyatt MM
+
+2023/04/28 13:54:48 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/04/28 13:55:36 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/28 18:28:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/04/28 18:40:45 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/28 19:46:10 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/04/28 19:58:52 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/28 20:31:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/04/28 20:32:48 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/28 20:35:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/28 20:37:10 User: admin  Customer selected> Hyatt Regency O'Hare    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/28 20:37:23 User: admin  Cart identified> #1358  Tare: 123 lbs.  Record: CS-848378
+2023/04/28 20:37:35 User: admin  [Next Item] button programatically clicked
+2023/04/28 20:37:38 User: admin  Item selected> Bath mat    ACPW: 0.73 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/04/28 20:37:44 User: admin  Cart weighed> Gross: 124 lbs.  Tare: 123 lbs.    Actual net: 1 lbs.    Quantity (Estimated): 1
+2023/04/28 20:37:48 User: admin  [Next Cart] button clicked> Cart ID#1358    Cart Gross: 124 lbs.    Cart Net: 1 lbs.    CCT Printed: 676335
+
+2023/04/28 20:37:58 User: admin  Hyatt Regency O'Hare  Cart ID kbd#1358    CCT Printed: 676335   From <Plant> To Hyatt Regency O'Hare
+
+2023/04/28 20:37:58 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency O'Hare~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/04/28 20:38:00 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/28 20:40:23 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/04/28 20:40:57 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/28 20:46:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/04/28 21:46:22 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/28 21:52:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/04/28 21:53:12 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/28 23:06:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/28 23:06:20 User: admin  Customer selected> Hyatt Regency O'Hare    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/28 23:06:36 User: admin  Cart identified> #1358  Tare: 123 lbs.  Record: CS-848379
+2023/04/28 23:06:39 User: admin  [Next Item] button programatically clicked
+2023/04/28 23:06:42 User: admin  Item selected> Bath towel    ACPW: 1.22 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/04/28 23:06:44 User: admin  Cart weighed> Gross: 124 lbs.  Tare: 123 lbs.    Actual net: 1 lbs.    Quantity (Estimated): 1
+2023/04/28 23:06:53 User: admin  [Next Cart] button clicked> Cart ID#1358    Cart Gross: 124 lbs.    Cart Net: 1 lbs.    CCT Printed: 676336
+
+2023/04/28 23:07:01 User: admin  Hyatt Regency O'Hare  Cart ID kbd#1358    CCT Printed: 676336   From <Plant> To Hyatt Regency O'Hare
+
+2023/04/28 23:07:01 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency O'Hare~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/04/28 23:08:15 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/04/28 23:12:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/04/28 23:12:39 User: admin  Cart Packer program closed------------------------------------------------------

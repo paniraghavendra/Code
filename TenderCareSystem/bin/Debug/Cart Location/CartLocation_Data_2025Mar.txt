@@ -1,0 +1,6 @@
+2025/03/13 19:42:10 User: admin  Test Customer 1  Cart ID#-1    BCT Printed: 925508  From <Plant> To Pending Manifest for Test Customer 1
+2025/03/13 20:19:01 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 925509  From <Plant> To Pending Manifest for JW Marriott
+2025/03/14 18:13:04 User: admin  JW Marriott  Cart ID#9997    CCT Printed: 925510  From <Plant> To Pending Manifest for JW Marriott
+2025/03/15 14:11:33 User: admin  JW Marriott  Cart ID#2346    CCT Printed: 925511  From <Plant> To Pending Manifest for JW Marriott
+2025/03/15 15:38:24 User: admin  JW Marriott  Cart ID#2347    CCT Printed: 925512  From <Plant> To Pending Manifest for JW Marriott
+2025/03/25 19:16:57 User: admin  Marriott Marquis  Cart ID#-1    BCT Printed: 925513  From <Plant> To Pending Manifest for Marriott Marquis

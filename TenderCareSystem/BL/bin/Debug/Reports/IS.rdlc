@@ -1,0 +1,4535 @@
+ect.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerPickupDeliveryDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerPickupDeliveryDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerPickupDeliveryDelete_Result1")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerPickupDeliveryDelete_Result1 : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerPickupDeliveryInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerPickupDeliveryInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerPickupDeliveryUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerPickupDeliveryUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerRefDocsDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerRefDocsDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerRefDocsInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerRefDocsInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerUnlockAllTransactions_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerUnlockAllTransactions_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerUpdateLockedFlag_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerUpdateLockedFlag_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerUserDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerUserDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerUserInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerUserInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerUserInsert_Result1")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerUserInsert_Result1 : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerUserUnlockAllTransactions_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerUserUnlockAllTransactions_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerUserUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerUserUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerUserUpdateLockedFlag_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerUserUpdateLockedFlag_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerwiseDivisionDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerwiseDivisionDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerwiseDivisionInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerwiseDivisionInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="CustomerwiseDivisionUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class CustomerwiseDivisionUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="DeleteTempTrackingItemByTrackedItemAndLocation")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class DeleteTempTrackingItemByTrackedItemAndLocation : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> TrackIDSeq
+        {
+            get
+            {
+                return _TrackIDSeq;
+            }
+            set
+            {
+                OnTrackIDSeqChanging(value);
+                ReportPropertyChanging("TrackIDSeq");
+                _TrackIDSeq = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("TrackIDSeq");
+                OnTrackIDSeqChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _TrackIDSeq;
+        partial void OnTrackIDSeqChanging(Nullable<global::System.Decimal> value);
+        partial void OnTrackIDSeqChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="DeleteTempTrackingItemByTrackIDSeq_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class DeleteTempTrackingItemByTrackIDSeq_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> TrackIDSeq
+        {
+            get
+            {
+                return _TrackIDSeq;
+            }
+            set
+            {
+                OnTrackIDSeqChanging(value);
+                ReportPropertyChanging("TrackIDSeq");
+                _TrackIDSeq = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("TrackIDSeq");
+                OnTrackIDSeqChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _TrackIDSeq;
+        partial void OnTrackIDSeqChanging(Nullable<global::System.Decimal> value);
+        partial void OnTrackIDSeqChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="DesignationUnlockAllTransactions_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class DesignationUnlockAllTransactions_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="DiscardsLinenItemsInsert")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class DiscardsLinenItemsInsert : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> DiscardID
+        {
+            get
+            {
+                return _DiscardID;
+            }
+            set
+            {
+                OnDiscardIDChanging(value);
+                ReportPropertyChanging("DiscardID");
+                _DiscardID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("DiscardID");
+                OnDiscardIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _DiscardID;
+        partial void OnDiscardIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnDiscardIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EmailLogInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EmailLogInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentCreate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentCreate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID1
+        {
+            get
+            {
+                return _ID1;
+            }
+            set
+            {
+                OnID1Changing(value);
+                ReportPropertyChanging("ID1");
+                _ID1 = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID1");
+                OnID1Changed();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID1;
+        partial void OnID1Changing(Nullable<global::System.Decimal> value);
+        partial void OnID1Changed();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadAssetGroupDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadAssetGroupDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadAssetGroupInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadAssetGroupInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadAssetGroupUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadAssetGroupUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadAssetGroupUpdateLockedFlag_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadAssetGroupUpdateLockedFlag_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadCategoryDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadCategoryDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadCategoryInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadCategoryInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadCategoryUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadCategoryUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadCategoryUpdateLockedFlag_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadCategoryUpdateLockedFlag_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadDesignationDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadDesignationDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadDesignationInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadDesignationInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadDesignationUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadDesignationUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadDesignationUpdateLockedFlag_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadDesignationUpdateLockedFlag_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadSubassemblyDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadSubassemblyDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadSubassemblyInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadSubassemblyInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadSubassemblyUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadSubassemblyUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadSubassemblyUpdateLockedFlag_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadSubassemblyUpdateLockedFlag_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadTypeDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadTypeDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadTypeInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadTypeInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadTypeUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadTypeUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentHeadTypeUpdateLockedFlag_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentHeadTypeUpdateLockedFlag_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentRefDocsDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentRefDocsDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentRefDocsInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentRefDocsInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentUnlockAllTransactions_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentUnlockAllTransactions_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EquipmentUpdateLockedFlag_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EquipmentUpdateLockedFlag_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="ErrorLogInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class ErrorLogInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="EventLogInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class EventLogInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetAutomationSettings_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetAutomationSettings_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetAutomationSettings_Result object.
+        /// </summary>
+        /// <param name="id">Initial value of the ID property.</param>
+        /// <param name="reportName">Initial value of the ReportName property.</param>
+        /// <param name="isActive">Initial value of the IsActive property.</param>
+        /// <param name="scheduledTime">Initial value of the ScheduledTime property.</param>
+        public static GetAutomationSettings_Result CreateGetAutomationSettings_Result(global::System.Int32 id, global::System.String reportName, global::System.Boolean isActive, global::System.String scheduledTime)
+        {
+            GetAutomationSettings_Result getAutomationSettings_Result = new GetAutomationSettings_Result();
+            getAutomationSettings_Result.ID = id;
+            getAutomationSettings_Result.ReportName = reportName;
+            getAutomationSettings_Result.IsActive = isActive;
+            getAutomationSettings_Result.ScheduledTime = scheduledTime;
+            return getAutomationSettings_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private global::System.Int32 _ID;
+        partial void OnIDChanging(global::System.Int32 value);
+        partial void OnIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String ReportName
+        {
+            get
+            {
+                return _ReportName;
+            }
+            set
+            {
+                OnReportNameChanging(value);
+                ReportPropertyChanging("ReportName");
+                _ReportName = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("ReportName");
+                OnReportNameChanged();
+            }
+        }
+        private global::System.String _ReportName;
+        partial void OnReportNameChanging(global::System.String value);
+        partial void OnReportNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Boolean IsActive
+        {
+            get
+            {
+                return _IsActive;
+            }
+            set
+            {
+                OnIsActiveChanging(value);
+                ReportPropertyChanging("IsActive");
+                _IsActive = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("IsActive");
+                OnIsActiveChanged();
+            }
+        }
+        private global::System.Boolean _IsActive;
+        partial void OnIsActiveChanging(global::System.Boolean value);
+        partial void OnIsActiveChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String ScheduledTime
+        {
+            get
+            {
+                return _ScheduledTime;
+            }
+            set
+            {
+                OnScheduledTimeChanging(value);
+                ReportPropertyChanging("ScheduledTime");
+                _ScheduledTime = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("ScheduledTime");
+                OnScheduledTimeChanged();
+            }
+        }
+        private global::System.String _ScheduledTime;
+        partial void OnScheduledTimeChanging(global::System.String value);
+        partial void OnScheduledTimeChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetCartDetailsforAuditLog_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetCartDetailsforAuditLog_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetCartDetailsforAuditLog_Result object.
+        /// </summary>
+        /// <param name="id">Initial value of the ID property.</param>
+        /// <param name="humanRedableCartID">Initial value of the HumanRedableCartID property.</param>
+        /// <param name="color">Initial value of the Color property.</param>
+        /// <param name="location">Initial value of the Location property.</param>
+        /// <param name="isMaintenanceHold">Initial value of the IsMaintenanceHold property.</param>
+        /// <param name="cartColor">Initial value of the CartColor property.</param>
+        public static GetCartDetailsforAuditLog_Result CreateGetCartDetailsforAuditLog_Result(global::System.Int32 id, global::System.Int32 humanRedableCartID, global::System.String color, global::System.Byte location, global::System.Boolean isMaintenanceHold, global::System.String cartColor)
+        {
+            GetCartDetailsforAuditLog_Result getCartDetailsforAuditLog_Result = new GetCartDetailsforAuditLog_Result();
+            getCartDetailsforAuditLog_Result.ID = id;
+            getCartDetailsforAuditLog_Result.HumanRedableCartID = humanRedableCartID;
+            getCartDetailsforAuditLog_Result.Color = color;
+            getCartDetailsforAuditLog_Result.Location = location;
+            getCartDetailsforAuditLog_Result.IsMaintenanceHold = isMaintenanceHold;
+            getCartDetailsforAuditLog_Result.CartColor = cartColor;
+            return getCartDetailsforAuditLog_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private global::System.Int32 _ID;
+        partial void OnIDChanging(global::System.Int32 value);
+        partial void OnIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String MachineRedableCartID
+        {
+            get
+            {
+                return _MachineRedableCartID;
+            }
+            set
+            {
+                OnMachineRedableCartIDChanging(value);
+                ReportPropertyChanging("MachineRedableCartID");
+                _MachineRedableCartID = StructuralObject.SetValidValue(value, true);
+                ReportPropertyChanged("MachineRedableCartID");
+                OnMachineRedableCartIDChanged();
+            }
+        }
+        private global::System.String _MachineRedableCartID;
+        partial void OnMachineRedableCartIDChanging(global::System.String value);
+        partial void OnMachineRedableCartIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 HumanRedableCartID
+        {
+            get
+            {
+                return _HumanRedableCartID;
+            }
+            set
+            {
+                OnHumanRedableCartIDChanging(value);
+                ReportPropertyChanging("HumanRedableCartID");
+                _HumanRedableCartID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("HumanRedableCartID");
+                OnHumanRedableCartIDChanged();
+            }
+        }
+        private global::System.Int32 _HumanRedableCartID;
+        partial void OnHumanRedableCartIDChanging(global::System.Int32 value);
+        partial void OnHumanRedableCartIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String Color
+        {
+            get
+            {
+                return _Color;
+            }
+            set
+            {
+                OnColorChanging(value);
+                ReportPropertyChanging("Color");
+                _Color = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("Color");
+                OnColorChanged();
+            }
+        }
+        private global::System.String _Color;
+        partial void OnColorChanging(global::System.String value);
+        partial void OnColorChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Byte Location
+        {
+            get
+            {
+                return _Location;
+            }
+            set
+            {
+                OnLocationChanging(value);
+                ReportPropertyChanging("Location");
+                _Location = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("Location");
+                OnLocationChanged();
+            }
+        }
+        private global::System.Byte _Location;
+        partial void OnLocationChanging(global::System.Byte value);
+        partial void OnLocationChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Boolean IsMaintenanceHold
+        {
+            get
+            {
+                return _IsMaintenanceHold;
+            }
+            set
+            {
+                OnIsMaintenanceHoldChanging(value);
+                ReportPropertyChanging("IsMaintenanceHold");
+                _IsMaintenanceHold = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("IsMaintenanceHold");
+                OnIsMaintenanceHoldChanged();
+            }
+        }
+        private global::System.Boolean _IsMaintenanceHold;
+        partial void OnIsMaintenanceHoldChanging(global::System.Boolean value);
+        partial void OnIsMaintenanceHoldChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String CartColor
+        {
+            get
+            {
+                return _CartColor;
+            }
+            set
+            {
+                OnCartColorChanging(value);
+                ReportPropertyChanging("CartColor");
+                _CartColor = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("CartColor");
+                OnCartColorChanged();
+            }
+        }
+        private global::System.String _CartColor;
+        partial void OnCartColorChanging(global::System.String value);
+        partial void OnCartColorChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetMaxIncomingSoilNumber_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetMaxIncomingSoilNumber_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetMaxIncomingSoilNumber_Result object.
+        /// </summary>
+        /// <param name="maxIncomingSoilNumber">Initial value of the MaxIncomingSoilNumber property.</param>
+        public static GetMaxIncomingSoilNumber_Result CreateGetMaxIncomingSoilNumber_Result(global::System.String maxIncomingSoilNumber)
+        {
+            GetMaxIncomingSoilNumber_Result getMaxIncomingSoilNumber_Result = new GetMaxIncomingSoilNumber_Result();
+            getMaxIncomingSoilNumber_Result.MaxIncomingSoilNumber = maxIncomingSoilNumber;
+            return getMaxIncomingSoilNumber_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String MaxIncomingSoilNumber
+        {
+            get
+            {
+                return _MaxIncomingSoilNumber;
+            }
+            set
+            {
+                OnMaxIncomingSoilNumberChanging(value);
+                ReportPropertyChanging("MaxIncomingSoilNumber");
+                _MaxIncomingSoilNumber = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("MaxIncomingSoilNumber");
+                OnMaxIncomingSoilNumberChanged();
+            }
+        }
+        private global::System.String _MaxIncomingSoilNumber;
+        partial void OnMaxIncomingSoilNumberChanging(global::System.String value);
+        partial void OnMaxIncomingSoilNumberChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetMaxISNumber_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetMaxISNumber_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetMaxISNumber_Result object.
+        /// </summary>
+        /// <param name="maxISNumber">Initial value of the MaxISNumber property.</param>
+        public static GetMaxISNumber_Result CreateGetMaxISNumber_Result(global::System.String maxISNumber)
+        {
+            GetMaxISNumber_Result getMaxISNumber_Result = new GetMaxISNumber_Result();
+            getMaxISNumber_Result.MaxISNumber = maxISNumber;
+            return getMaxISNumber_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String MaxISNumber
+        {
+            get
+            {
+                return _MaxISNumber;
+            }
+            set
+            {
+                OnMaxISNumberChanging(value);
+                ReportPropertyChanging("MaxISNumber");
+                _MaxISNumber = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("MaxISNumber");
+                OnMaxISNumberChanged();
+            }
+        }
+        private global::System.String _MaxISNumber;
+        partial void OnMaxISNumberChanging(global::System.String value);
+        partial void OnMaxISNumberChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetMaxManifestNumber_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetMaxManifestNumber_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetMaxManifestNumber_Result object.
+        /// </summary>
+        /// <param name="maxManifestNumber">Initial value of the MaxManifestNumber property.</param>
+        public static GetMaxManifestNumber_Result CreateGetMaxManifestNumber_Result(global::System.Int32 maxManifestNumber)
+        {
+            GetMaxManifestNumber_Result getMaxManifestNumber_Result = new GetMaxManifestNumber_Result();
+            getMaxManifestNumber_Result.MaxManifestNumber = maxManifestNumber;
+            return getMaxManifestNumber_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 MaxManifestNumber
+        {
+            get
+            {
+                return _MaxManifestNumber;
+            }
+            set
+            {
+                OnMaxManifestNumberChanging(value);
+                ReportPropertyChanging("MaxManifestNumber");
+                _MaxManifestNumber = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("MaxManifestNumber");
+                OnMaxManifestNumberChanged();
+            }
+        }
+        private global::System.Int32 _MaxManifestNumber;
+        partial void OnMaxManifestNumberChanging(global::System.Int32 value);
+        partial void OnMaxManifestNumberChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetMaxManualTransferNumber_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetMaxManualTransferNumber_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetMaxManualTransferNumber_Result object.
+        /// </summary>
+        /// <param name="transferID">Initial value of the TransferID property.</param>
+        public static GetMaxManualTransferNumber_Result CreateGetMaxManualTransferNumber_Result(global::System.String transferID)
+        {
+            GetMaxManualTransferNumber_Result getMaxManualTransferNumber_Result = new GetMaxManualTransferNumber_Result();
+            getMaxManualTransferNumber_Result.TransferID = transferID;
+            return getMaxManualTransferNumber_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> Column1
+        {
+            get
+            {
+                return _Column1;
+            }
+            set
+            {
+                OnColumn1Changing(value);
+                ReportPropertyChanging("Column1");
+                _Column1 = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("Column1");
+                OnColumn1Changed();
+            }
+        }
+        private Nullable<global::System.Int32> _Column1;
+        partial void OnColumn1Changing(Nullable<global::System.Int32> value);
+        partial void OnColumn1Changed();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String TransferID
+        {
+            get
+            {
+                return _TransferID;
+            }
+            set
+            {
+                OnTransferIDChanging(value);
+                ReportPropertyChanging("TransferID");
+                _TransferID = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("TransferID");
+                OnTransferIDChanged();
+            }
+        }
+        private global::System.String _TransferID;
+        partial void OnTransferIDChanging(global::System.String value);
+        partial void OnTransferIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetMaxOutgoingCleanNumber_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetMaxOutgoingCleanNumber_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetMaxOutgoingCleanNumber_Result object.
+        /// </summary>
+        /// <param name="maxOutgoingCleanNumber">Initial value of the MaxOutgoingCleanNumber property.</param>
+        public static GetMaxOutgoingCleanNumber_Result CreateGetMaxOutgoingCleanNumber_Result(global::System.Int32 maxOutgoingCleanNumber)
+        {
+            GetMaxOutgoingCleanNumber_Result getMaxOutgoingCleanNumber_Result = new GetMaxOutgoingCleanNumber_Result();
+            getMaxOutgoingCleanNumber_Result.MaxOutgoingCleanNumber = maxOutgoingCleanNumber;
+            return getMaxOutgoingCleanNumber_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 MaxOutgoingCleanNumber
+        {
+            get
+            {
+                return _MaxOutgoingCleanNumber;
+            }
+            set
+            {
+                OnMaxOutgoingCleanNumberChanging(value);
+                ReportPropertyChanging("MaxOutgoingCleanNumber");
+                _MaxOutgoingCleanNumber = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("MaxOutgoingCleanNumber");
+                OnMaxOutgoingCleanNumberChanged();
+            }
+        }
+        private global::System.Int32 _MaxOutgoingCleanNumber;
+        partial void OnMaxOutgoingCleanNumberChanging(global::System.Int32 value);
+        partial void OnMaxOutgoingCleanNumberChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetPlantIdSelectFromPlantName_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetPlantIdSelectFromPlantName_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetPlantIdSelectFromPlantName_Result object.
+        /// </summary>
+        /// <param name="id">Initial value of the ID property.</param>
+        /// <param name="plantName">Initial value of the PlantName property.</param>
+        /// <param name="plantValue">Initial value of the PlantValue property.</param>
+        public static GetPlantIdSelectFromPlantName_Result CreateGetPlantIdSelectFromPlantName_Result(global::System.Int32 id, global::System.String plantName, global::System.String plantValue)
+        {
+            GetPlantIdSelectFromPlantName_Result getPlantIdSelectFromPlantName_Result = new GetPlantIdSelectFromPlantName_Result();
+            getPlantIdSelectFromPlantName_Result.ID = id;
+            getPlantIdSelectFromPlantName_Result.PlantName = plantName;
+            getPlantIdSelectFromPlantName_Result.PlantValue = plantValue;
+            return getPlantIdSelectFromPlantName_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private global::System.Int32 _ID;
+        partial void OnIDChanging(global::System.Int32 value);
+        partial void OnIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String PlantName
+        {
+            get
+            {
+                return _PlantName;
+            }
+            set
+            {
+                OnPlantNameChanging(value);
+                ReportPropertyChanging("PlantName");
+                _PlantName = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("PlantName");
+                OnPlantNameChanged();
+            }
+        }
+        private global::System.String _PlantName;
+        partial void OnPlantNameChanging(global::System.String value);
+        partial void OnPlantNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String PlantValue
+        {
+            get
+            {
+                return _PlantValue;
+            }
+            set
+            {
+                OnPlantValueChanging(value);
+                ReportPropertyChanging("PlantValue");
+                _PlantValue = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("PlantValue");
+                OnPlantValueChanged();
+            }
+        }
+        private global::System.String _PlantValue;
+        partial void OnPlantValueChanging(global::System.String value);
+        partial void OnPlantValueChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetScannedTrackedItembyID")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetScannedTrackedItembyID : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetScannedTrackedItembyID object.
+        /// </summary>
+        /// <param name="name">Initial value of the Name property.</param>
+        public static GetScannedTrackedItembyID CreateGetScannedTrackedItembyID(global::System.String name)
+        {
+            GetScannedTrackedItembyID getScannedTrackedItembyID = new GetScannedTrackedItembyID();
+            getScannedTrackedItembyID.Name = name;
+            return getScannedTrackedItembyID;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> LinenItemCount
+        {
+            get
+            {
+                return _LinenItemCount;
+            }
+            set
+            {
+                OnLinenItemCountChanging(value);
+                ReportPropertyChanging("LinenItemCount");
+                _LinenItemCount = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("LinenItemCount");
+                OnLinenItemCountChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _LinenItemCount;
+        partial void OnLinenItemCountChanging(Nullable<global::System.Int32> value);
+        partial void OnLinenItemCountChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> LinenItemID
+        {
+            get
+            {
+                return _LinenItemID;
+            }
+            set
+            {
+                OnLinenItemIDChanging(value);
+                ReportPropertyChanging("LinenItemID");
+                _LinenItemID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("LinenItemID");
+                OnLinenItemIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _LinenItemID;
+        partial void OnLinenItemIDChanging(Nullable<global::System.Int32> value);
+        partial void OnLinenItemIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String Name
+        {
+            get
+            {
+                return _Name;
+            }
+            set
+            {
+                OnNameChanging(value);
+                ReportPropertyChanging("Name");
+                _Name = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("Name");
+                OnNameChanged();
+            }
+        }
+        private global::System.String _Name;
+        partial void OnNameChanging(global::System.String value);
+        partial void OnNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> UserID
+        {
+            get
+            {
+                return _UserID;
+            }
+            set
+            {
+                OnUserIDChanging(value);
+                ReportPropertyChanging("UserID");
+                _UserID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("UserID");
+                OnUserIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _UserID;
+        partial void OnUserIDChanging(Nullable<global::System.Int32> value);
+        partial void OnUserIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> LocationID
+        {
+            get
+            {
+                return _LocationID;
+            }
+            set
+            {
+                OnLocationIDChanging(value);
+                ReportPropertyChanging("LocationID");
+                _LocationID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("LocationID");
+                OnLocationIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _LocationID;
+        partial void OnLocationIDChanging(Nullable<global::System.Int32> value);
+        partial void OnLocationIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Int32> FunctionalLocationID
+        {
+            get
+            {
+                return _FunctionalLocationID;
+            }
+            set
+            {
+                OnFunctionalLocationIDChanging(value);
+                ReportPropertyChanging("FunctionalLocationID");
+                _FunctionalLocationID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("FunctionalLocationID");
+                OnFunctionalLocationIDChanged();
+            }
+        }
+        private Nullable<global::System.Int32> _FunctionalLocationID;
+        partial void OnFunctionalLocationIDChanging(Nullable<global::System.Int32> value);
+        partial void OnFunctionalLocationIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String ScannedTrackingReference
+        {
+            get
+            {
+                return _ScannedTrackingReference;
+            }
+            set
+            {
+                OnScannedTrackingReferenceChanging(value);
+                ReportPropertyChanging("ScannedTrackingReference");
+                _ScannedTrackingReference = StructuralObject.SetValidValue(value, true);
+                ReportPropertyChanged("ScannedTrackingReference");
+                OnScannedTrackingReferenceChanged();
+            }
+        }
+        private global::System.String _ScannedTrackingReference;
+        partial void OnScannedTrackingReferenceChanging(global::System.String value);
+        partial void OnScannedTrackingReferenceChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="GetTempTrackIDSeqNumber_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class GetTempTrackIDSeqNumber_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new GetTempTrackIDSeqNumber_Result object.
+        /// </summary>
+        /// <param name="trackIDSeq">Initial value of the TrackIDSeq property.</param>
+        public static GetTempTrackIDSeqNumber_Result CreateGetTempTrackIDSeqNumber_Result(global::System.Int32 trackIDSeq)
+        {
+            GetTempTrackIDSeqNumber_Result getTempTrackIDSeqNumber_Result = new GetTempTrackIDSeqNumber_Result();
+            getTempTrackIDSeqNumber_Result.TrackIDSeq = trackIDSeq;
+            return getTempTrackIDSeqNumber_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 TrackIDSeq
+        {
+            get
+            {
+                return _TrackIDSeq;
+            }
+            set
+            {
+                OnTrackIDSeqChanging(value);
+                ReportPropertyChanging("TrackIDSeq");
+                _TrackIDSeq = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("TrackIDSeq");
+                OnTrackIDSeqChanged();
+            }
+        }
+        private global::System.Int32 _TrackIDSeq;
+        partial void OnTrackIDSeqChanging(global::System.Int32 value);
+        partial void OnTrackIDSeqChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilDetailDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilDetailDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilDetailInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilDetailInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilDetailUpdateDivision_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilDetailUpdateDivision_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilHeaderDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilHeaderDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilHeaderDeleteFlagUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilHeaderDeleteFlagUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilHeaderDetailDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilHeaderDetailDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilHeaderInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilHeaderInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilHeaderIsSoiledInFlagUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilHeaderIsSoiledInFlagUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilInsert_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilInsert_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilIsSoiledInFlagUpdate_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilIsSoiledInFlagUpdate_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilSelect_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilSelect_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new IncomingSoilSelect_Result object.
+        /// </summary>
+        /// <param name="id">Initial value of the ID property.</param>
+        /// <param name="customerID">Initial value of the CustomerID property.</param>
+        /// <param name="customerDivisionID">Initial value of the CustomerDivisionID property.</param>
+        /// <param name="humanReadableCartID">Initial value of the HumanReadableCartID property.</param>
+        /// <param name="machineReadableCartID">Initial value of the MachineReadableCartID property.</param>
+        /// <param name="grossWeight">Initial value of the GrossWeight property.</param>
+        /// <param name="tareWeight">Initial value of the TareWeight property.</param>
+        /// <param name="netWeight">Initial value of the NetWeight property.</param>
+        /// <param name="userID">Initial value of the UserID property.</param>
+        /// <param name="dateTimeProcessed">Initial value of the DateTimeProcessed property.</param>
+        /// <param name="dateTimeProcessedHrs">Initial value of the DateTimeProcessedHrs property.</param>
+        /// <param name="dateTimeProcessedMins">Initial value of the DateTimeProcessedMins property.</param>
+        /// <param name="dateTimeProcessedAmPm">Initial value of the DateTimeProcessedAmPm property.</param>
+        /// <param name="cartColor">Initial value of the CartColor property.</param>
+        /// <param name="isDeleted">Initial value of the IsDeleted property.</param>
+        /// <param name="isSoiledIn">Initial value of the IsSoiledIn property.</param>
+        public static IncomingSoilSelect_Result CreateIncomingSoilSelect_Result(global::System.Int32 id, global::System.Int32 customerID, global::System.Int32 customerDivisionID, global::System.Int32 humanReadableCartID, global::System.String machineReadableCartID, global::System.Decimal grossWeight, global::System.Decimal tareWeight, global::System.Decimal netWeight, global::System.Int32 userID, global::System.DateTime dateTimeProcessed, global::System.String dateTimeProcessedHrs, global::System.String dateTimeProcessedMins, global::System.String dateTimeProcessedAmPm, global::System.String cartColor, global::System.Boolean isDeleted, global::System.Boolean isSoiledIn)
+        {
+            IncomingSoilSelect_Result incomingSoilSelect_Result = new IncomingSoilSelect_Result();
+            incomingSoilSelect_Result.ID = id;
+            incomingSoilSelect_Result.CustomerID = customerID;
+            incomingSoilSelect_Result.CustomerDivisionID = customerDivisionID;
+            incomingSoilSelect_Result.HumanReadableCartID = humanReadableCartID;
+            incomingSoilSelect_Result.MachineReadableCartID = machineReadableCartID;
+            incomingSoilSelect_Result.GrossWeight = grossWeight;
+            incomingSoilSelect_Result.TareWeight = tareWeight;
+            incomingSoilSelect_Result.NetWeight = netWeight;
+            incomingSoilSelect_Result.UserID = userID;
+            incomingSoilSelect_Result.DateTimeProcessed = dateTimeProcessed;
+            incomingSoilSelect_Result.DateTimeProcessedHrs = dateTimeProcessedHrs;
+            incomingSoilSelect_Result.DateTimeProcessedMins = dateTimeProcessedMins;
+            incomingSoilSelect_Result.DateTimeProcessedAmPm = dateTimeProcessedAmPm;
+            incomingSoilSelect_Result.CartColor = cartColor;
+            incomingSoilSelect_Result.IsDeleted = isDeleted;
+            incomingSoilSelect_Result.IsSoiledIn = isSoiledIn;
+            return incomingSoilSelect_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private global::System.Int32 _ID;
+        partial void OnIDChanging(global::System.Int32 value);
+        partial void OnIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 CustomerID
+        {
+            get
+            {
+                return _CustomerID;
+            }
+            set
+            {
+                OnCustomerIDChanging(value);
+                ReportPropertyChanging("CustomerID");
+                _CustomerID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("CustomerID");
+                OnCustomerIDChanged();
+            }
+        }
+        private global::System.Int32 _CustomerID;
+        partial void OnCustomerIDChanging(global::System.Int32 value);
+        partial void OnCustomerIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 CustomerDivisionID
+        {
+            get
+            {
+                return _CustomerDivisionID;
+            }
+            set
+            {
+                OnCustomerDivisionIDChanging(value);
+                ReportPropertyChanging("CustomerDivisionID");
+                _CustomerDivisionID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("CustomerDivisionID");
+                OnCustomerDivisionIDChanged();
+            }
+        }
+        private global::System.Int32 _CustomerDivisionID;
+        partial void OnCustomerDivisionIDChanging(global::System.Int32 value);
+        partial void OnCustomerDivisionIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 HumanReadableCartID
+        {
+            get
+            {
+                return _HumanReadableCartID;
+            }
+            set
+            {
+                OnHumanReadableCartIDChanging(value);
+                ReportPropertyChanging("HumanReadableCartID");
+                _HumanReadableCartID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("HumanReadableCartID");
+                OnHumanReadableCartIDChanged();
+            }
+        }
+        private global::System.Int32 _HumanReadableCartID;
+        partial void OnHumanReadableCartIDChanging(global::System.Int32 value);
+        partial void OnHumanReadableCartIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String MachineReadableCartID
+        {
+            get
+            {
+                return _MachineReadableCartID;
+            }
+            set
+            {
+                OnMachineReadableCartIDChanging(value);
+                ReportPropertyChanging("MachineReadableCartID");
+                _MachineReadableCartID = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("MachineReadableCartID");
+                OnMachineReadableCartIDChanged();
+            }
+        }
+        private global::System.String _MachineReadableCartID;
+        partial void OnMachineReadableCartIDChanging(global::System.String value);
+        partial void OnMachineReadableCartIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Decimal GrossWeight
+        {
+            get
+            {
+                return _GrossWeight;
+            }
+            set
+            {
+                OnGrossWeightChanging(value);
+                ReportPropertyChanging("GrossWeight");
+                _GrossWeight = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("GrossWeight");
+                OnGrossWeightChanged();
+            }
+        }
+        private global::System.Decimal _GrossWeight;
+        partial void OnGrossWeightChanging(global::System.Decimal value);
+        partial void OnGrossWeightChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Decimal TareWeight
+        {
+            get
+            {
+                return _TareWeight;
+            }
+            set
+            {
+                OnTareWeightChanging(value);
+                ReportPropertyChanging("TareWeight");
+                _TareWeight = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("TareWeight");
+                OnTareWeightChanged();
+            }
+        }
+        private global::System.Decimal _TareWeight;
+        partial void OnTareWeightChanging(global::System.Decimal value);
+        partial void OnTareWeightChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Decimal NetWeight
+        {
+            get
+            {
+                return _NetWeight;
+            }
+            set
+            {
+                OnNetWeightChanging(value);
+                ReportPropertyChanging("NetWeight");
+                _NetWeight = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("NetWeight");
+                OnNetWeightChanged();
+            }
+        }
+        private global::System.Decimal _NetWeight;
+        partial void OnNetWeightChanging(global::System.Decimal value);
+        partial void OnNetWeightChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 UserID
+        {
+            get
+            {
+                return _UserID;
+            }
+            set
+            {
+                OnUserIDChanging(value);
+                ReportPropertyChanging("UserID");
+                _UserID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("UserID");
+                OnUserIDChanged();
+            }
+        }
+        private global::System.Int32 _UserID;
+        partial void OnUserIDChanging(global::System.Int32 value);
+        partial void OnUserIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.DateTime DateTimeProcessed
+        {
+            get
+            {
+                return _DateTimeProcessed;
+            }
+            set
+            {
+                OnDateTimeProcessedChanging(value);
+                ReportPropertyChanging("DateTimeProcessed");
+                _DateTimeProcessed = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("DateTimeProcessed");
+                OnDateTimeProcessedChanged();
+            }
+        }
+        private global::System.DateTime _DateTimeProcessed;
+        partial void OnDateTimeProcessedChanging(global::System.DateTime value);
+        partial void OnDateTimeProcessedChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String DateTimeProcessedHrs
+        {
+            get
+            {
+                return _DateTimeProcessedHrs;
+            }
+            set
+            {
+                OnDateTimeProcessedHrsChanging(value);
+                ReportPropertyChanging("DateTimeProcessedHrs");
+                _DateTimeProcessedHrs = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("DateTimeProcessedHrs");
+                OnDateTimeProcessedHrsChanged();
+            }
+        }
+        private global::System.String _DateTimeProcessedHrs;
+        partial void OnDateTimeProcessedHrsChanging(global::System.String value);
+        partial void OnDateTimeProcessedHrsChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String DateTimeProcessedMins
+        {
+            get
+            {
+                return _DateTimeProcessedMins;
+            }
+            set
+            {
+                OnDateTimeProcessedMinsChanging(value);
+                ReportPropertyChanging("DateTimeProcessedMins");
+                _DateTimeProcessedMins = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("DateTimeProcessedMins");
+                OnDateTimeProcessedMinsChanged();
+            }
+        }
+        private global::System.String _DateTimeProcessedMins;
+        partial void OnDateTimeProcessedMinsChanging(global::System.String value);
+        partial void OnDateTimeProcessedMinsChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String DateTimeProcessedAmPm
+        {
+            get
+            {
+                return _DateTimeProcessedAmPm;
+            }
+            set
+            {
+                OnDateTimeProcessedAmPmChanging(value);
+                ReportPropertyChanging("DateTimeProcessedAmPm");
+                _DateTimeProcessedAmPm = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("DateTimeProcessedAmPm");
+                OnDateTimeProcessedAmPmChanged();
+            }
+        }
+        private global::System.String _DateTimeProcessedAmPm;
+        partial void OnDateTimeProcessedAmPmChanging(global::System.String value);
+        partial void OnDateTimeProcessedAmPmChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String CartColor
+        {
+            get
+            {
+                return _CartColor;
+            }
+            set
+            {
+                OnCartColorChanging(value);
+                ReportPropertyChanging("CartColor");
+                _CartColor = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("CartColor");
+                OnCartColorChanged();
+            }
+        }
+        private global::System.String _CartColor;
+        partial void OnCartColorChanging(global::System.String value);
+        partial void OnCartColorChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Boolean IsDeleted
+        {
+            get
+            {
+                return _IsDeleted;
+            }
+            set
+            {
+                OnIsDeletedChanging(value);
+                ReportPropertyChanging("IsDeleted");
+                _IsDeleted = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("IsDeleted");
+                OnIsDeletedChanged();
+            }
+        }
+        private global::System.Boolean _IsDeleted;
+        partial void OnIsDeletedChanging(global::System.Boolean value);
+        partial void OnIsDeletedChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Boolean IsSoiledIn
+        {
+            get
+            {
+                return _IsSoiledIn;
+            }
+            set
+            {
+                OnIsSoiledInChanging(value);
+                ReportPropertyChanging("IsSoiledIn");
+                _IsSoiledIn = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("IsSoiledIn");
+                OnIsSoiledInChanged();
+            }
+        }
+        private global::System.Boolean _IsSoiledIn;
+        partial void OnIsSoiledInChanging(global::System.Boolean value);
+        partial void OnIsSoiledInChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilSelectWithCondition_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilSelectWithCondition_Result : ComplexObject
+    {
+        #region Factory Method
+    
+        /// <summary>
+        /// Create a new IncomingSoilSelectWithCondition_Result object.
+        /// </summary>
+        /// <param name="id">Initial value of the ID property.</param>
+        /// <param name="incomingSoilNumber">Initial value of the IncomingSoilNumber property.</param>
+        /// <param name="customerID">Initial value of the CustomerID property.</param>
+        /// <param name="weighmasterID">Initial value of the WeighmasterID property.</param>
+        /// <param name="driverID">Initial value of the DriverID property.</param>
+        /// <param name="pickupDateTimeHrs">Initial value of the PickupDateTimeHrs property.</param>
+        /// <param name="pickupDateTimeMins">Initial value of the PickupDateTimeMins property.</param>
+        /// <param name="pickupDateTimeAmPm">Initial value of the PickupDateTimeAmPm property.</param>
+        /// <param name="cartsLeftBehind">Initial value of the CartsLeftBehind property.</param>
+        /// <param name="isSoiledIn">Initial value of the IsSoiledIn property.</param>
+        /// <param name="isDeleted">Initial value of the IsDeleted property.</param>
+        public static IncomingSoilSelectWithCondition_Result CreateIncomingSoilSelectWithCondition_Result(global::System.Int32 id, global::System.String incomingSoilNumber, global::System.Int32 customerID, global::System.Int32 weighmasterID, global::System.Int32 driverID, global::System.String pickupDateTimeHrs, global::System.String pickupDateTimeMins, global::System.String pickupDateTimeAmPm, global::System.Int32 cartsLeftBehind, global::System.Boolean isSoiledIn, global::System.Boolean isDeleted)
+        {
+            IncomingSoilSelectWithCondition_Result incomingSoilSelectWithCondition_Result = new IncomingSoilSelectWithCondition_Result();
+            incomingSoilSelectWithCondition_Result.ID = id;
+            incomingSoilSelectWithCondition_Result.IncomingSoilNumber = incomingSoilNumber;
+            incomingSoilSelectWithCondition_Result.CustomerID = customerID;
+            incomingSoilSelectWithCondition_Result.WeighmasterID = weighmasterID;
+            incomingSoilSelectWithCondition_Result.DriverID = driverID;
+            incomingSoilSelectWithCondition_Result.PickupDateTimeHrs = pickupDateTimeHrs;
+            incomingSoilSelectWithCondition_Result.PickupDateTimeMins = pickupDateTimeMins;
+            incomingSoilSelectWithCondition_Result.PickupDateTimeAmPm = pickupDateTimeAmPm;
+            incomingSoilSelectWithCondition_Result.CartsLeftBehind = cartsLeftBehind;
+            incomingSoilSelectWithCondition_Result.IsSoiledIn = isSoiledIn;
+            incomingSoilSelectWithCondition_Result.IsDeleted = isDeleted;
+            return incomingSoilSelectWithCondition_Result;
+        }
+
+        #endregion
+
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private global::System.Int32 _ID;
+        partial void OnIDChanging(global::System.Int32 value);
+        partial void OnIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String IncomingSoilNumber
+        {
+            get
+            {
+                return _IncomingSoilNumber;
+            }
+            set
+            {
+                OnIncomingSoilNumberChanging(value);
+                ReportPropertyChanging("IncomingSoilNumber");
+                _IncomingSoilNumber = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("IncomingSoilNumber");
+                OnIncomingSoilNumberChanged();
+            }
+        }
+        private global::System.String _IncomingSoilNumber;
+        partial void OnIncomingSoilNumberChanging(global::System.String value);
+        partial void OnIncomingSoilNumberChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 CustomerID
+        {
+            get
+            {
+                return _CustomerID;
+            }
+            set
+            {
+                OnCustomerIDChanging(value);
+                ReportPropertyChanging("CustomerID");
+                _CustomerID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("CustomerID");
+                OnCustomerIDChanged();
+            }
+        }
+        private global::System.Int32 _CustomerID;
+        partial void OnCustomerIDChanging(global::System.Int32 value);
+        partial void OnCustomerIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String DeliverToName
+        {
+            get
+            {
+                return _DeliverToName;
+            }
+            set
+            {
+                OnDeliverToNameChanging(value);
+                ReportPropertyChanging("DeliverToName");
+                _DeliverToName = StructuralObject.SetValidValue(value, true);
+                ReportPropertyChanged("DeliverToName");
+                OnDeliverToNameChanged();
+            }
+        }
+        private global::System.String _DeliverToName;
+        partial void OnDeliverToNameChanging(global::System.String value);
+        partial void OnDeliverToNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 WeighmasterID
+        {
+            get
+            {
+                return _WeighmasterID;
+            }
+            set
+            {
+                OnWeighmasterIDChanging(value);
+                ReportPropertyChanging("WeighmasterID");
+                _WeighmasterID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("WeighmasterID");
+                OnWeighmasterIDChanged();
+            }
+        }
+        private global::System.Int32 _WeighmasterID;
+        partial void OnWeighmasterIDChanging(global::System.Int32 value);
+        partial void OnWeighmasterIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String WeighmasterName
+        {
+            get
+            {
+                return _WeighmasterName;
+            }
+            set
+            {
+                OnWeighmasterNameChanging(value);
+                ReportPropertyChanging("WeighmasterName");
+                _WeighmasterName = StructuralObject.SetValidValue(value, true);
+                ReportPropertyChanged("WeighmasterName");
+                OnWeighmasterNameChanged();
+            }
+        }
+        private global::System.String _WeighmasterName;
+        partial void OnWeighmasterNameChanging(global::System.String value);
+        partial void OnWeighmasterNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 DriverID
+        {
+            get
+            {
+                return _DriverID;
+            }
+            set
+            {
+                OnDriverIDChanging(value);
+                ReportPropertyChanging("DriverID");
+                _DriverID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("DriverID");
+                OnDriverIDChanged();
+            }
+        }
+        private global::System.Int32 _DriverID;
+        partial void OnDriverIDChanging(global::System.Int32 value);
+        partial void OnDriverIDChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String DriverName
+        {
+            get
+            {
+                return _DriverName;
+            }
+            set
+            {
+                OnDriverNameChanging(value);
+                ReportPropertyChanging("DriverName");
+                _DriverName = StructuralObject.SetValidValue(value, true);
+                ReportPropertyChanged("DriverName");
+                OnDriverNameChanged();
+            }
+        }
+        private global::System.String _DriverName;
+        partial void OnDriverNameChanging(global::System.String value);
+        partial void OnDriverNameChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.DateTime> DateTimeProcessed
+        {
+            get
+            {
+                return _DateTimeProcessed;
+            }
+            set
+            {
+                OnDateTimeProcessedChanging(value);
+                ReportPropertyChanging("DateTimeProcessed");
+                _DateTimeProcessed = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("DateTimeProcessed");
+                OnDateTimeProcessedChanged();
+            }
+        }
+        private Nullable<global::System.DateTime> _DateTimeProcessed;
+        partial void OnDateTimeProcessedChanging(Nullable<global::System.DateTime> value);
+        partial void OnDateTimeProcessedChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public global::System.String PickupDateTime
+        {
+            get
+            {
+                return _PickupDateTime;
+            }
+            set
+            {
+                OnPickupDateTimeChanging(value);
+                ReportPropertyChanging("PickupDateTime");
+                _PickupDateTime = StructuralObject.SetValidValue(value, true);
+                ReportPropertyChanged("PickupDateTime");
+                OnPickupDateTimeChanged();
+            }
+        }
+        private global::System.String _PickupDateTime;
+        partial void OnPickupDateTimeChanging(global::System.String value);
+        partial void OnPickupDateTimeChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String PickupDateTimeHrs
+        {
+            get
+            {
+                return _PickupDateTimeHrs;
+            }
+            set
+            {
+                OnPickupDateTimeHrsChanging(value);
+                ReportPropertyChanging("PickupDateTimeHrs");
+                _PickupDateTimeHrs = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("PickupDateTimeHrs");
+                OnPickupDateTimeHrsChanged();
+            }
+        }
+        private global::System.String _PickupDateTimeHrs;
+        partial void OnPickupDateTimeHrsChanging(global::System.String value);
+        partial void OnPickupDateTimeHrsChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String PickupDateTimeMins
+        {
+            get
+            {
+                return _PickupDateTimeMins;
+            }
+            set
+            {
+                OnPickupDateTimeMinsChanging(value);
+                ReportPropertyChanging("PickupDateTimeMins");
+                _PickupDateTimeMins = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("PickupDateTimeMins");
+                OnPickupDateTimeMinsChanged();
+            }
+        }
+        private global::System.String _PickupDateTimeMins;
+        partial void OnPickupDateTimeMinsChanging(global::System.String value);
+        partial void OnPickupDateTimeMinsChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.String PickupDateTimeAmPm
+        {
+            get
+            {
+                return _PickupDateTimeAmPm;
+            }
+            set
+            {
+                OnPickupDateTimeAmPmChanging(value);
+                ReportPropertyChanging("PickupDateTimeAmPm");
+                _PickupDateTimeAmPm = StructuralObject.SetValidValue(value, false);
+                ReportPropertyChanged("PickupDateTimeAmPm");
+                OnPickupDateTimeAmPmChanged();
+            }
+        }
+        private global::System.String _PickupDateTimeAmPm;
+        partial void OnPickupDateTimeAmPmChanging(global::System.String value);
+        partial void OnPickupDateTimeAmPmChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Int32 CartsLeftBehind
+        {
+            get
+            {
+                return _CartsLeftBehind;
+            }
+            set
+            {
+                OnCartsLeftBehindChanging(value);
+                ReportPropertyChanging("CartsLeftBehind");
+                _CartsLeftBehind = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("CartsLeftBehind");
+                OnCartsLeftBehindChanged();
+            }
+        }
+        private global::System.Int32 _CartsLeftBehind;
+        partial void OnCartsLeftBehindChanging(global::System.Int32 value);
+        partial void OnCartsLeftBehindChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Boolean IsSoiledIn
+        {
+            get
+            {
+                return _IsSoiledIn;
+            }
+            set
+            {
+                OnIsSoiledInChanging(value);
+                ReportPropertyChanging("IsSoiledIn");
+                _IsSoiledIn = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("IsSoiledIn");
+                OnIsSoiledInChanged();
+            }
+        }
+        private global::System.Boolean _IsSoiledIn;
+        partial void OnIsSoiledInChanging(global::System.Boolean value);
+        partial void OnIsSoiledInChanged();
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=false)]
+        [DataMemberAttribute()]
+        public global::System.Boolean IsDeleted
+        {
+            get
+            {
+                return _IsDeleted;
+            }
+            set
+            {
+                OnIsDeletedChanging(value);
+                ReportPropertyChanging("IsDeleted");
+                _IsDeleted = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("IsDeleted");
+                OnIsDeletedChanged();
+            }
+        }
+        private global::System.Boolean _IsDeleted;
+        partial void OnIsDeletedChanging(global::System.Boolean value);
+        partial void OnIsDeletedChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilTempDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilTempDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilTempDeleteCustomer_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilTempDeleteCustomer_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilTempDeleteCustomerDiv_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilTempDeleteCustomerDiv_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilTempDeleteSeqNo_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilTempDeleteSeqNo_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilTempDeleteSingle_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilTempDeleteSingle_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttribute(NamespaceName="TenderCareSystem", Name="IncomingSoilTempHeaderDelete_Result")]
+    [DataContractAttribute(IsReference=true)]
+    [Serializable()]
+    public partial class IncomingSoilTempHeaderDelete_Result : ComplexObject
+    {
+        #region Primitive Properties
+    
+        /// <summary>
+        /// No Metadata Documentation available.
+        /// </summary>
+        [EdmScalarPropertyAttribute(EntityKeyProperty=false, IsNullable=true)]
+        [DataMemberAttribute()]
+        public Nullable<global::System.Decimal> ID
+        {
+            get
+            {
+                return _ID;
+            }
+            set
+            {
+                OnIDChanging(value);
+                ReportPropertyChanging("ID");
+                _ID = StructuralObject.SetValidValue(value);
+                ReportPropertyChanged("ID");
+                OnIDChanged();
+            }
+        }
+        private Nullable<global::System.Decimal> _ID;
+        partial void OnIDChanging(Nullable<global::System.Decimal> value);
+        partial void OnIDChanged();
+
+        #endregion
+
+    }
+    
+    /// <summary>
+    /// No Metadata Documentation available.
+    /// </summary>
+    [EdmComplexTypeAttr

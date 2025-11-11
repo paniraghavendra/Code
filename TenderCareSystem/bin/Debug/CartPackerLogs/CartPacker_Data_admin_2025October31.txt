@@ -1,0 +1,31 @@
+
+2025/10/31 13:26:25 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/10/31 13:26:28 User: admin  Customer selected> Hyatt Regency Chicago East Tower    Default cost center: Rooms    Default linen stage: Circulating
+2025/10/31 13:26:50 User: admin  Cart identified> #3831  Tare: 122 lbs.  Record: CS-1142309
+2025/10/31 13:26:51 User: admin  [Next Item] button programatically clicked
+Customer selected> Hyatt Regency Chicago East Tower    Default cost center: Rooms    Default linen stage: Circulating
+2025/10/31 13:27:48 User: admin  Cart identified> #3832  Tare: 121 lbs.  Record: CS-1142309
+2025/10/31 13:27:49 User: admin  [Next Item] button programatically clicked
+2025/10/31 13:32:35 User: admin  Item selected> Hotel Property    ACPW: 123 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/31 13:34:43 User: admin  Quantity (Physical count): 2    Calc. net: 246 lbs.
+2025/10/31 13:36:57 User: admin  Cart weighed> Gross: 123 lbs.  Tare: 121 lbs.    Actual net: 123 lbs.    % Diff: 0 %
+2025/10/31 13:36:58 User: admin  [Next Cart] button clicked> Cart ID#3832    Cart Gross: 123 lbs.    Cart Net: 2 lbs.    CCT Printed: 
+
+2025/10/31 13:38:14 User: admin  Hyatt Regency Chicago East Tower  Cart ID kbd#3832    CCT Printed:    From <Plant> To Hyatt Regency Chicago East Tower
+
+2025/10/31 13:38:19 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency Chicago East Tower~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/10/31 15:00:47 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/10/31 15:01:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/10/31 15:01:45 User: admin  Customer selected> Renaissance Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2025/10/31 15:02:25 User: admin  Cart identified> #3833  Tare: 122 lbs.  Record: CS-1142310
+2025/10/31 15:02:26 User: admin  [Next Item] button programatically clicked
+2025/10/31 15:05:24 User: admin  Item selected> Hotel Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/10/31 15:05:39 User: admin  Quantity (Physical count): 2    Calc. net: 4 lbs.
+2025/10/31 15:06:17 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 2 lbs.    % Diff: 0 %
+2025/10/31 15:06:19 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 2 lbs.    Cart Net: 2 lbs.    BCT Printed: 970268
+
+2025/10/31 15:09:32 User: admin  Renaissance Chicago  Cart ID#-2    BCT Printed: 970268   From <Plant> To Renaissance Chicago
+
+2025/10/31 15:09:32 User: admin  Cart Packer program continued~~~~~~Customer: Renaissance Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~

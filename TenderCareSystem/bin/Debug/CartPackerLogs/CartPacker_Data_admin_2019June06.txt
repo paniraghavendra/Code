@@ -1,0 +1,137 @@
+
+2019/06/06 12:18:32 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 12:18:33 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 12:19:00 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586739
+2019/06/06 12:19:00 User: admin  [Next Item] button programatically clicked
+2019/06/06 12:19:42 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 12:19:57 User: admin  Cart weighed> Gross: 737 lbs.  Tare: 160 lbs.    Actual net: 577 lbs.    Quantity (Estimated): 214
+2019/06/06 12:20:46 User: admin  [Next Item ] button clicked> 
+2019/06/06 12:44:17 User: admin  Item Deleted: Flat sheet (King)
+2019/06/06 12:44:22 User: admin  Item Deleted: Flat sheet (King)
+2019/06/06 12:44:27 User: admin   Cart #2160 cancelled
+2019/06/06 12:44:28 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 14:49:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 14:49:26 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 14:49:32 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586739
+2019/06/06 14:49:33 User: admin  [Next Item] button programatically clicked
+2019/06/06 14:49:39 User: admin  Item selected> Hand towel (Test)    ACPW: 0.34 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 14:49:42 User: admin  Cart weighed> Gross: 444 lbs.  Tare: 100 lbs.    Actual net: 344 lbs.    Quantity (Estimated): 1,012
+2019/06/06 14:49:51 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 444 lbs.    Cart Net: 344 lbs.    CCT Printed: 414695
+
+2019/06/06 14:50:02 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~
+2019/06/06 14:50:10 User: admin  Customer selected> Test Customer
+2019/06/06 14:50:10 User: admin  Cost center selected> Rooms
+2019/06/06 14:50:09 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-586739
+2019/06/06 14:50:10 User: admin  [Next Item] button programatically clicked
+2019/06/06 14:50:14 User: admin  Item selected> Bath towel (Test)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 14:50:17 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 100 lbs.    Actual net: 100 lbs.    Quantity (Estimated): 83
+2019/06/06 14:50:28 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 200 lbs.    Cart Net: 100 lbs.    CCT Printed: 414696
+
+2019/06/06 14:50:36 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~
+2019/06/06 14:50:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 18:45:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 18:45:27 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 18:45:33 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586741
+2019/06/06 18:45:33 User: admin  [Next Item] button programatically clicked
+2019/06/06 18:47:09 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 18:48:11 User: admin  Cart weighed> Gross: 742 lbs.    Prev. Gross: 0 lbs.    Actual net: 5 lbs.    Quantity (Estimated): 2
+2019/06/06 18:52:30 User: admin  [Next Cart] button clicked> Cart ID#2160    Cart Gross: 742 lbs.    Cart Net: 582 lbs.    CCT Printed: 414697
+
+2019/06/06 18:52:39 User: admin  Cart Packer program continued~~~~~~Customer: Hotel Lincoln~~~~~~Cost Center: Rooms~~~~~~
+2019/06/06 18:52:43 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 19:28:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 19:28:27 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 19:31:06 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 19:31:46 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 19:56:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 19:56:15 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 19:56:20 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586742
+2019/06/06 19:56:20 User: admin  [Next Item] button programatically clicked
+2019/06/06 20:12:26 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 20:12:30 User: admin  Cart weighed> Gross: 742 lbs.    Prev. Gross: 0 lbs.    Actual net: 5 lbs.    Quantity (Estimated): 2
+2019/06/06 20:20:59 User: admin  [Next Cart] button clicked> Cart ID#2160    Cart Gross: 742 lbs.    Cart Net: 582 lbs.    CCT Printed: 414698
+
+2019/06/06 20:21:08 User: admin  Cart Packer program continued~~~~~~Customer: Hotel Lincoln~~~~~~Cost Center: Rooms~~~~~~
+
+2019/06/06 21:03:22 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 21:03:22 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 21:03:28 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586743
+2019/06/06 21:03:28 User: admin  [Next Item] button programatically clicked
+
+2019/06/06 21:11:10 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 21:11:11 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 21:11:18 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586743
+2019/06/06 21:11:18 User: admin  [Next Item] button programatically clicked
+2019/06/06 21:12:40 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 21:12:46 User: admin  Cart weighed> Gross: 742 lbs.    Prev. Gross: 0 lbs.    Actual net: 5 lbs.    Quantity (Estimated): 
+2019/06/06 21:14:00 User: admin  [Next Cart] button clicked> Cart ID#2160    Cart Gross: 742 lbs.    Cart Net: 582 lbs.    CCT Printed: 414699
+
+2019/06/06 21:14:08 User: admin  Cart Packer program continued~~~~~~Customer: Hotel Lincoln~~~~~~Cost Center: Rooms~~~~~~
+2019/06/06 21:14:20 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 21:18:58 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 21:18:59 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 21:19:13 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586744
+2019/06/06 21:19:14 User: admin  [Next Item] button programatically clicked
+2019/06/06 21:19:19 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 21:19:22 User: admin  Cart weighed> Gross: 737 lbs.  Tare: 160 lbs.    Actual net: 577 lbs.    Quantity (Estimated): 214
+2019/06/06 21:19:32 User: admin  [Next Item ] button clicked> 
+2019/06/06 21:20:43 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 21:24:38 User: admin  Cart weighed> Gross: 742 lbs.    Prev. Gross: 737 lbs.    Actual net: 5 lbs.    Quantity (Estimated): 
+2019/06/06 21:33:20 User: admin  [Next Cart] button clicked> Cart ID#2160    Cart Gross: 742 lbs.    Cart Net: 582 lbs.    CCT Printed: 414700
+
+2019/06/06 21:40:19 User: admin  Cart Packer program continued~~~~~~Customer: Hotel Lincoln~~~~~~Cost Center: Rooms~~~~~~
+2019/06/06 21:40:32 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 22:03:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 22:03:35 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 22:03:41 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586745
+2019/06/06 22:03:41 User: admin  [Next Item] button programatically clicked
+2019/06/06 22:04:04 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 22:04:14 User: admin  Cart weighed> Gross: 737 lbs.  Tare: 160 lbs.    Actual net: 577 lbs.    Quantity (Estimated): 214
+2019/06/06 22:04:26 User: admin  [Next Item ] button clicked> 
+
+2019/06/06 22:22:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 22:22:15 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 22:22:21 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 22:22:21 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 22:22:34 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586745
+2019/06/06 22:22:35 User: admin  [Next Item] button programatically clicked
+2019/06/06 22:22:41 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 22:22:50 User: admin  Cart weighed> Gross: 737 lbs.  Tare: 160 lbs.    Actual net: 577 lbs.    Quantity (Estimated): 214
+2019/06/06 22:23:10 User: admin  [Next Item ] button clicked> 
+
+2019/06/06 22:27:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 22:27:21 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 22:27:28 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586745
+2019/06/06 22:27:28 User: admin  [Next Item] button programatically clicked
+2019/06/06 22:27:59 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 22:28:03 User: admin  Cart weighed> Gross: 742 lbs.    Prev. Gross: 0 lbs.    Actual net: 5 lbs.    Quantity (Estimated): 
+2019/06/06 22:28:46 User: admin  [Next Cart] button clicked> Cart ID#2160    Cart Gross: 742 lbs.    Cart Net: 582 lbs.    CCT Printed: 414701
+
+2019/06/06 22:29:13 User: admin  Cart Packer program continued~~~~~~Customer: Hotel Lincoln~~~~~~Cost Center: Rooms~~~~~~
+2019/06/06 22:29:15 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 22:46:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 22:46:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/06/06 22:47:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/06/06 22:47:52 User: admin  Customer selected> Hotel Lincoln    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/06 22:48:11 User: admin  Cart identified> #2160  Tare: 160 lbs.  Record: CS-586746
+2019/06/06 22:48:11 User: admin  [Next Item] button programatically clicked
+2019/06/06 22:48:22 User: admin  Item selected> Flat sheet (King)    ACPW: 2.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 22:48:28 User: admin  Cart weighed> Gross: 737 lbs.  Tare: 160 lbs.    Actual net: 577 lbs.    Quantity (Estimated): 214
+2019/06/06 22:48:46 User: admin  [Next Item ] button clicked> 
+2019/06/06 22:49:54 User: admin  Item selected> Hand towel    ACPW: 0.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2019/06/06 22:50:00 User: admin  Cart weighed> Gross: 750 lbs.    Prev. Gross: 737 lbs.    Actual net: 13 lbs.    Quantity (Estimated): 
+2019/06/06 22:50:31 User: admin  [Next Item ] button clicked> 
+2019/06/06 22:52:34 User: admin  Item Deleted: Hand towel
+2019/06/06 22:52:37 User: admin  Item Deleted: Hand towel
+2019/06/06 22:52:41 User: admin  Item Deleted: Flat sheet (King)
+2019/06/06 22:52:43 User: admin  Cart Packer program closed------------------------------------------------------

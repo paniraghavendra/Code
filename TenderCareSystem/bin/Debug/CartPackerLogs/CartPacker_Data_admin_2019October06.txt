@@ -1,0 +1,21 @@
+
+2019/10/06 09:25:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/10/06 09:26:07 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/10/06 12:19:02 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2019/10/06 12:19:06 User: admin  Cart Packer program closed------------------------------------------------------
+
+2019/10/06 14:06:21 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/10/06 14:06:24 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2019/10/06 14:06:30 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-586867
+2019/10/06 14:06:32 User: admin  [Next Item] button programatically clicked
+2019/10/06 14:06:37 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/10/06 14:06:42 User: admin  Quantity (Physical count): 56    Calc. net: 168.0 lbs.
+2019/10/06 14:06:46 User: admin  Cart weighed> Gross: 270 lbs.  Tare: 100 lbs.    Actual net: 170 lbs.    % Diff: 1 %
+2019/10/06 14:07:01 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 270 lbs.    Cart Net: 170 lbs.    CCT Printed: 414824
+
+2019/10/06 14:07:17 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2019/10/06 14:07:25 User: admin  Cart Packer program closed------------------------------------------------------

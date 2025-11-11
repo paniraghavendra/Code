@@ -1,0 +1,27 @@
+
+2022/07/18 09:59:25 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/07/18 09:59:50 User: admin  Customer selected> Hyatt Regency O'Hare    Default cost center: Rooms    Default linen stage: Circulating
+2022/07/18 10:00:11 User: admin  Cart identified> #9996  Tare: 100 lbs.  Record: CS-775852
+2022/07/18 10:00:12 User: admin  [Next Item] button programatically clicked
+2022/07/18 10:00:17 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2022/07/18 10:00:19 User: admin  Quantity (Physical count): 1    Calc. net: 0.5 lbs.
+2022/07/18 10:00:21 User: admin  Cart weighed> Gross: 100 lbs.  Tare: 100 lbs.    Actual net: -100    % Diff: 0 %
+2022/07/18 10:00:24 User: admin  [Next Cart] button clicked> Cart ID#9996    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 
+
+2022/07/18 10:00:26 User: admin  Hyatt Regency O'Hare  Cart ID kbd#9996    CCT Printed:    From <Plant> To Hyatt Regency O'Hare
+
+2022/07/18 10:00:26 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency O'Hare~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2022/07/18 10:01:57 User: admin  Customer selected> Hyatt Regency O'Hare
+2022/07/18 10:01:57 User: admin  Cost center selected> Rooms
+2022/07/18 10:01:57 User: admin  Cart identified> #9996  Tare: 100 lbs.  Record: CS-775852
+2022/07/18 10:01:57 User: admin  [Next Item] button programatically clicked
+2022/07/18 10:01:58 User: admin  Item selected> Bed pad (Double)    ACPW: 1.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2022/07/18 10:02:01 User: admin  Quantity (Physical count): 2    Calc. net: 3.0 lbs.
+2022/07/18 10:02:03 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 100 lbs.    Actual net: 100 lbs.    % Diff: 3233 %
+2022/07/18 10:02:08 User: admin  [Next Cart] button clicked> Cart ID#9996    Cart Gross: 200 lbs.    Cart Net: 100 lbs.    CCT Printed: 603809
+
+2022/07/18 10:02:17 User: admin  Hyatt Regency O'Hare  Cart ID#9996    CCT Printed: 603809   From <Plant> To Hyatt Regency O'Hare
+
+2022/07/18 10:02:17 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency O'Hare~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2022/07/18 10:23:30 User: admin  Cart Packer program closed------------------------------------------------------

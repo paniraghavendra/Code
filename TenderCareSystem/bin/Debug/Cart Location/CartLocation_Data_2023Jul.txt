@@ -1,0 +1,75 @@
+2023/07/02 19:55:05 User: admin  Cart ID#-1 From <Plant> To Langham DM-259134
+2023/07/02 20:19:57 User: admin  Cart ID#2345 From Langham To <Plant> SR-165018
+2023/07/02 20:30:42 User: admin  Cart ID#2346 From Langham To <Plant> SR-165019
+2023/07/02 23:28:13 User: admin  Test Customer 1  Cart ID#2349    CCT Printed: 713724  From <Plant> To Pending Manifest for Test Customer 1
+2023/07/02 23:31:29 User: admin  Test Customer 1  Cart ID#2310    CCT Printed: 713725  From <Plant> To Pending Manifest for Test Customer 1
+2023/07/02 23:41:15 User: admin  Test Customer 1  Cart ID#2398    CCT Printed: 713727  From <Plant> To Pending Manifest for Test Customer 1
+2023/07/02 23:42:12 User: admin  Test Customer 1  Cart ID#-1    BCT Printed: 713728  From <Plant> To Pending Manifest for Test Customer 1
+2023/07/07 00:14:19 User: admin  Cart ID#2319 From Test Customer 1 To <Plant> SR-165020
+2023/07/07 00:30:32 User: admin  Cart ID#2314 From Test Customer 1 To <Plant> SR-165020
+2023/07/07 00:38:49 User: admin  Cart ID#2317 From Test Customer 1 To <Plant> SR-165021
+2023/07/07 13:32:01 User: admin  Cart ID#2345 From Test Customer 1 To <Plant> SR-165021
+2023/07/07 15:33:42 User: admin  Cart ID#2365 From Test Customer 1 To <Plant> SR-165022
+2023/07/07 16:16:15 User: admin  Cart ID#2347 From JW Marriott To <Plant> SR-165022
+2023/07/07 17:02:15 User: admin  Cart ID#2356 From Test Customer 1 To <Plant> SR-165023
+2023/07/07 18:49:27 User: admin  Cart ID#2385 From Test Customer 1 To <Plant> SR-165023
+2023/07/07 18:57:42 User: admin  Cart ID#2345 From Test Customer 1 To <Plant> SR-165023
+2023/07/07 20:16:23 User: admin  Cart ID#2353 From Test Customer 1 To <Plant> SR-165024
+2023/07/10 09:03:40 User: admin  Cart ID#2347 From Test Customer 1 To <Plant> SR-165024
+2023/07/20 06:49:38 User: admin  Cart ID#3246 From <Plant> To Marriott MM DM-260304
+2023/07/20 07:17:55 User: admin  Cart ID#3781 From <Plant> To Marriott MM DM-260305
+2023/07/21 07:59:31 User: admin  Cart ID#2810 From <Plant> To Marriott Marquis DM-260306
+2023/07/21 09:00:30 User: admin  Cart ID#3501 From <Plant> To Sheraton Grand Chicago DM-260307
+2023/07/21 09:06:15 User: admin  Sheraton Grand Chicago  Cart ID#-1    BCT Printed: 721218  From <Plant> To Pending Manifest for Sheraton Grand Chicago
+2023/07/21 09:07:16 User: admin  Cart ID#3584 From <Plant> To Sheraton Grand Chicago DM-260308
+2023/07/21 09:07:16 User: admin  Cart ID#6367 From <Plant> To Sheraton Grand Chicago DM-260308
+2023/07/21 09:07:16 User: admin  Cart ID#3525 From <Plant> To Sheraton Grand Chicago DM-260308
+2023/07/21 09:07:16 User: admin  Cart ID#-1 From <Plant> To Sheraton Grand Chicago DM-260308
+2023/07/21 13:32:21 User: admin  Sheraton Grand Chicago  Cart ID#-1    BCT Printed: 721219  From <Plant> To Pending Manifest for Sheraton Grand Chicago
+2023/07/21 13:34:15 User: admin  Cart ID#3459 From <Plant> To Sheraton Grand Chicago DM-260309
+2023/07/21 13:34:15 User: admin  Cart ID#2659 From <Plant> To Sheraton Grand Chicago DM-260309
+2023/07/21 13:34:15 User: admin  Cart ID#3564 From <Plant> To Sheraton Grand Chicago DM-260309
+2023/07/21 13:34:15 User: admin  Cart ID#6351 From <Plant> To Sheraton Grand Chicago DM-260309
+2023/07/21 13:34:15 User: admin  Cart ID#-1 From <Plant> To Sheraton Grand Chicago DM-260309
+2023/07/21 15:08:54 User: admin  Test Customer 1  Cart ID#2453    CCT Printed: 721220  From <Plant> To Pending Manifest for Test Customer 1
+2023/07/21 15:09:46 User: admin  Test Customer 1  Cart ID#-1    BCT Printed: 721221  From <Plant> To Pending Manifest for Test Customer 1
+2023/07/21 15:11:05 User: admin  Test Customer 1  Cart ID#2345    CCT Printed: 721222  From <Plant> To Pending Manifest for Test Customer 1
+2023/07/21 15:13:41 User: admin  Cart ID#2453 From <Plant> To Test Customer 1 DM-260310
+2023/07/21 15:13:41 User: admin  Cart ID#-1 From <Plant> To Test Customer 1 DM-260310
+2023/07/21 15:13:41 User: admin  Cart ID#2345 From <Plant> To Test Customer 1 DM-260310
+2023/07/24 09:11:57 User: admin  Test Customer 1  Cart ID#-1    BCT Printed: 721223  From <Plant> To Pending Manifest for Test Customer 1
+2023/07/24 09:13:27 User: admin  Park Hyatt  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Park Hyatt
+2023/07/24 09:14:25 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 721224  From <Plant> To Pending Manifest for JW Marriott
+2023/07/24 10:35:06 User: admin  Test Customer 1  Cart ID#-2    BCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2023/07/24 10:41:13 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 721225  From <Plant> To Pending Manifest for JW Marriott
+2023/07/24 10:47:43 User: admin  JW Marriott  Cart ID#-2    BCT Printed: 721226  From <Plant> To Pending Manifest for JW Marriott
+2023/07/24 11:13:14 User: admin  JW Marriott  Cart ID#-3    BCT Printed: 721227  From <Plant> To Pending Manifest for JW Marriott
+2023/07/31 12:36:34 User: admin  Cart ID#2345 From Graduate Evanston To <Plant> SR-166142
+2023/08/04 16:29:00 User: admin  Cart ID#-1 From <Plant> To Test Customer 1 DM-261353
+2023/08/04 16:29:00 User: admin  Cart ID#2389 From <Plant> To Test Customer 1 DM-261353
+2023/08/04 23:46:20 User: admin  Cart ID#-1 From <Plant> To Test Customer 1 DM-261354
+2023/08/04 20:07:43 User: admin  Cart ID#2389 From <Plant> To Test Customer 1 DM-261355
+2023/08/09 18:24:13 User: admin  Cart ID#2342 From Marriott Marquis To <Plant> SR-166469
+2023/08/09 18:34:38 User: admin  Cart ID#2399 From JW Marriott To <Plant> SR-166469
+2023/08/09 19:31:03 User: admin  Cart ID#2387 From Hyatt MM To <Plant> SR-166470
+2023/08/09 19:32:34 User: admin  Cart ID#2319 From Test Customer 1 To <Plant> SR-166470
+2023/08/11 22:17:53 User: admin  Cart ID#2343 From Hyatt MM To <Plant> SR-166470
+2023/08/12 20:51:17 User: admin  Cart ID#2343 From JW Marriott To <Plant> SR-166911
+2023/08/13 08:38:29 User: admin  Cart ID#2347 From Test Customer 1 To <Plant> SR-166911
+2023/08/13 08:51:22 User: admin  Cart ID#2391 From Test Customer 1 To <Plant> SR-166911
+2023/08/14 14:20:24 User: admin  Cart ID#9996 From Trump To <Plant> SR-166912
+2023/08/16 12:07:15 User: admin  Cart ID#2344 From Test Customer 1 To <Plant> SR-166912
+2023/08/16 19:00:53 User: admin  Cart ID#9997 From Four Seasons To <Plant> SR-166913
+2023/08/16 20:02:00 User: admin  Cart ID#9998 From Test Customer 1 To <Plant> SR-166914
+2023/08/18 17:40:31 User: admin  Cart ID#9997 From JW Marriott To <Plant> SR-167143
+2023/08/21 11:14:11 User: admin  Test Customer 1  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2023/08/21 11:14:20 User: admin  Test Customer 1  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2023/08/21 11:14:42 User: admin  Test Customer 1  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Test Customer 1
+2023/08/21 14:47:37 User: admin  Test Customer 1  Cart ID#-3    BCT Printed: 733847  From <Plant> To Pending Manifest for Test Customer 1
+2023/08/21 17:32:26 User: admin  Test Customer 1  Cart ID#-4    BCT Printed: 733848  From <Plant> To Pending Manifest for Test Customer 1
+2023/08/21 17:34:25 User: admin  Cart ID#-1 From <Plant> To Test Customer 1 DM-262344
+2023/08/21 17:34:25 User: admin  Cart ID#-1 From <Plant> To Test Customer 1 DM-262344
+2023/08/21 17:34:25 User: admin  Cart ID#-3 From <Plant> To Test Customer 1 DM-262344
+2023/08/21 17:34:25 User: admin  Cart ID#-4 From <Plant> To Test Customer 1 DM-262344
+2023/08/21 17:55:39 User: admin  Test Customer 1  Cart ID#-1    BCT Printed: 733849  From <Plant> To Pending Manifest for Test Customer 1
+2023/08/22 08:27:19 User: admin  Test Customer 1  Cart ID#-2    BCT Printed: 733850  From <Plant> To Pending Manifest for Test Customer 1

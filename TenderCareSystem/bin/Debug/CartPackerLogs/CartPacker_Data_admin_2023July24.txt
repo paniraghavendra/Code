@@ -1,0 +1,98 @@
+
+2023/07/24 09:11:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/07/24 09:11:30 User: admin  Item selected> Bath towel (Test)    ACPW: 1.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 09:11:30 User: admin  Quantity (Physical count): 2    Calc. net: 2.0 lbs.
+2023/07/24 09:11:32 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/07/24 09:11:36 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 721223
+
+2023/07/24 09:11:57 User: admin  Test Customer 1  Cart ID#-1    BCT Printed: 721223   From <Plant> To Test Customer 1
+
+2023/07/24 09:11:57 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/07/24 09:12:21 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/07/24 09:12:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/07/24 09:13:23 User: admin  Item selected> Discard    ACPW: 3.40 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 09:13:23 User: admin  Quantity (Physical count): 1    Calc. net: 3.4 lbs.
+2023/07/24 09:13:25 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/07/24 09:13:25 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 
+
+2023/07/24 09:13:27 User: admin  Park Hyatt  Cart ID#-1    BCT Printed:    From <Plant> To Park Hyatt
+
+2023/07/24 09:13:27 User: admin  Cart Packer program continued~~~~~~Customer: Park Hyatt~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/07/24 09:13:34 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/07/24 09:13:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/07/24 09:13:53 User: admin  Item selected> Bath towel    ACPW: 1.45 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 09:13:53 User: admin  Quantity (Physical count): 1    Calc. net: 1.4 lbs.
+2023/07/24 09:13:55 User: admin  Cart weighed> Gross: 1 lbs.  Tare: 0 lbs.    Actual net: 1 lbs.    % Diff: -31 %
+2023/07/24 09:14:00 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 1 lbs.    Cart Net: 1 lbs.    BCT Printed: 721224
+
+2023/07/24 09:14:25 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 721224   From <Plant> To JW Marriott
+
+2023/07/24 09:14:25 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/07/24 09:16:36 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/07/24 10:34:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/07/24 10:34:59 User: admin  Item selected> Discard    ACPW: 0.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 10:34:59 User: admin  Quantity (Physical count): 1    Calc. net: 0.0 lbs.
+2023/07/24 10:35:03 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/07/24 10:35:03 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    BCT Printed: 
+
+2023/07/24 10:35:06 User: admin  Test Customer 1  Cart ID#-2    BCT Printed:    From <Plant> To Test Customer 1
+
+2023/07/24 10:35:06 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Spa~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/07/24 10:35:10 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/07/24 10:35:14 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/07/24 10:40:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/07/24 10:40:47 User: admin  Item selected> Bath mat    ACPW: 0.77 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 10:40:47 User: admin  Quantity (Physical count): 1    Calc. net: 0.8 lbs.
+2023/07/24 10:40:49 User: admin  Cart weighed> Gross: 1 lbs.  Tare: 0 lbs.    Actual net: 1 lbs.    % Diff: 30 %
+2023/07/24 10:40:54 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 1 lbs.    Cart Net: 1 lbs.    BCT Printed: 721225
+
+2023/07/24 10:41:13 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 721225   From <Plant> To JW Marriott
+
+2023/07/24 10:41:13 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Spa~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/07/24 10:41:33 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/07/24 10:46:11 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/07/24 10:46:36 User: admin  Item selected> Discard    ACPW: 2.94 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 10:46:36 User: admin  Quantity (Physical count): 10    Calc. net: 29.4 lbs.
+2023/07/24 10:46:39 User: admin  Cart weighed> Gross: 30 lbs.  Tare: 0 lbs.    Actual net: 30 lbs.    % Diff: 2 %
+2023/07/24 10:46:46 User: admin  [Discard Item ] button clicked> 
+2023/07/24 10:47:07 User: admin  Item selected> Trash    ACPW: 31 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 10:47:07 User: admin  Quantity (Physical count): 0    Calc. net: 0 lbs.
+2023/07/24 10:46:39 User: admin  Cart weighed> Gross: 31 lbs.  Prev. Gross: 30    Actual net: 1 lbs.    % Diff: 0 %
+2023/07/24 10:47:10 User: admin  [Discard Item ] button clicked> 
+2023/07/24 10:47:19 User: admin  Item selected> Discard    ACPW: 4.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 10:47:19 User: admin  Quantity (Physical count): 1    Calc. net: 4.0 lbs.
+2023/07/24 10:47:21 User: admin  Cart weighed> Gross: 34 lbs.  Prev. Gross: 31    Actual net: 3 lbs.    % Diff: -25 %
+2023/07/24 10:47:29 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 34 lbs.    Cart Net: 34 lbs.    BCT Printed: 721226
+
+2023/07/24 10:47:43 User: admin  JW Marriott  Cart ID#-2    BCT Printed: 721226   From <Plant> To JW Marriott
+
+2023/07/24 10:47:43 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Spa~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/07/24 10:47:58 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/07/24 11:12:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/07/24 11:12:45 User: admin  Item selected> Hotel Property    ACPW: 2 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 11:12:45 User: admin  Quantity (Physical count): 2    Calc. net: 4 lbs.
+2023/07/24 11:12:49 User: admin  Cart weighed> Gross: 2 lbs.  Tare: 0 lbs.    Actual net: 0    % Diff: 0 %
+2023/07/24 11:12:49 User: admin  [Discard Item ] button clicked> 
+2023/07/24 11:12:56 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/07/24 11:12:56 User: admin  Quantity (Physical count): 3    Calc. net: 9 lbs.
+2023/07/24 11:13:00 User: admin  Cart weighed> Gross: 3 lbs.  Prev. Gross: 2    Actual net: 1 lbs.    % Diff: 0 %
+2023/07/24 11:13:00 User: admin  [Next Cart] button clicked> Cart ID#-3    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 721227
+
+2023/07/24 11:13:14 User: admin  JW Marriott  Cart ID#-3    BCT Printed: 721227   From <Plant> To JW Marriott
+
+2023/07/24 11:13:14 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Spa~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/07/24 11:34:00 User: admin  Cart Packer program closed------------------------------------------------------

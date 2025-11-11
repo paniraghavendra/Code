@@ -1,0 +1,51 @@
+
+2023/03/16 15:50:24 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/16 15:50:25 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/16 15:50:42 User: admin  Cart identified> #2344  Tare: 133 lbs.  Record: CS-848265
+2023/03/16 15:50:43 User: admin  [Next Item] button programatically clicked
+2023/03/16 15:50:53 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/16 15:50:53 User: admin  Quantity (Physical count): 2    Calc. net: 6.0 lbs.
+2023/03/16 15:51:02 User: admin  Cart weighed> Gross: 139 lbs.  Tare: 133 lbs.    Actual net: 6 lbs.    % Diff: 0 %
+2023/03/16 15:51:15 User: admin  [Next Cart] button clicked> Cart ID#2344    Cart Gross: 139 lbs.    Cart Net: 6 lbs.    CCT Printed: 676222
+
+2023/03/16 15:51:25 User: admin  Test Customer 1  Cart ID kbd#2344    CCT Printed: 676222   From <Plant> To Test Customer 1
+
+2023/03/16 15:51:25 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/03/16 15:54:04 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/16 16:04:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/16 16:04:35 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/16 16:04:47 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-848266
+2023/03/16 16:04:47 User: admin  [Next Item] button programatically clicked
+2023/03/16 16:04:56 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/16 16:04:57 User: admin  Quantity (Physical count): 2    Calc. net: 6.0 lbs.
+2023/03/16 16:05:03 User: admin  Cart weighed> Gross: 152 lbs.  Tare: 146 lbs.    Actual net: 6 lbs.    % Diff: 0 %
+2023/03/16 16:05:12 User: admin  [Next Cart] button clicked> Cart ID#2346    Cart Gross: 152 lbs.    Cart Net: 6 lbs.    CCT Printed: 676223
+
+2023/03/16 16:07:01 User: admin  Test Customer 1  Cart ID kbd#2346    CCT Printed: 676223   From <Plant> To Test Customer 1
+
+2023/03/16 16:07:01 User: admin  Cart Packer program continued~~~~~~Customer: Test Customer 1~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2023/03/16 16:07:14 User: admin  Customer selected> Test Customer 1
+2023/03/16 16:07:14 User: admin  Cost center selected> Rooms
+2023/03/16 16:07:14 User: admin  Cart identified> #2342  Tare: 143 lbs.  Record: CS-848266
+2023/03/16 16:07:14 User: admin  [Next Item] button programatically clicked
+2023/03/16 16:07:23 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/16 16:07:23 User: admin  Quantity (Physical count): 2    Calc. net: 6.0 lbs.
+2023/03/16 16:07:31 User: admin  Cart weighed> Gross: 149 lbs. Tare: 143 lbs.    Actual net: 6 lbs.    % Diff: 0 %
+2023/03/16 16:11:45 User: admin  Item Deleted: Bathrobe
+
+2023/03/16 16:11:48 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/16 16:11:50 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/16 16:11:53 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/16 16:11:58 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/16 16:12:00 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/16 16:12:13 User: admin  Cart identified> #2326  Tare: 126 lbs.  Record: CS-848267
+2023/03/16 16:12:13 User: admin  [Next Item] button programatically clicked
+2023/03/16 16:12:25 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/16 16:12:25 User: admin  Quantity (Physical count): 20    Calc. net: 60.0 lbs.
+2023/03/16 16:12:34 User: admin  Cart weighed> Gross: 186 lbs. Tare: 126 lbs.    Actual net: 60 lbs.    % Diff: 0 %
+2023/03/16 16:15:15 User: admin  Item Deleted: Bathrobe

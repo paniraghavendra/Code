@@ -1,0 +1,54 @@
+01/22/2024 00:14:11  User : admin  User Login
+01/22/2024 00:14:16  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 00:20:18  User : admin  User Login
+01/22/2024 00:20:21  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 00:32:19  User : admin  User Login
+01/22/2024 00:32:22  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 00:42:31  User : admin  User Login
+01/22/2024 00:42:35  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 00:57:38  User : admin  User Login
+01/22/2024 00:57:42  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 00:58:38  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 01:02:11  User : admin  User Login
+01/22/2024 01:02:15  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 01:06:42  User : admin  Production\Reports\Clean Shipping
+01/22/2024 01:08:01  User : admin  Production\Reports\Production by Linen Item Category
+01/22/2024 01:11:47  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 01:12:30  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 01:14:53  User : admin  Production\Reports\Clean Shipping
+01/22/2024 01:16:44  User : admin  Production\Reports\Production by Linen Item Category
+01/22/2024 01:18:23  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 01:24:05  User : admin  User Login
+01/22/2024 01:24:08  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 01:50:35  User : admin  LogOut
+01/22/2024 07:50:52  User : admin  User Login
+01/22/2024 07:50:56  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 07:57:10  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 08:05:52  User : admin  User Login
+01/22/2024 08:05:55  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:19:51  User : admin  User Login
+01/22/2024 19:24:50  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:28:05  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:34:47  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:39:31  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:40:53  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:43:33  User : admin  User Login
+01/22/2024 19:43:37  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:45:04  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:46:19  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:49:36  User : admin  User Login
+01/22/2024 19:49:41  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:53:13  User : admin  User Login
+01/22/2024 19:53:17  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:55:10  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:56:31  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:57:22  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 19:59:01  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 20:06:37  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 20:21:57  User : admin  User Login
+01/22/2024 20:22:00  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 20:24:10  User : admin  User Login
+01/22/2024 20:24:13  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 20:28:25  User : admin  User Login
+01/22/2024 20:28:28  User : admin  Hanger Bar\Hanger Bar
+01/22/2024 20:54:55  User : admin  LogOut

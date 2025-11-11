@@ -1,0 +1,21 @@
+09/09/2024 04:04:56  User : admin  User Login
+09/09/2024 04:05:02  User : admin  Production\Delivery Manifests
+09/09/2024 08:50:16  User : admin  User Login
+09/09/2024 09:22:33  User : admin  User Login
+09/09/2024 09:22:40  User : admin  Labor Projection Report\Reports\Labor Projection Report
+09/09/2024 12:39:54  User : admin  User Login
+09/09/2024 12:43:18  User : admin  Production\Delivery Manifests
+09/09/2024 13:03:26  User : admin  User Login
+09/09/2024 13:03:51  User : admin  Production\Delivery Manifests
+09/09/2024 13:29:56  User : admin  LogOut
+09/09/2024 13:45:05  User : admin  User Login
+09/09/2024 13:56:55  User : admin  Production\Cart Packer
+09/09/2024 14:27:38  User : admin  User Login
+09/09/2024 14:27:42  User : admin  Production\Cart Packer
+09/09/2024 15:18:44  User : admin  User Login
+09/09/2024 15:18:48  User : admin  Production\Cart Packer
+09/09/2024 15:20:10  User : admin  User Login
+09/09/2024 15:20:13  User : admin  Production\Cart Packer
+09/09/2024 15:25:17  User : admin  User Login
+09/09/2024 15:25:25  User : admin  Production\Clean Shipping
+09/09/2024 15:30:00  User : admin  User Login

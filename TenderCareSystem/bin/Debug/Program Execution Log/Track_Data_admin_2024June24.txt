@@ -1,0 +1,27 @@
+06/24/2024 15:54:01  User : admin  User Login
+06/24/2024 15:54:07  User : admin  Customers\Editor
+06/24/2024 16:11:24  User : admin  User Login
+06/24/2024 16:11:27  User : admin  Customers\Editor
+06/24/2024 16:22:23  User : admin  User Login
+06/24/2024 16:22:26  User : admin  Customers\Editor
+06/24/2024 16:42:23  User : admin  User Login
+06/24/2024 16:42:27  User : admin  Production\Cart Packer
+06/24/2024 18:35:51  User : admin  User Login
+06/24/2024 18:38:11  User : admin  User Login
+06/24/2024 18:40:37  User : admin  User Login
+06/24/2024 18:42:39  User : admin  User Login
+06/24/2024 19:10:22  User : admin  User Login
+06/24/2024 19:11:42  User : admin  User Login
+06/24/2024 19:27:46  User : admin  User Login
+06/24/2024 19:42:29  User : admin  User Login
+06/24/2024 19:46:27  User : admin  User Login
+06/24/2024 20:40:04  User : admin  User Login
+06/24/2024 21:06:35  User : admin  LogOut
+06/24/2024 22:07:24  User : admin  User Login
+06/24/2024 22:07:28  User : admin  Carts && Hanger Bars\Editor
+06/24/2024 22:43:01  User : admin  User Login
+06/24/2024 22:44:06  User : admin  Carts && Hanger Bars\Editor
+06/24/2024 23:19:10  User : admin  User Login
+06/24/2024 23:19:13  User : admin  Carts && Hanger Bars\Editor
+06/24/2024 23:26:33  User : admin  User Login
+06/24/2024 23:26:37  User : admin  Carts && Hanger Bars\Editor

@@ -1,0 +1,16 @@
+
+2024/07/01 18:28:21 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/07/01 18:28:39 User: admin  9992 Cart ID    Selected for customer Test Customer 1
+
+
+2024/07/01 18:34:26 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/07/01 18:34:39 User: admin  9992 Cart ID    Selected for customer Test Customer 1
+
+2024/07/01 18:35:04 User: admin  9992 Cart ID    HB Scaled in B0009 HB Wt .7
+
+2024/07/01 18:35:19 User: admin  9992 Cart ID    HB Scaled in B0010 HB Wt .7
+
+2024/07/01 18:37:29 User: admin  9992 Cart ID    HB Scaled in B0009 HB Wt .7
+
+2024/07/01 18:37:29 User: admin  9992 Cart ID    HB Scaled in B0010 HB Wt .7
+

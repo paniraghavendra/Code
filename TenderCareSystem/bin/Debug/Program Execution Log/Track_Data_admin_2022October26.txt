@@ -1,0 +1,16 @@
+10/26/2022 08:21:26  User : admin  User Login
+10/26/2022 08:21:32  User : admin  Production\Soil Receiving\Carts
+10/26/2022 08:33:54  User : admin  User Login
+10/26/2022 08:34:17  User : admin  Production\Soil Receiving\Carts
+10/26/2022 08:39:49  User : admin  User Login
+10/26/2022 08:39:52  User : admin  Production\Soil Receiving\Carts
+10/26/2022 08:54:27  User : admin  Carts\Reports\Cart Tracking
+10/26/2022 09:06:59  User : admin  Production\Delivery Manifests
+10/26/2022 09:40:40  User : admin  User Login
+10/26/2022 09:41:09  User : admin  Labor Projection Report\Reports\Labor Projection Report
+10/26/2022 10:40:11  User : admin  User Login
+10/26/2022 10:40:18  User : admin  Production\Soil Receiving\Carts
+10/26/2022 17:57:21  User : admin  User Login
+10/26/2022 18:19:59  User : admin  User Login
+10/26/2022 18:20:12  User : admin  Production\Soil Receiving\Carts
+10/26/2022 18:47:23  User : admin  Production\Soil Receiving\Carts

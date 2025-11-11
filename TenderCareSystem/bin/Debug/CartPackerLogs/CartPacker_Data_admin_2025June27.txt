@@ -1,0 +1,130 @@
+
+2025/06/27 15:36:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/27 15:36:33 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/27 15:37:09 User: admin  Cart identified> #2788  Tare: 125 lbs.  Record: CS-1142265
+2025/06/27 15:37:11 User: admin  [Next Item] button programatically clicked
+2025/06/27 15:37:41 User: admin  Item selected> Bath towel    ACPW: 1.50 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/27 15:37:48 User: admin  Cart weighed>  Tare: 125 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2025/06/27 15:37:48 User: admin  Item Deleted: Bath towel
+2025/06/27 15:38:03 User: admin   Cart #2788 cancelled
+Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/27 15:38:09 User: admin  [Next Item] button programatically clicked
+2025/06/27 15:38:16 User: admin  Item selected> Blanket    ACPW: 5.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:38:25 User: admin  Quantity (Physical count): 10    Calc. net: 50.0 lbs.
+2025/06/27 15:38:33 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 126 lbs.    Actual net: 74 lbs.    % Diff: 48 %
+2025/06/27 15:39:12 User: admin  [Next Item ] button clicked> 
+2025/06/27 15:39:32 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:39:37 User: admin  Quantity (Physical count): 20    Calc. net: 60.0 lbs.
+2025/06/27 15:39:49 User: admin  Cart weighed> Gross: 260 lbs.  Prev. Gross: 200    Actual net: 60 lbs.    % Diff: 0 %
+2025/06/27 15:40:04 User: admin  [Next Cart] button clicked> Cart ID#2877    Cart Gross: 260 lbs.    Cart Net: 134 lbs.    CCT Printed: 970223
+
+2025/06/27 15:40:15 User: admin  21C Museum Hotel  Cart ID kbd#2877    CCT Printed: 970223   From <Plant> To 21C Museum Hotel
+
+2025/06/27 15:40:15 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/27 15:40:22 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/27 15:42:58 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/27 15:43:01 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/27 15:43:37 User: admin  Cart identified> #2877  Tare: 126 lbs.  Record: CS-1142266
+2025/06/27 15:43:39 User: admin  [Next Item] button programatically clicked
+2025/06/27 15:43:49 User: admin  Item selected> Blanket    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:43:56 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/06/27 15:44:03 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 126 lbs.    Actual net: 24 lbs.    % Diff: -20 %
+2025/06/27 15:44:17 User: admin  [Next Item ] button clicked> 
+2025/06/27 15:44:23 User: admin  Item selected> Fitness towel    ACPW: 0.25 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:44:27 User: admin  Quantity (Physical count): 20    Calc. net: 5.0 lbs.
+2025/06/27 15:44:03 User: admin  Cart weighed> Gross: 150 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2025/06/27 15:44:39 User: admin  Item Deleted: Fitness towel
+2025/06/27 15:44:45 User: admin  [Next Cart] button clicked> Cart ID#2877    Cart Gross: 150 lbs.    Cart Net: 24 lbs.    CCT Printed: 
+
+2025/06/27 15:44:50 User: admin  AC Chicago Hotel  Cart ID kbd#2877    CCT Printed:    From <Plant> To AC Chicago Hotel
+
+2025/06/27 15:44:50 User: admin  Cart Packer program continued~~~~~~Customer: AC Chicago Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/27 15:45:25 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/27 15:45:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/27 15:45:39 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/27 15:46:06 User: admin  Cart identified> #2877  Tare: 126 lbs.  Record: CS-1142266
+2025/06/27 15:46:08 User: admin  [Next Item] button programatically clicked
+2025/06/27 15:46:16 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:46:19 User: admin  Quantity (Physical count): 10    Calc. net: 5.0 lbs.
+2025/06/27 15:46:22 User: admin  Cart weighed> Gross: 150 lbs. Tare: 126 lbs.    Actual net: 24    % Diff: 380 %
+2025/06/27 15:46:29 User: admin  REASONABILITY TEST FAILED!!! 380% Diff. exceeds +/- 50% limit
+                                 Selected item: Baby blanket    Quantity: 10    ACPW: 0.50    Calc. Net Wt: 5.0
+                                 Curr. Gross Wt: 150  Tare: 126 lbs.    Actual Net Wt: 24    % Diff: 380 %
+2025/06/27 15:46:29 User: admin  Item: Baby blanket programmatically deleted
+Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/27 15:46:36 User: admin  [Next Item] button programatically clicked
+2025/06/27 15:46:39 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:46:43 User: admin  Quantity (Physical count): 10    Calc. net: 5.0 lbs.
+2025/06/27 15:46:55 User: admin  Cart weighed> Gross: 131 lbs.  Tare: 126 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2025/06/27 15:47:06 User: admin  [Next Item ] button clicked> 
+2025/06/27 15:47:10 User: admin  Item selected> Bathrobe    ACPW: 2.83 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:47:15 User: admin  Quantity (Physical count): 20    Calc. net: 56.6 lbs.
+2025/06/27 15:47:32 User: admin  Cart weighed> Gross: 178 lbs.    Actual net: 47 lbs.    % Diff: -17 %
+2025/06/27 15:47:50 User: admin  Item Deleted: Bathrobe
+2025/06/27 15:47:54 User: admin  [Next Cart] button clicked> Cart ID#2877    Cart Gross: 131 lbs.    Cart Net: 5 lbs.    CCT Printed: 
+
+2025/06/27 15:48:13 User: admin  Chicago Athletic Club  Cart ID kbd#2877    CCT Printed:    From <Plant> To Chicago Athletic Club
+
+2025/06/27 15:48:13 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/27 15:48:20 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/27 15:48:31 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/27 15:48:33 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/27 15:48:51 User: admin  Cart identified> #2877  Tare: 126 lbs.  Record: CS-1142266
+2025/06/27 15:48:52 User: admin  [Next Item] button programatically clicked
+2025/06/27 15:49:00 User: admin  Item selected> Blanket    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:49:04 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/06/27 15:49:10 User: admin  Cart weighed> Gross: 156 lbs.  Tare: 126 lbs.    Actual net: 30 lbs.    % Diff: 0 %
+2025/06/27 15:49:26 User: admin  [Next Item ] button clicked> 
+2025/06/27 15:49:32 User: admin  Item selected> Fitness towel    ACPW: 0.25 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:49:36 User: admin  Quantity (Physical count): 20    Calc. net: 5.0 lbs.
+2025/06/27 15:49:43 User: admin  Cart weighed> Gross: 161 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2025/06/27 15:49:50 User: admin  Item Deleted: Fitness towel
+2025/06/27 15:49:56 User: admin  [Next Cart] button clicked> Cart ID#2877    Cart Gross: 156 lbs.    Cart Net: 30 lbs.    CCT Printed: 
+
+2025/06/27 15:50:10 User: admin  AC Chicago Hotel  Cart ID kbd#2877    CCT Printed:    From <Plant> To AC Chicago Hotel
+
+2025/06/27 15:50:10 User: admin  Cart Packer program continued~~~~~~Customer: AC Chicago Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/27 15:50:13 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/27 15:51:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/27 15:51:37 User: admin  Customer selected> 21C Museum Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/27 15:51:57 User: admin  Cart identified> #2877  Tare: 126 lbs.  Record: CS-1142266
+2025/06/27 15:51:59 User: admin  [Next Item] button programatically clicked
+2025/06/27 15:52:04 User: admin  Item selected> Bath mat    ACPW: 0.90 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/27 15:52:07 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 126 lbs.    Actual net: 74 lbs.    Quantity (Estimated): 82
+2025/06/27 15:52:16 User: admin  [Next Item ] button clicked> 
+2025/06/27 15:52:22 User: admin  Item selected> Bathrobe(Belt)    ACPW: 0.20 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:52:25 User: admin  Quantity (Physical count): 20    Calc. net: 4.0 lbs.
+2025/06/27 15:52:39 User: admin  Cart weighed> Gross: 204 lbs.  Prev. Gross: 200    Actual net: 4 lbs.    % Diff: 0 %
+2025/06/27 15:52:47 User: admin  [Next Cart] button clicked> Cart ID#2877    Cart Gross: 204 lbs.    Cart Net: 78 lbs.    CCT Printed: 970224
+
+2025/06/27 15:52:56 User: admin  21C Museum Hotel  Cart ID kbd#2877    CCT Printed: 970224   From <Plant> To 21C Museum Hotel
+
+2025/06/27 15:52:56 User: admin  Cart Packer program continued~~~~~~Customer: 21C Museum Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/27 15:53:00 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/27 15:54:47 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/27 15:54:48 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/27 15:55:06 User: admin  Cart identified> #2877  Tare: 126 lbs.  Record: CS-1142267
+2025/06/27 15:55:07 User: admin  [Next Item] button programatically clicked
+2025/06/27 15:55:11 User: admin  Item selected> Bath towel    ACPW: 1.23 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/27 15:55:14 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 126 lbs.    Actual net: 24 lbs.    Quantity (Estimated): 19
+2025/06/27 15:55:29 User: admin  [Next Item ] button clicked> 
+2025/06/27 15:55:34 User: admin  Item selected> Cushion    ACPW: 2.39 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/27 15:55:39 User: admin  Quantity (Physical count): 20    Calc. net: 47.8 lbs.
+2025/06/27 15:55:49 User: admin  Cart weighed> Gross: 198 lbs.  Prev. Gross: 150    Actual net: 48 lbs.    % Diff: 0 %
+2025/06/27 15:56:01 User: admin  [Next Cart] button clicked> Cart ID#2877    Cart Gross: 198 lbs.    Cart Net: 72 lbs.    CCT Printed: 970225
+
+2025/06/27 15:56:11 User: admin  Chicago Athletic Club  Cart ID kbd#2877    CCT Printed: 970225   From <Plant> To Chicago Athletic Club
+
+2025/06/27 15:56:11 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/27 15:56:15 User: admin  Cart Packer program closed------------------------------------------------------

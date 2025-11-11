@@ -1,0 +1,7 @@
+06/30/2022 15:19:24  User : admin  User Login
+06/30/2022 15:20:21  User : admin  Customers\Editor
+06/30/2022 22:39:14  User : admin  User Login
+06/30/2022 22:39:24  User : admin  Customers\Editor
+06/30/2022 22:41:51  User : admin  Production\Soil Receiving\Carts
+06/30/2022 22:43:49  User : admin  Carts\Reports\Cart Tracking
+06/30/2022 22:44:40  User : admin  System\Settings

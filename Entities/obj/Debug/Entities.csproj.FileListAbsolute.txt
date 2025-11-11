@@ -1,0 +1,35 @@
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\Entities\obj\Debug\Entities.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\Entities\obj\Debug\Entities.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\Entities\bin\Debug\Entities.dll.config
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\Entities\bin\Debug\Entities.dll
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\Entities\bin\Debug\Entities.pdb
+E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\Entities\obj\Debug\Entities.csprojResolveAssemblyReference.cache
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\Entities\bin\Debug\Entities.dll.config
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\Entities\bin\Debug\Entities.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\Entities\bin\Debug\Entities.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\Entities\obj\Debug\Entities.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\Entities\obj\Debug\Entities.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\Entities\bin\Debug\Entities.dll.config
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\Entities\bin\Debug\Entities.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\Entities\bin\Debug\Entities.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\Entities\obj\Debug\Entities.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\Entities\obj\Debug\Entities.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\Entities\obj\Debug\Entities.csprojResolveAssemblyReference.cache
+C:\TCIS_CodeNew\TCIS\Code\Entities\bin\Debug\Entities.dll.config
+C:\TCIS_CodeNew\TCIS\Code\Entities\bin\Debug\Entities.dll
+C:\TCIS_CodeNew\TCIS\Code\Entities\bin\Debug\Entities.pdb
+C:\TCIS_CodeNew\TCIS\Code\Entities\obj\Debug\Entities.csprojResolveAssemblyReference.cache
+C:\TCIS_CodeNew\TCIS\Code\Entities\obj\Debug\Entities.dll
+C:\TCIS_CodeNew\TCIS\Code\Entities\obj\Debug\Entities.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\bin\Debug\Entities.dll.config
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\bin\Debug\Entities.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\bin\Debug\Entities.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\obj\Debug\Entities.dll
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\obj\Debug\Entities.pdb
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\obj\Debug\Entities.csprojResolveAssemblyReference.cache
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\bin\Debug\Entities.dll.config
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\bin\Debug\Entities.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\bin\Debug\Entities.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\obj\Debug\Entities.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\obj\Debug\Entities.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\Entities\obj\Debug\Entities.csprojResolveAssemblyReference.cache

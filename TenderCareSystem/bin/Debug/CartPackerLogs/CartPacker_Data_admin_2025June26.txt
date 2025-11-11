@@ -1,0 +1,33 @@
+
+2025/06/26 15:03:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/26 15:03:19 User: admin  Customer selected> JW Marriott    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/26 15:03:50 User: admin  Cart identified> #2877  Tare: 126 lbs.  Record: CS-1142263
+2025/06/26 15:03:51 User: admin  [Next Item] button programatically clicked
+2025/06/26 15:04:08 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/26 15:04:12 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 126 lbs.    Actual net: 24 lbs.    Quantity (Estimated): 30
+2025/06/26 15:04:32 User: admin  [Next Item ] button clicked> 
+2025/06/26 15:04:38 User: admin  Item selected> Bed pad (Double)    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/26 15:04:43 User: admin  Quantity (Physical count): 20    Calc. net: 40.0 lbs.
+2025/06/26 15:04:55 User: admin  Cart weighed> Gross: 190 lbs.  Prev. Gross: 150    Actual net: 40 lbs.    % Diff: 0 %
+2025/06/26 15:05:04 User: admin  [Next Cart] button clicked> Cart ID#2877    Cart Gross: 190 lbs.    Cart Net: 64 lbs.    CCT Printed: 970221
+
+2025/06/26 15:05:14 User: admin  JW Marriott  Cart ID kbd#2877    CCT Printed: 970221   From <Plant> To JW Marriott
+
+2025/06/26 15:05:14 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/26 15:05:17 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/26 17:57:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/26 17:57:29 User: admin  Customer selected> EcoBrite    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/26 17:57:57 User: admin  Cart identified> #3424  Tare: 114 lbs.  Record: CS-1142264
+2025/06/26 17:57:58 User: admin  [Next Item] button programatically clicked
+2025/06/26 17:58:05 User: admin  Item selected> Flat sheet (Double)    ACPW: 1.20 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/26 17:58:20 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 114 lbs.    Actual net: 6 lbs.    Quantity (Estimated): 5
+2025/06/26 17:59:14 User: admin  [Next Item ] button clicked> 
+2025/06/26 17:59:26 User: admin  [Next Cart] button clicked> Cart ID#3424    Cart Gross: 120 lbs.    Cart Net: 6 lbs.    CCT Printed: 970222
+
+2025/06/26 17:59:36 User: admin  EcoBrite  Cart ID kbd#3424    CCT Printed: 970222   From <Plant> To EcoBrite
+
+2025/06/26 17:59:36 User: admin  Cart Packer program continued~~~~~~Customer: EcoBrite~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/26 17:59:47 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,12 @@
+3/1/2021 2:39:04 PM  User : admin  User Login
+3/1/2021 2:39:09 PM  User : admin  Carts\Editor
+3/1/2021 2:42:06 PM  User : admin  Carts\Reports\Cart Tracking
+3/1/2021 2:42:38 PM  User : admin  Carts\Editor
+3/1/2021 2:43:52 PM  User : admin  Carts\Editor
+3/1/2021 2:50:20 PM  User : admin  Production\Cart Packer
+3/1/2021 3:32:06 PM  User : admin  Carts\Reports\Cart Tracking
+3/1/2021 3:53:39 PM  User : admin  User Login
+3/1/2021 3:53:46 PM  User : admin  Carts\Reports\Cart Tracking
+3/1/2021 3:54:55 PM  User : admin  User Login
+3/1/2021 3:55:09 PM  User : admin  Carts\Reports\Cart Tracking
+3/1/2021 6:14:13 PM  User : admin  Carts\Reports\Cart History

@@ -1,0 +1,42 @@
+
+2019/05/16 14:38:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/16 14:38:28 User: admin  Customer selected> Langham  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/16 14:38:33 User: admin  Cart identified> #3764  Tare: 120 lbs.  Record: CS-586755
+2019/05/16 14:38:33 User: admin  [Next Item] button programatically clicked
+2019/05/16 14:38:36 User: admin  Item selected> Bed pad  ACPW: 3.4440 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/16 14:38:38 User: admin  Quantity physical count> 11  Calc. net: 37.9 lbs.
+2019/05/16 14:38:39 User: admin  Cart weighed> Gross: 151 lbs.  Actual net: 31 lbs.  % Diff: -18.2 %
+2019/05/16 14:38:48 User: admin  [Next Item ] button clicked> 
+2019/05/16 14:38:53 User: admin  Item selected> Down comforter  ACPW: 6.0000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/16 14:39:01 User: admin  Quantity physical count> 1  Calc. net: 6.0 lbs.
+2019/05/16 14:39:03 User: admin  Cart weighed> Gross: 153 lbs.  Actual net: 1 lbs.  % Diff: 0 %
+2019/05/16 14:40:47 User: admin   REASONABILITY TEST FAILED!!! 
+          Selected item: Down comforter  Quantity: 1  ACPW: 6.0000  Calc. Net Wt: 6.00
+          Curr. Gross Wt: 153  Prev.Gross Wt: 151  Actual Net Wt: 2  % Diff: -66.67 %
+2019/05/16 14:40:56 User: admin  [Next Cart] button clicked> Cart Gross: 151 lbs    Cart Net: 31 lbs    CCT Printed: 414711
+2019/05/16 14:41:13 User: admin  Cart Packer program closed ------------------------------------------------------
+
+2019/05/16 14:50:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/16 14:50:52 User: admin  Customer selected> Langham  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/16 14:50:59 User: admin  Cart identified> #3764  Tare: 120 lbs.  Record: CS-586756
+2019/05/16 14:50:59 User: admin  [Next Item] button programatically clicked
+2019/05/16 14:51:02 User: admin  Item selected> Bed pad  ACPW: 3.4440 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/16 14:51:04 User: admin  Quantity physical count> 11  Calc. net: 37.9 lbs.
+2019/05/16 14:51:05 User: admin  Cart weighed> Gross: 151 lbs.  Actual net: 31 lbs.  % Diff: -18.2 %
+2019/05/16 14:51:18 User: admin  [Next Item ] button clicked> 
+
+2019/05/16 15:16:08 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2019/05/16 15:16:09 User: admin  Customer selected> Langham  Default cost center: Rooms  Default linen stage: Circulating
+2019/05/16 15:16:23 User: admin  Cart identified> #3764  Tare: 120 lbs.  Record: CS-586756
+2019/05/16 15:16:24 User: admin  [Next Item] button programatically clicked
+2019/05/16 15:16:28 User: admin  Item selected> Bed pad  ACPW: 3.4440 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/16 15:16:31 User: admin  Quantity physical count> 11  Calc. net: 37.9 lbs.
+2019/05/16 15:16:35 User: admin  Cart weighed> Gross: 151 lbs.  Actual net: 31 lbs.  % Diff: -18.2 %
+2019/05/16 15:16:44 User: admin  [Next Item ] button clicked> 
+2019/05/16 15:16:46 User: admin  Item selected> Down comforter  ACPW: 6.0000 lbs.  Bill by: Quantity  Linen stage: Circulating
+2019/05/16 15:16:50 User: admin  Quantity physical count> 1  Calc. net: 6.0 lbs.
+2019/05/16 15:16:52 User: admin  Cart weighed> Gross: 153 lbs.  Actual net: 1 lbs.  % Diff: 0 %
+2019/05/16 15:20:11 User: admin  REASONABILITY TEST FAILED!!! 
+                                 Selected item: Down comforter  Quantity: 1  ACPW: 6.0000  Calc. Net Wt: 6.00
+                                 Curr. Gross Wt: 153  Prev.Gross Wt: 151  Actual Net Wt: 2  % Diff: -66.67 %
+2019/05/16 15:20:15 User: admin  Item Deleted: Bed pad

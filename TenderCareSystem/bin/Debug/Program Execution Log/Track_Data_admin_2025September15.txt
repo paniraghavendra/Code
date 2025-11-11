@@ -1,0 +1,16 @@
+9/15/2025 2:38:53 PM  User : admin  User Login
+9/15/2025 2:39:00 PM  User : admin  Production\Reports\Soil Receiving
+9/15/2025 6:05:29 PM  User : admin  User Login
+9/15/2025 6:05:33 PM  User : admin  Production\Cart Packer
+9/15/2025 6:15:57 PM  User : admin  Production\Cart Packer
+9/15/2025 6:18:53 PM  User : admin  Production\Cart Packer
+9/15/2025 6:26:29 PM  User : admin  User Login
+9/15/2025 6:28:35 PM  User : admin  Production\Cart Packer
+9/15/2025 7:39:03 PM  User : admin  Production\Cart Packer
+9/15/2025 7:54:28 PM  User : admin  Production\Cart Packer
+9/15/2025 7:59:06 PM  User : admin  Production\Cart Packer
+9/15/2025 8:24:44 PM  User : admin  User Login
+9/15/2025 8:25:03 PM  User : admin  Production\Cart Packer
+9/15/2025 8:26:34 PM  User : admin  User Login
+9/15/2025 8:26:40 PM  User : admin  Production\Cart Packer
+9/15/2025 8:49:07 PM  User : admin  Production\Cart Packer

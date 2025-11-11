@@ -1,0 +1,34 @@
+
+2023/03/28 00:42:00 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/28 00:42:10 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/03/28 00:42:10 User: admin  Quantity (Physical count): 3    Calc. net: 2.4 lbs.
+2023/03/28 00:42:15 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 25 %
+2023/03/28 00:42:21 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 676280
+
+2023/03/28 00:42:30 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 676280   From <Plant> To JW Marriott
+
+2023/03/28 00:42:30 User: admin  Cart Packer program continued~~~~~~Customer: JW Marriott~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/03/28 00:42:46 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/28 16:34:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/03/28 16:34:39 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/28 16:35:00 User: admin  Cart identified> #2312  Tare: 151 lbs.  Record: CS-848324
+2023/03/28 16:35:00 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/03/28 16:35:45 User: admin  Cart identified> #2309  Tare: 145 lbs.  Record: CS-848324
+2023/03/28 16:35:45 User: admin  [Next Item] button programatically clicked
+
+2023/03/28 16:36:34 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/28 16:36:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/28 16:36:45 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/28 17:25:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/28 17:25:41 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/03/28 17:28:23 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/03/28 17:31:25 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

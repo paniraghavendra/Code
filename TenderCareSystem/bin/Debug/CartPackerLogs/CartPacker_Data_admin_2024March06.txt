@@ -1,0 +1,76 @@
+
+2024/03/06 14:15:57 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/06 14:16:16 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 14:16:16 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 14:16:54 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2024/03/06 14:16:54 User: admin  Item Deleted: Hotel Property
+
+2024/03/06 14:16:56 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/03/06 14:16:58 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/06 14:17:21 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 14:17:21 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 14:17:30 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2024/03/06 14:17:30 User: admin  Item Deleted: Guest Property
+
+2024/03/06 14:17:35 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/03/06 14:17:39 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/06 14:17:57 User: admin  Item selected> Wash cloth    ACPW: 0.11 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 14:17:57 User: admin  Quantity (Physical count): 2    Calc. net: 0.2 lbs.
+2024/03/06 14:18:00 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 1759 %
+2024/03/06 14:18:07 User: admin  Item Deleted: Wash cloth
+2024/03/06 14:18:18 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 14:18:18 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 14:18:00 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2024/03/06 14:18:21 User: admin  Item Deleted: Hotel Property
+2024/03/06 14:18:31 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 14:18:31 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 14:18:00 User: admin  Cart weighed> Gross: 3 lbs. Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2024/03/06 14:18:39 User: admin  Item Deleted: Guest Property
+
+2024/03/06 14:18:40 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/03/06 14:20:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/06 14:20:58 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 14:20:58 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 14:21:02 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/03/06 14:21:02 User: admin  Item Deleted: Guest Property
+2024/03/06 14:30:53 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 14:31:22 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 14:54:22 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/03/06 14:54:22 User: admin  Item Deleted: Guest Property
+
+2024/03/06 14:54:24 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/03/06 14:57:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/06 14:58:12 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 14:58:12 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 14:59:34 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/03/06 14:59:34 User: admin  Item Deleted: Guest Property
+
+2024/03/06 14:59:37 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/03/06 15:00:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/06 15:00:26 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 15:00:26 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 15:53:57 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/03/06 15:53:57 User: admin  Item Deleted: Guest Property
+
+2024/03/06 15:53:59 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/03/06 15:54:03 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/03/06 15:54:34 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 15:54:34 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 16:23:23 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2024/03/06 16:23:23 User: admin  Item Deleted: Guest Property
+2024/03/06 16:35:24 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 16:35:34 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 16:39:24 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2024/03/06 16:39:24 User: admin  Item Deleted: Guest Property
+2024/03/06 16:39:36 User: admin  Item selected> Hotel Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/03/06 16:39:36 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2024/03/06 16:39:58 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2024/03/06 16:39:58 User: admin  Item Deleted: Hotel Property
+
+2024/03/06 16:39:59 User: admin  Cart Packer program closed------------------------------------------------------

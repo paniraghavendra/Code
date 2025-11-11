@@ -1,0 +1,96 @@
+
+2024/01/08 08:04:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/08 08:05:01 User: admin  Customer selected> Langham    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/08 08:05:13 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-951976
+2024/01/08 08:05:13 User: admin  [Next Item] button programatically clicked
+
+2024/01/08 08:14:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/08 08:14:06 User: admin  Customer selected> Hyatt Regency Chicago West Tower    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/08 08:14:27 User: admin  Cart identified> #2388  Tare: 133 lbs.  Record: CS-951976
+2024/01/08 08:14:27 User: admin  [Next Item] button programatically clicked
+2024/01/08 08:14:44 User: admin   Hanger bar added to cart - Tare Wt. = 140
+2024/01/08 08:14:34 User: admin  Item selected> Bath mat    ACPW: 0.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2024/01/08 08:14:36 User: admin  Cart weighed> Gross: 140 lbs.  Tare: 140 lbs.    Actual net: 7 lbs.    Quantity (Estimated): 10
+2024/01/08 08:16:08 User: admin  [Next Cart] button clicked> Cart ID#2388    Cart Gross: 140 lbs.    Cart Net: 7 lbs.    CCT Printed: 779934
+
+2024/01/08 08:16:43 User: admin  Hyatt Regency Chicago West Tower  Cart ID kbd#2388    CCT Printed: 779934   From <Plant> To Hyatt Regency Chicago West Tower
+
+2024/01/08 08:16:43 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency Chicago West Tower~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2024/01/08 08:17:33 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/08 08:17:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/01/08 08:17:42 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/08 08:17:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/08 08:17:53 User: admin  Customer selected> Hyatt Regency Chicago East Tower    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/08 08:18:05 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-951977
+2024/01/08 08:18:05 User: admin  [Next Item] button programatically clicked
+2024/01/08 08:18:11 User: admin   Hanger bar added to cart - Gross Wt. = 7
+
+2024/01/08 08:18:56 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/08 08:18:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/08 08:19:01 User: admin  Customer selected> Hyatt Regency Chicago East Tower    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/08 08:19:22 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-951977
+2024/01/08 08:19:23 User: admin  [Next Item] button programatically clicked
+2024/01/08 08:19:28 User: admin   Hanger bar added to cart - Gross Wt. = 7
+
+2024/01/08 08:21:13 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/08 23:12:02 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/08 23:12:04 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/08 23:12:15 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-951977
+2024/01/08 23:12:15 User: admin  [Next Item] button programatically clicked
+2024/01/08 23:12:25 User: admin   Hanger bar added to cart - Gross Wt. = 7
+2024/01/08 23:12:27 User: admin   Hanger bar removed from cart
+2024/01/08 23:12:29 User: admin   Hanger bar added to cart - Gross Wt. = 14
+2024/01/08 23:12:31 User: admin   Hanger bar removed from cart
+2024/01/08 23:12:32 User: admin   Hanger bar added to cart - Gross Wt. = 21
+2024/01/08 23:12:33 User: admin   Hanger bar removed from cart
+2024/01/08 23:12:35 User: admin   Hanger bar added to cart - Gross Wt. = 28
+2024/01/08 23:12:36 User: admin   Hanger bar removed from cart
+
+2024/01/08 23:12:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/08 23:12:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/08 23:12:42 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/08 23:12:55 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-951977
+2024/01/08 23:12:55 User: admin  [Next Item] button programatically clicked
+2024/01/08 23:13:01 User: admin   Hanger bar added to cart - Gross Wt. = 7
+2024/01/08 23:13:05 User: admin   Hanger bar removed from cart
+2024/01/08 23:13:06 User: admin   Hanger bar added to cart - Gross Wt. = 14
+2024/01/08 23:13:07 User: admin   Hanger bar removed from cart
+2024/01/08 23:13:08 User: admin   Hanger bar added to cart - Gross Wt. = 21
+2024/01/08 23:13:09 User: admin   Hanger bar removed from cart
+2024/01/08 23:13:10 User: admin   Hanger bar added to cart - Gross Wt. = 28
+2024/01/08 23:13:11 User: admin   Hanger bar removed from cart
+2024/01/08 23:13:11 User: admin   Hanger bar added to cart - Gross Wt. = 35
+2024/01/08 23:13:12 User: admin   Hanger bar removed from cart
+2024/01/08 23:13:13 User: admin   Hanger bar added to cart - Gross Wt. = 42
+2024/01/08 23:13:14 User: admin   Hanger bar removed from cart
+2024/01/08 23:13:15 User: admin   Hanger bar added to cart - Gross Wt. = 49
+
+2024/01/08 23:13:17 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/08 23:18:58 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/08 23:18:59 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/08 23:19:09 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-951977
+2024/01/08 23:19:09 User: admin  [Next Item] button programatically clicked
+
+2024/01/08 23:19:45 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/08 23:21:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/08 23:21:29 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/08 23:21:39 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-951977
+2024/01/08 23:21:39 User: admin  [Next Item] button programatically clicked
+2024/01/08 23:21:47 User: admin   Hanger bar added to cart - Gross Wt. = 7
+
+2024/01/08 23:22:06 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/01/08 23:22:09 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/01/08 23:22:10 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2024/01/08 23:22:20 User: admin  Cart identified> #2343  Tare: 142 lbs.  Record: CS-951977
+2024/01/08 23:22:20 User: admin  [Next Item] button programatically clicked
+2024/01/08 23:22:40 User: admin   Hanger bar added to cart - Tare Wt. = 149

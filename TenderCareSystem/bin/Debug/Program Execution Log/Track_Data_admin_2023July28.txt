@@ -1,0 +1,23 @@
+07/28/2023 00:52:48  User : admin  User Login
+07/28/2023 00:52:55  User : admin  System\Settings
+07/28/2023 00:53:41  User : admin  System\Settings
+07/28/2023 01:14:48  User : admin  LogOut
+07/28/2023 10:16:34  User : admin  User Login
+07/28/2023 10:16:45  User : admin  System\Settings
+07/28/2023 12:39:09  User : admin  User Login
+07/28/2023 12:39:20  User : admin  System\Settings
+07/28/2023 12:40:11  User : admin  System\Settings
+07/28/2023 12:44:52  User : admin  User Login
+07/28/2023 12:45:01  User : admin  Labor Projection Report\Reports\Labor Projection Report
+07/28/2023 13:06:23  User : admin  LogOut
+07/28/2023 13:48:30  User : admin  User Login
+07/28/2023 13:48:41  User : admin  Labor Projection Report\Reports\Labor Projection Report
+07/28/2023 13:50:27  User : admin  System\Settings
+07/28/2023 19:13:22  User : admin  User Login
+07/28/2023 19:13:37  User : admin  Labor Projection Report\Reports\Labor Projection Report
+07/28/2023 21:57:44  User : admin  User Login
+07/28/2023 21:57:52  User : admin  Labor Projection Report\Reports\Labor Projection Report
+07/28/2023 22:34:51  User : admin  User Login
+07/28/2023 22:35:01  User : admin  Labor Projection Report\Reports\Labor Projection Report
+07/28/2023 22:36:44  User : admin  User Login
+07/28/2023 22:36:50  User : admin  Labor Projection Report\Reports\Labor Projection Report

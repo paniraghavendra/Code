@@ -1,0 +1,24 @@
+03/15/2024 10:50:06  User : admin  User Login
+03/15/2024 10:50:10  User : admin  Soil Receiving - Other items\Soil Receiving - Other items
+03/15/2024 10:50:19  User : admin  Production\Reports\Discards Report - Abused
+03/15/2024 10:54:56  User : admin  Production\Reports\Discards Report - Abused
+03/15/2024 12:21:06  User : admin  LogOut
+03/15/2024 16:59:23  User : admin  User Login
+03/15/2024 16:59:27  User : admin  Hanger Bar\Hanger Bar
+03/15/2024 17:01:06  User : admin  Production\Cart Packer
+03/15/2024 17:02:12  User : admin  Hanger Bar\Hanger Bar
+03/15/2024 17:03:10  User : admin  Production\Reports\Clean Shipping
+03/15/2024 17:05:24  User : admin  Production\Reports\Production by Linen Item Category
+03/15/2024 17:07:20  User : admin  Production\Soil Receiving\Carts
+03/15/2024 17:11:12  User : admin  User Login
+03/15/2024 17:11:18  User : admin  Soil Receiving - Other items\Soil Receiving - Other items
+03/15/2024 22:30:00  User : admin  User Login
+03/15/2024 22:30:04  User : admin  Production\Soil Receiving\Carts
+03/15/2024 22:42:51  User : admin  User Login
+03/15/2024 22:42:55  User : admin  Production\Soil Receiving\Carts
+03/15/2024 22:59:15  User : admin  User Login
+03/15/2024 22:59:19  User : admin  Production\Soil Receiving\Carts
+03/15/2024 23:06:21  User : admin  User Login
+03/15/2024 23:06:24  User : admin  Production\Soil Receiving\Carts
+03/15/2024 23:31:05  User : admin  User Login
+03/15/2024 23:31:26  User : admin  Production\Soil Receiving\Carts

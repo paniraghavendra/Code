@@ -1,0 +1,13 @@
+07/22/2024 16:47:50  User : admin  User Login
+07/22/2024 17:14:20  User : admin  LogOut
+07/22/2024 17:40:24  User : admin  User Login
+07/22/2024 17:40:29  User : admin  Production\Delivery Manifests
+07/22/2024 18:44:34  User : admin  User Login
+07/22/2024 18:44:38  User : admin  Production\Delivery Manifests
+07/22/2024 18:47:07  User : admin  Production\Soil Receiving\Carts
+07/22/2024 19:02:58  User : admin  User Login
+07/22/2024 19:04:11  User : admin  Production\Soil Receiving\Carts
+07/22/2024 19:10:15  User : admin  User Login
+07/22/2024 19:15:48  User : admin  Production\Soil Receiving\Carts
+07/22/2024 19:17:32  User : admin  User Login
+07/22/2024 19:17:38  User : admin  Production\Soil Receiving\Carts

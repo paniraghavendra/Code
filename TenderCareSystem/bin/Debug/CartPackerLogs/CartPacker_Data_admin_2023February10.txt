@@ -1,0 +1,73 @@
+
+2023/02/10 12:01:37 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 12:01:38 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 12:01:52 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 12:01:53 User: admin  [Next Item] button programatically clicked
+
+2023/02/10 12:09:56 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/02/10 13:01:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 13:01:19 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 13:01:33 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 13:01:33 User: admin  [Next Item] button programatically clicked
+
+2023/02/10 15:03:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 15:03:43 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 15:03:56 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 15:03:57 User: admin  [Next Item] button programatically clicked
+
+2023/02/10 15:05:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 15:05:42 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 15:06:03 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 15:06:03 User: admin  [Next Item] button programatically clicked
+
+2023/02/10 15:27:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 15:27:05 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 15:27:17 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 15:27:18 User: admin  [Next Item] button programatically clicked
+
+2023/02/10 15:40:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 15:41:00 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 15:41:22 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 15:41:22 User: admin  [Next Item] button programatically clicked
+
+2023/02/10 15:53:29 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 15:53:30 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 15:53:42 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 15:53:42 User: admin  [Next Item] button programatically clicked
+2023/02/10 15:57:22 User: admin  Item selected> Flat sheet (King Test)    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/02/10 15:57:22 User: admin  Quantity (Physical count): 13    Calc. net: 26.0 lbs.
+2023/02/10 15:57:53 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2023/02/10 15:57:53 User: admin  Item Deleted: Flat sheet (King Test)
+2023/02/10 16:02:24 User: admin  Item selected> .    ACPW: 11111.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/02/10 16:02:38 User: admin  Quantity (Physical count): 100    Calc. net: 1111100.0 lbs.
+2023/02/10 16:02:47 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 100 lbs.    Actual net: -100    % Diff: 0 %
+2023/02/10 16:02:47 User: admin  [Discard Item ] button clicked> 
+
+2023/02/10 16:29:00 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 16:29:01 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 16:29:11 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 16:29:11 User: admin  [Next Item] button programatically clicked
+2023/02/10 16:29:38 User: admin  Item selected> .    ACPW: 11111.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/02/10 16:29:51 User: admin  Quantity (Physical count): 10    Calc. net: 111110.0 lbs.
+2023/02/10 16:30:00 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 100 lbs.    Actual net: -100    % Diff: 0 %
+2023/02/10 16:30:00 User: admin  [Discard Item ] button clicked> 
+
+2023/02/10 16:33:12 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 16:33:13 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 16:33:22 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 16:33:23 User: admin  [Next Item] button programatically clicked
+2023/02/10 16:34:18 User: admin  Item selected> .    ACPW: 11111.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/02/10 16:37:47 User: admin  Quantity (Physical count): 100    Calc. net: 1111100.0 lbs.
+2023/02/10 16:38:01 User: admin  Cart weighed> Gross: 0 lbs.  Tare: 100 lbs.    Actual net: -100    % Diff: 0 %
+2023/02/10 16:38:01 User: admin  [Discard Item ] button clicked> 
+
+2023/02/10 16:42:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 16:42:52 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 16:43:03 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 16:43:03 User: admin  [Next Item] button programatically clicked
+
+2023/02/10 16:46:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/02/10 16:46:53 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2023/02/10 16:47:08 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-838483
+2023/02/10 16:47:09 User: admin  [Next Item] button programatically clicked

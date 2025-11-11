@@ -1,0 +1,18 @@
+7/8/2025 5:58:47 PM  User : admin  User Login
+7/8/2025 5:59:09 PM  User : admin  Production\Soil Receiving\Carts
+7/8/2025 6:02:45 PM  User : admin  Production\Soil Receiving\Carts
+7/8/2025 6:12:09 PM  User : admin  User Login
+7/8/2025 6:16:42 PM  User : admin  User Login
+7/8/2025 6:16:59 PM  User : admin  Production\Soil Receiving\Carts
+7/8/2025 6:47:44 PM  User : admin  User Login
+7/8/2025 6:47:49 PM  User : admin  Production\Soil Receiving\Carts
+7/8/2025 6:51:17 PM  User : admin  User Login
+7/8/2025 6:52:08 PM  User : admin  Production\Soil Receiving\Carts
+7/8/2025 6:53:33 PM  User : admin  Production\Cart Packer
+7/8/2025 6:59:11 PM  User : admin  Production\Delivery Manifests
+7/8/2025 7:25:17 PM  User : admin  LogOut
+7/8/2025 7:59:29 PM  User : admin  User Login
+7/8/2025 8:00:04 PM  User : admin  Production\Delivery Manifests
+7/8/2025 8:26:29 PM  User : admin  LogOut
+7/8/2025 8:28:53 PM  User : admin  User Login
+7/8/2025 8:29:28 PM  User : admin  Production\Delivery Manifests

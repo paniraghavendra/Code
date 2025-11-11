@@ -1,0 +1,32 @@
+
+2023/04/26 07:07:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/26 07:07:20 User: admin  Customer selected> Heart-O-Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/26 07:07:29 User: admin  Cart identified> #2346  Tare: 146 lbs.  Record: CS-848374
+2023/04/26 07:07:29 User: admin  [Next Item] button programatically clicked
+2023/04/26 07:07:32 User: admin  Item selected> Blanket    ACPW: 3.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/04/26 07:07:33 User: admin  Cart weighed> Gross: 147 lbs.  Tare: 146 lbs.    Actual net: 1 lbs.    Quantity (Estimated): 
+2023/04/26 07:07:39 User: admin  [Next Cart] button clicked> Cart ID#2346    Cart Gross: 147 lbs.    Cart Net: 1 lbs.    CCT Printed: 676331
+
+2023/04/26 07:09:54 User: admin  Heart-O-Chicago  Cart ID kbd#2346    CCT Printed: 676331   From <Plant> To Heart-O-Chicago
+
+2023/04/26 07:09:54 User: admin  Cart Packer program continued~~~~~~Customer: Heart-O-Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/04/26 08:21:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/26 08:21:11 User: admin  Customer selected> The LaSalle Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/26 08:21:23 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-848375
+2023/04/26 08:21:25 User: admin  [Next Item] button programatically clicked
+2023/04/26 08:21:28 User: admin  Item selected> Bath towel    ACPW: 1.50 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/04/26 08:21:30 User: admin  Cart weighed> Gross: 135 lbs.  Tare: 133 lbs.    Actual net: 2 lbs.    Quantity (Estimated): 1
+
+2023/04/26 10:26:22 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/26 10:26:54 User: admin  Customer selected> Park Hyatt    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/26 10:27:04 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-848376
+2023/04/26 10:27:05 User: admin  [Next Item] button programatically clicked
+
+2023/04/26 10:27:33 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/04/26 10:27:33 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2023/04/26 10:27:44 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-848376
+2023/04/26 10:27:45 User: admin  [Next Item] button programatically clicked
+2023/04/26 10:27:48 User: admin  Item selected> Down comforter    ACPW: 4.99 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/04/26 10:27:50 User: admin  Quantity (Physical count): 2    Calc. net: 10.0 lbs.
+2023/04/26 10:27:52 User: admin  Cart weighed> Gross: 143 lbs.  Tare: 133 lbs.    Actual net: 10 lbs.    % Diff: 0 %

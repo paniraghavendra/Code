@@ -1,0 +1,6 @@
+2019/11/23 09:52:26 User: admin  Cart ID#9999 From <Plant> To Test Customer DM-204040
+2024/10/17 22:52:40 User: admin  Hyatt Regency Chicago East Tower  Cart ID#9990    CCT Printed: 876434  From <Plant> To Pending Manifest for Hyatt Regency Chicago East Tower
+2024/10/17 22:53:52 User: admin  Cart ID#9990 From <Plant> To The St. Regis Chicago DM-285902
+2024/10/21 16:19:17 User: admin  Cart ID#9992 From Test Customer 1 To <Plant> SR-249634
+2024/10/25 16:28:54 User: admin  Test Customer 1  Cart ID#9997    CCT Printed: 876435  From <Plant> To Pending Manifest for Test Customer 1
+2024/10/25 16:29:29 User: admin  Cart ID#9997 From <Plant> To Test Customer 1 DM-285903

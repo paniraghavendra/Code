@@ -1,0 +1,43 @@
+2/8/2025 9:11:44 AM  User : admin  User Login
+2/8/2025 9:11:48 AM  User : admin  System\Users
+2/8/2025 9:14:15 AM  User : admin  System\Customer Users
+2/8/2025 9:14:32 AM  User : admin  System\Change Password
+2/8/2025 9:14:44 AM  User : admin  System\Settings
+2/8/2025 9:15:01 AM  User : admin  System\Logs\Email Log
+2/8/2025 9:15:12 AM  User : admin  System\Logs\Event Log
+2/8/2025 9:15:20 AM  User : admin  System\Logs\Error Log
+2/8/2025 9:15:29 AM  User : admin  System\Logs\Pickup Email Log
+2/8/2025 9:16:55 AM  User : admin  System\Logs\Pickup Email Log
+2/8/2025 9:18:34 AM  User : admin  User Login
+2/8/2025 9:18:38 AM  User : admin  System\Logs\Pickup Email Log
+2/8/2025 9:19:01 AM  User : admin  Billing\Ancillary Charges Editor
+2/8/2025 9:23:12 AM  User : admin  Billing\Ancillary Charges Applier
+2/8/2025 9:24:14 AM  User : admin  Billing\Ancillary Charges Applier
+2/8/2025 11:14:29 AM  User : admin  User Login
+2/8/2025 11:32:39 AM  User : admin  User Login
+2/8/2025 11:33:01 AM  User : admin  Carts && Hanger BarsCart Audit Log
+2/8/2025 12:00:32 PM  User : admin  User Login
+2/8/2025 12:00:35 PM  User : admin  Carts && Hanger BarsCart Audit Log
+2/8/2025 12:00:53 PM  User : admin  Carts && Hanger Bars\Cart Colors Editor
+2/8/2025 12:01:02 PM  User : admin  Carts && Hanger Bars\Direct Transfer
+2/8/2025 12:01:10 PM  User : admin  Carts && Hanger Bars\Direct Transfer
+2/8/2025 12:01:17 PM  User : admin  Carts && Hanger Bars\Carts Editor
+2/8/2025 12:02:06 PM  User : admin  Carts && Hanger Bars\Maintenance
+2/8/2025 12:02:12 PM  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+2/8/2025 12:03:20 PM  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+2/8/2025 12:04:08 PM  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+2/8/2025 12:04:15 PM  User : admin  Plant2\ Umesh'PC\Carts && Hanger BarsReports
+2/8/2025 12:10:41 PM  User : admin  User Login
+2/8/2025 12:10:44 PM  User : admin  Hanger Bar Editor\Hanger Bar Editor
+2/8/2025 12:20:31 PM  User : admin  User Login
+2/8/2025 12:20:34 PM  User : admin  Hanger Bar Editor\Hanger Bar Editor
+2/8/2025 12:22:34 PM  User : admin  Carts && Hanger Bars\Size
+2/8/2025 12:22:44 PM  User : admin  Carts && Hanger Bars\Reports\Cart Tracking
+2/8/2025 12:22:53 PM  User : admin  Plant2\ Umesh'PC\Carts && Hanger BarsReports
+2/8/2025 12:23:00 PM  User : admin  Carts && Hanger Bars\Reports\Cart Scanner for DM's
+2/8/2025 12:23:11 PM  User : admin  Carts && Hanger Bars\Reports\By Location Aging Summary
+2/8/2025 12:23:23 PM  User : admin  Carts && Hanger Bars\Reports\By Location Aging Summary
+2/8/2025 12:24:08 PM  User : admin  Carts && Hanger Bars\Reports\By Location Aging Summary
+2/8/2025 12:25:54 PM  User : admin  Carts && Hanger Bars\Reports\By Location Aging Summary
+2/8/2025 12:27:02 PM  User : admin  Carts && Hanger Bars\Reports\Manual Transfer Report
+2/8/2025 12:27:10 PM  User : admin  Hanger Bar Tracking\Hanger Bar Tracking

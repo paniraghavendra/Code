@@ -1,0 +1,70 @@
+10/12/2023 10:38:28  User : admin  User Login
+10/12/2023 10:58:35  User : admin  User Login
+10/12/2023 12:08:03  User : admin  User Login
+10/12/2023 12:16:47  User : admin  System\Customer Users
+10/12/2023 12:16:51  User : admin  System\Users
+10/12/2023 12:17:51  User : admin  System\Users
+10/12/2023 12:18:26  User : admin  System\Customer Users
+10/12/2023 12:18:47  User : admin  System\Change Password
+10/12/2023 12:19:06  User : admin  System\Settings
+10/12/2023 12:40:33  User : admin  LogOut
+10/12/2023 13:40:46  User : admin  User Login
+10/12/2023 13:40:53  User : admin  System\Settings
+10/12/2023 13:41:45  User : admin  System\Logs\Email Log
+10/12/2023 13:43:16  User : admin  System\Logs\Event Log
+10/12/2023 13:43:52  User : admin  System\Logs\Pickup Email Log
+10/12/2023 13:44:18  User : admin  Carts\Editor
+10/12/2023 13:49:15  User : admin  Carts\Maintenance
+10/12/2023 13:49:45  User : admin  Carts\Size
+10/12/2023 13:50:31  User : admin  Carts\Cart Colors Editor
+10/12/2023 13:51:03  User : admin  Carts\Reports\Cart Tracking
+10/12/2023 13:51:30  User : admin  Carts\Reports\Cart Scanner For DM's
+10/12/2023 13:51:48  User : admin  Carts\Reports\Manual Transfer Report
+10/12/2023 13:52:11  User : admin  CartsCart Audit Log
+10/12/2023 13:52:58  User : admin  Customers\Cost Centers
+10/12/2023 13:53:21  User : admin  Customers\Editor
+10/12/2023 14:00:19  User : admin  Service Requests\Service Requests
+10/12/2023 14:02:42  User : admin  Linen Items\Editor
+10/12/2023 14:03:37  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+10/12/2023 14:06:13  User : admin  Linen Items\Data Change Tracking
+10/12/2023 14:06:46  User : admin  Linen Items\Initial Scan
+10/12/2023 14:07:05  User : admin  Linen Items\Linen Item Categories
+10/12/2023 14:07:37  User : admin  Linen Items\New Linen &Inventory On Hand
+10/12/2023 14:08:09  User : admin  Linen Items\Reports\% Avg. Representation
+10/12/2023 14:10:51  User : admin  Linen Items\Reports\Key Items Evaluator
+10/12/2023 14:11:12  User : admin  Linen Items\Tracked Items Editor
+10/12/2023 14:12:14  User : admin  Production\Reports\Clean Shipping
+10/12/2023 14:13:16  User : admin  Production\Reports\Delivery Volume by Net Weight
+10/12/2023 14:13:37  User : admin  Production\Reports\Discards Report - Abused
+10/12/2023 14:14:43  User : admin  Production\Reports\Production Level Report
+10/12/2023 14:15:35  User : admin  Production\Soil Receiving\Carts
+10/12/2023 14:15:55  User : admin  Production\Soil Receiving\Tracked Items
+10/12/2023 14:16:12  User : admin  Production\&Inspection
+10/12/2023 14:16:43  User : admin  Invoicing\Invoicing
+10/12/2023 14:17:50  User : admin  Invoicing\Ancillary Charges Editor
+10/12/2023 14:17:57  User : admin  Invoicing\Ancillary Charges Editor
+10/12/2023 14:18:14  User : admin  Invoicing\Ancillary Charges Applier
+10/12/2023 14:20:49  User : admin  Plant Efficiency\Supplies\Editor
+10/12/2023 14:21:13  User : admin  Plant Efficiency\Supplies\Inventory Level
+10/12/2023 14:21:35  User : admin  Plant Efficiency\Utilities\Editor
+10/12/2023 14:21:54  User : admin  Plant Efficiency\Utilities\Meter Readings
+10/12/2023 14:22:16  User : admin  Plant Efficiency\Labor\Daily Values
+10/12/2023 14:23:07  User : admin  Plant Efficiency\Parking Lot
+10/12/2023 14:23:52  User : admin  Plant Maintenance\Assets
+10/12/2023 14:29:11  User : admin  Plant Maintenance\Vendor
+10/12/2023 14:29:42  User : admin  Plant Maintenance\Asset Group
+10/12/2023 14:30:07  User : admin  Plant Maintenance\Category
+10/12/2023 14:30:31  User : admin  Plant Maintenance\Type
+10/12/2023 14:30:53  User : admin  Plant Maintenance\Subassembly
+10/12/2023 14:31:14  User : admin  Plant Maintenance\Designation
+10/12/2023 14:31:30  User : admin  Help\About
+10/12/2023 14:31:45  User : admin  Help\Diagnostics\Serial Communications
+10/12/2023 14:52:46  User : admin  LogOut
+10/12/2023 15:43:47  User : admin  User Login
+10/12/2023 15:43:52  User : admin  Carts\Editor
+10/12/2023 15:45:01  User : admin  Customers\Editor
+10/12/2023 15:47:00  User : admin  Linen Items\Editor
+10/12/2023 15:49:30  User : admin  Invoicing\Ancillary Charges Editor
+10/12/2023 15:50:12  User : admin  Plant Efficiency\Parking Lot
+10/12/2023 15:50:51  User : admin  Plant Maintenance\Assets
+10/12/2023 16:12:17  User : admin  LogOut

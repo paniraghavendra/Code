@@ -1,0 +1,18 @@
+
+2024/12/11 14:51:36 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2024/12/11 14:51:38 User: admin  Customer selected> Test Customer 1    Default cost center: Rooms    Default linen stage: Circulating
+2024/12/11 14:51:54 User: admin  Cart identified> #2347  Tare: 133 lbs.  Record: CS-1072177
+2024/12/11 14:51:56 User: admin  [Next Item] button programatically clicked
+2024/12/11 14:51:59 User: admin  Item selected> .    ACPW: 11111.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2024/12/11 14:52:03 User: admin  Quantity (Physical count): 10    Calc. net: 111110.0 lbs.
+2024/12/11 14:52:05 User: admin  Cart weighed> Gross: 150 lbs. Tare: 133 lbs.    Actual net: 17    % Diff: -100 %
+2024/12/11 14:52:28 User: admin  REASONABILITY TEST FAILED!!! -100% Diff. exceeds +/- 50% limit
+                                 Selected item: .    Quantity: 10    ACPW: 11111.00    Calc. Net Wt: 111110.0
+                                 Curr. Gross Wt: 150  Tare: 133 lbs.    Actual Net Wt: 17    % Diff: -100 %
+2024/12/11 14:52:28 User: admin  Item: . programmatically deleted
+
+2024/12/11 14:53:31 User: admin  Cart Packer program closed------------------------------------------------------
+
+2024/12/11 15:47:26 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2024/12/11 15:47:53 User: admin  Cart Packer program closed------------------------------------------------------

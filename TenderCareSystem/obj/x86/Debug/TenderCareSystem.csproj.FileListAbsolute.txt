@@ -1,0 +1,965 @@
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.exe.config
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.exe
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\CustomControls.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\Entities.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\Microsoft.SqlServer.Types.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\Newtonsoft.Json.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Extensions.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Primitives.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.WebRequest.dll
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\CustomControls.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\Entities.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\Newtonsoft.Json.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Extensions.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Primitives.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.WebRequest.xml
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csproj.App.config
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csprojResolveAssemblyReference.cache
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AboutForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ActivateEmailingForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesApplierForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesCustomerwiseForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesListForApplierForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.APITestForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BaseForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartAuditLog.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartColorChangeForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartColorEditorForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartDirectTransfer.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartErrorLogForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartPackersManifestedForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ChangePasswordForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CleanShippingTrackedItemsScanForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ConnectionErrorForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartPackersForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CreateEventForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerContactMailsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerServiceRequestEdit.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerServiceRequestForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EmailSettings.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.Form1.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarEditorForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarSelectForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarViewForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilOtherItemsSelection.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilSelectOtherItem.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilUpdateGrossWeightOfCart.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestDetailPageForDX.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenInventoryOnHand.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReprintForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RePrintSRTForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDiscardSelectedItemsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanUpdateGrossWeight.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PasscodeVerify.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PickupEmailLogForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PrinterSelectionForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ProcessAvgRepresentationOldForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewOCForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewWithLinenTypeNewForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilInProcessCartsNewForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewWithLinenTypeForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilChangeDivisionForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DiagForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerBillToDifferentForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerEmailIDForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EmailLogForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DataChangeTrackingLinenItemOptionsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DataChangeTrackingLinenItemsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoiceOptionsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LinenItemPercentVarianceTestEnabledForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.MessagePopup.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ProcessAvgRepresentationForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectEmailIDsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilInProcessCartsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListNewEditForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListNewForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TrackedItemScanDetails.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TrackedItemsEditor.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingSelectForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyValueForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateOutgoingCleanLinenItem.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UtilitiesCreateEditForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UtilitiesListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerDivisionForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerDivisionListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DatabaseSettingsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ErrorLogForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilDisplayForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilNewForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ActivateReportsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.MessageFormWithThreeButtons.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SerialCommunicationFrom.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SystemSettingsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentHeadsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentHeadsListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EventLogForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InventoryForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InjectNewLinenIntoCirculationForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanConfirmCustomerForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDisplayForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanItemQuantityForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanScaleWeightForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanSelectItemsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PasswordForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PlaceNewLinenIntoInventoryForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RemoveLinenFromCirculationForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LoginForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartCreateForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartViewForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerCreateEditForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerPickupDeliveryForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerUsersCreateEditDeleteForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerUserListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesCreateEditDeleteForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesCreateEditDeleteItemForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCategoryCreateEditForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCategoryListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCreateEditForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ValidateSettingForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ValidCartID.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VehicleForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VehicleListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VersionInfoForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.WhatsNewForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.WhatsNewForm2.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.LookupControls.UtilityNameLookupTextBox.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDMScannerReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartHistoryReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartManualTransferForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartPackerOtherItemsReport.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DiscardsItemsReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DriverRouterActivityReport.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.Form1.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.HangerBarHistoryReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.HangerBarTracking.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.LinenItemReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PPOHByLICReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ContractedItemsReport.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PPOHReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelGraphReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ItemReferencesReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelHourlyCartFromCombinedDeptReport.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelReportHourlyForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionReportSettingsForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.InstancesOfItemsBilledByQuantityReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PercentileReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionStatisticsDailyReport.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.QuickTurnReport.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReportViewerForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectLinenItems.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SizeForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SizeListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SplashScreenForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VendorForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VendorListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingManifesListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReasonabilityTestForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RewashAndReturnForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SortingLaborCreateEditDeleteForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SortingLaborForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UserCreateEditDeleteForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UserListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManageUtilitiesAndSuppliesAMDForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SuppliesListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartMaintenanceForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CleanCartAssignmentForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DiscardForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RewashForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectCustomerForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReturnPropertyForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TenderCareInformationSystemForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDeliveryDelayForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerInvoiceInfoForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerLaundryItemsExpectedEditForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerLaundryItemsExpectedAddForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateSortingLaborForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingDiscardDeliveryForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingPropertyDeliveryForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Properties.Resources.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartTrackingReportForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ReportViewerHorizontalForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.OtherItemsReport.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.VarianceRepresentationOfAnItemByWeightForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.TrackedItemScanForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csproj.GenerateResource.Cache
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TCIS.exe
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TCIS.pdb
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManualDiscardItemsEntry.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilSortForm.resources
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\RdlCompile.cache
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\RdlCompile.compiled
+E:\TENDERCARE_LIVE\Old version compare\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDumpingReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.exe.config
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.exe
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\CustomControls.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\Entities.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\Newtonsoft.Json.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Extensions.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Primitives.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.WebRequest.dll
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\CustomControls.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\Entities.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\Newtonsoft.Json.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Extensions.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Primitives.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.WebRequest.xml
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csproj.App.config
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csprojResolveAssemblyReference.cache
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AboutForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ActivateEmailingForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesApplierForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesCustomerwiseForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesListForApplierForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.APITestForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BaseForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartAuditLog.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartColorChangeForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartColorEditorForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartDirectTransfer.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartDumpingDialogForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartErrorLogForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartPackersManifestedForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ChangePasswordForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CleanShippingTrackedItemsScanForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ConnectionErrorForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartPackersForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CreateEventForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerContactMailsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerServiceRequestEdit.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerServiceRequestForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EmailSettings.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.Form1.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarEditorForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarSelectForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarViewForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilOtherItemsSelection.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilSelectOtherItem.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilUpdateGrossWeightOfCart.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestDetailPageForDX.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManualDiscardItemsEntry.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenEditorForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenInventoryOnHand.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OtherLinenDialogForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReprintForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RePrintSRTForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDiscardSelectedItemsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanUpdateGrossWeight.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PasscodeVerify.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PickupEmailLogForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PrinterSelectionForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ProcessAvgRepresentationOldForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewOCForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewWithLinenTypeNewForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilInProcessCartsNewForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewWithLinenTypeForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilChangeDivisionForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DiagForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerBillToDifferentForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerEmailIDForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EmailLogForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DataChangeTrackingLinenItemOptionsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DataChangeTrackingLinenItemsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoiceOptionsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LinenItemPercentVarianceTestEnabledForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.MessagePopup.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ProcessAvgRepresentationForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectEmailIDsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilInProcessCartsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilSortForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListNewEditForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListNewForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TrackedItemScanDetails.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TrackedItemsEditor.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingSelectForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyValueForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateOutgoingCleanLinenItem.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UtilitiesCreateEditForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UtilitiesListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerDivisionForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerDivisionListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DatabaseSettingsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ErrorLogForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilDisplayForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilNewForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ActivateReportsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.MessageFormWithThreeButtons.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SerialCommunicationFrom.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SystemSettingsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentHeadsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentHeadsListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EventLogForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InventoryForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InjectNewLinenIntoCirculationForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanConfirmCustomerForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDisplayForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanItemQuantityForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanScaleWeightForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanSelectItemsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PasswordForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PlaceNewLinenIntoInventoryForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RemoveLinenFromCirculationForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LoginForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartCreateForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartViewForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerCreateEditForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerPickupDeliveryForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerUsersCreateEditDeleteForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerUserListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesCreateEditDeleteForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesCreateEditDeleteItemForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCategoryCreateEditForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCategoryListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCreateEditForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ValidateSettingForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ValidCartID.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VehicleForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VehicleListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VersionInfoForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.WhatsNewForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.WhatsNewForm2.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.LookupControls.UtilityNameLookupTextBox.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDMScannerReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDumpingReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDumpingStatusReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartHistoryReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartManualTransferForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartPackerOtherItemsReport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DiscardsItemsReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DriverRouterActivityReport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.Form1.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.HangerBarHistoryReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.HangerBarTracking.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.LinenItemReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PPOHByLICReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ContractedItemsReport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PPOHReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelGraphReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ItemReferencesReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelHourlyCartFromCombinedDeptReport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelReportHourlyForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionReportSettingsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.InstancesOfItemsBilledByQuantityReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PercentileReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionStatisticsDailyReport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.QuickTurnReport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReportViewerForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectLinenItems.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SizeForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SizeListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SplashScreenForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VendorForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VendorListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingManifesListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReasonabilityTestForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RewashAndReturnForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SortingLaborCreateEditDeleteForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SortingLaborForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UserCreateEditDeleteForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UserListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManageUtilitiesAndSuppliesAMDForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SuppliesListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartMaintenanceForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CleanCartAssignmentForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DiscardForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RewashForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectCustomerForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReturnPropertyForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TenderCareInformationSystemForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDeliveryDelayForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerInvoiceInfoForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerLaundryItemsExpectedEditForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerLaundryItemsExpectedAddForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateSortingLaborForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingDiscardDeliveryForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingPropertyDeliveryForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Properties.Resources.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartTrackingReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ReportViewerHorizontalForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.OtherItemsReport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.VarianceRepresentationOfAnItemByWeightForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.TrackedItemScanForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csproj.GenerateResource.Cache
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TCIS.exe
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TCIS.pdb
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenItemDialogForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicingNewForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoiceNewAvendraForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerContactListForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.InvoiceSummaryNewReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CharacteristicsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BillingUnderConstructionForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BillingDeliveryFeeSelectionForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BillingReviewScreen.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OtherItemsEditorForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UnderConstructionPage.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ChemicalsForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TruckingEventEditorForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DiscardLinenItemsReport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.StainedAdjudicatorForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AttemptReclaimDataEntry.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CleanShippingOtherItemsReport.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.AttemptReclaimVsReclaimedReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.NewLinenComparisionReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.RewashReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.NewLinenComparisonReportForm.resources
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\RdlCompile.cache
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\RdlCompile.compiled
+D:\TenderCare Project\Code Repo\Updated version\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BackendUpdateForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.exe.config
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.exe
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.pdb
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\CustomControls.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Entities.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Newtonsoft.Json.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Extensions.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Primitives.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.WebRequest.dll
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\CustomControls.pdb
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Entities.pdb
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.xml
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Newtonsoft.Json.xml
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.xml
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Extensions.xml
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Primitives.xml
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.WebRequest.xml
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csproj.App.config
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csprojResolveAssemblyReference.cache
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AboutForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ActivateEmailingForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesApplierForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesCustomerwiseForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesListForApplierForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.APITestForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AttemptReclaimDataEntry.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BackendUpdateForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BaseForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BillingDeliveryFeeSelectionForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BillingReviewScreen.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BillingUnderConstructionForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartAuditLog.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartColorChangeForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartColorEditorForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartDirectTransfer.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartDumpingDialogForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartErrorLogForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartPackersManifestedForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ChangePasswordForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CharacteristicsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ChemicalsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CleanShippingTrackedItemsScanForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ConnectionErrorForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartPackersForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CreateEventForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerContactListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerContactMailsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerServiceRequestEdit.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerServiceRequestForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EmailSettings.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.Form1.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarEditorForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarSelectForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarViewForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilOtherItemsSelection.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilSelectOtherItem.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilUpdateGrossWeightOfCart.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoiceNewAvendraForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicingNewForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestDetailPageForDX.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManualDiscardItemsEntry.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenEditorForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenInventoryOnHand.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenItemDialogForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OtherItemsEditorForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OtherLinenDialogForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDisplayFormDetails_LinenUpdate.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReprintForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RePrintSRTForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDiscardSelectedItemsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanUpdateGrossWeight.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PasscodeVerify.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PickupEmailLogForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PrinterSelectionForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ProcessAvgRepresentationOldForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewOCForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewWithLinenTypeNewForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilInProcessCartsNewForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewWithLinenTypeForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilChangeDivisionForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DiagForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerBillToDifferentForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerEmailIDForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EmailLogForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DataChangeTrackingLinenItemOptionsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DataChangeTrackingLinenItemsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoiceOptionsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LinenItemPercentVarianceTestEnabledForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.MessagePopup.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ProcessAvgRepresentationForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectEmailIDsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilInProcessCartsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilSortForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.StainedAdjudicatorForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListNewEditForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListNewForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TrackedItemScanDetails.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TrackedItemsEditor.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TruckingEventEditorForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UnderConstructionPage.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingSelectForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyValueForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateOutgoingCleanLinenItem.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UtilitiesCreateEditForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UtilitiesListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerDivisionForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerDivisionListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DatabaseSettingsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ErrorLogForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilDisplayForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilNewForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ActivateReportsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.MessageFormWithThreeButtons.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SerialCommunicationFrom.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SystemSettingsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentHeadsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentHeadsListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EventLogForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InventoryForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InjectNewLinenIntoCirculationForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanConfirmCustomerForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDisplayForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanItemQuantityForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanScaleWeightForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanSelectItemsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PasswordForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PlaceNewLinenIntoInventoryForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RemoveLinenFromCirculationForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LoginForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartCreateForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartViewForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerCreateEditForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerPickupDeliveryForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerUsersCreateEditDeleteForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerUserListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesCreateEditDeleteForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesCreateEditDeleteItemForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCategoryCreateEditForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCategoryListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCreateEditForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ValidateSettingForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ValidCartID.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VehicleForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VehicleListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VersionInfoForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.WhatsNewForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.WhatsNewForm2.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.LookupControls.UtilityNameLookupTextBox.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.AttemptReclaimVsReclaimedReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDMScannerReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDumpingReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDumpingStatusReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartHistoryReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartManualTransferForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartPackerOtherItemsReport.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CleanShippingOtherItemsReport.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DiscardLinenItemsReport.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DiscardsItemsReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DriverRouterActivityReport.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.Form1.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.HangerBarHistoryReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.HangerBarTracking.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.InvoiceSummaryNewReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.LinenItemReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.NewLinenComparisionReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.NewLinenComparisonReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PPOHByLICReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ContractedItemsReport.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PPOHReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelGraphReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ItemReferencesReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelHourlyCartFromCombinedDeptReport.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelReportHourlyForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionReportSettingsForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.InstancesOfItemsBilledByQuantityReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PercentileReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionStatisticsDailyReport.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.QuickTurnReport.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReportViewerForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectLinenItems.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SizeForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SizeListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SplashScreenForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VendorForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VendorListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingManifesListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReasonabilityTestForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RewashAndReturnForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SortingLaborCreateEditDeleteForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SortingLaborForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UserCreateEditDeleteForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UserListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManageUtilitiesAndSuppliesAMDForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SuppliesListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartMaintenanceForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CleanCartAssignmentForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DiscardForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RewashForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectCustomerForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReturnPropertyForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TenderCareInformationSystemForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDeliveryDelayForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerInvoiceInfoForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerLaundryItemsExpectedEditForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerLaundryItemsExpectedAddForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateSortingLaborForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingDiscardDeliveryForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingPropertyDeliveryForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Properties.Resources.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartTrackingReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ReportViewerHorizontalForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.OtherItemsReport.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.RewashReportForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.VarianceRepresentationOfAnItemByWeightForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.TrackedItemScanForm.resources
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csproj.GenerateResource.Cache
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\RdlCompile.cache
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\RdlCompile.compiled
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TCIS.exe
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TCIS.pdb
+C:\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PrinterNameUpdateForm.resources
+C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.exe.config
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.exe.config
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csproj.App.config
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csprojResolveAssemblyReference.cache
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AboutForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ActivateEmailingForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesApplierForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesCustomerwiseForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesListForApplierForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AncillaryChargesListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.APITestForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.AttemptReclaimDataEntry.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BackendUpdateForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BaseForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BillingDeliveryFeeSelectionForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BillingReviewScreen.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.BillingUnderConstructionForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartAuditLog.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartColorChangeForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartColorEditorForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartDirectTransfer.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartDumpingDialogForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartErrorLogForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartPackersManifestedForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ChangePasswordForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CharacteristicsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ChemicalsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CleanShippingTrackedItemsScanForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ConnectionErrorForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartPackersForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CreateEventForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerContactListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerContactMailsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerServiceRequestEdit.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerServiceRequestForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EmailSettings.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.Form1.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarEditorForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarSelectForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.HangerBarViewForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilOtherItemsSelection.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilSelectOtherItem.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilUpdateGrossWeightOfCart.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoiceNewAvendraForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicingNewForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestDetailPageForDX.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManualDiscardItemsEntry.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenEditorForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenInventoryOnHand.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewLinenItemDialogForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OtherItemsEditorForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OtherLinenDialogForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDisplayFormDetails_LinenUpdate.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PrinterNameUpdateForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReprintForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RePrintSRTForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RewashByCategoryFormReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.RewashEditorByCategory.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDiscardSelectedItemsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanUpdateGrossWeight.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PasscodeVerify.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PickupEmailLogForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PrinterSelectionForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ProcessAvgRepresentationOldForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.NewOCForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewWithLinenTypeNewForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilInProcessCartsNewForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewWithLinenTypeForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilChangeDivisionForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanNewForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DiagForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerBillToDifferentForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerEmailIDForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EmailLogForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DataChangeTrackingLinenItemOptionsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DataChangeTrackingLinenItemsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoiceOptionsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LinenItemPercentVarianceTestEnabledForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.MessagePopup.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ProcessAvgRepresentationForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectEmailIDsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilInProcessCartsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SoilSortForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.StainedAdjudicatorForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListNewEditForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListNewForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TrackedItemScanDetails.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TrackedItemsEditor.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TruckingEventEditorForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UnderConstructionPage.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingSelectForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyValueForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateOutgoingCleanLinenItem.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UserAuthForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UtilitiesCreateEditForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UtilitiesListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerDivisionForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerDivisionListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DatabaseSettingsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ErrorLogForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilDisplayForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.IncomingSoilNewForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ActivateReportsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.MessageFormWithThreeButtons.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SerialCommunicationFrom.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SystemSettingsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentHeadsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentHeadsListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EquipmentListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.EventLogForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InventoryForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InjectNewLinenIntoCirculationForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManifestListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanConfirmCustomerForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanDisplayForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanItemQuantityForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanScaleWeightForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.OutgoingCleanSelectItemsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PasswordForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.PlaceNewLinenIntoInventoryForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RemoveLinenFromCirculationForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LoginForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartCreateForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartViewForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerCreateEditForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerPickupDeliveryForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerUsersCreateEditDeleteForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerUserListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesCreateEditDeleteForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesCreateEditDeleteItemForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.InvoicesForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCategoryCreateEditForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCategoryListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemCreateEditForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.LaundryItemListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ValidateSettingForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ValidCartID.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VehicleForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VehicleListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VersionInfoForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.WhatsNewForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.WhatsNewForm2.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.LookupControls.UtilityNameLookupTextBox.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.AttemptReclaimVsReclaimedReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDMScannerReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDumpingReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartDumpingStatusReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartHistoryReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartManualTransferForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartPackerOtherItemsReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CleanShippingOtherItemsReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CustomerWeeklyCommunicationSummaryReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DiscardLinenItemsReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DiscardsItemsReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DiscardTotalCustomerWiseReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.DriverRouterActivityReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.Form1.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.HangerBarHistoryReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.HangerBarTracking.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.InvoiceSummaryNewReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.LinenItemReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.NewLinenComparisionReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.NewLinenComparisonReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PPOHByLICReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ContractedItemsReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PPOHReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelGraphReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ItemReferencesReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelHourlyCartFromCombinedDeptReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelReportHourlyForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionReportSettingsForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.InstancesOfItemsBilledByQuantityReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.PercentileReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionLevelReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ProductionStatisticsDailyReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.QuickTurnReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReportViewerForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectLinenItems.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SizeForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SizeListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SplashScreenForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VendorForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.VendorListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingManifesListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReasonabilityTestForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RewashAndReturnForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SortingLaborCreateEditDeleteForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SortingLaborForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UserCreateEditDeleteForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UserListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ManageUtilitiesAndSuppliesAMDForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SuppliesListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CartMaintenanceForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CleanCartAssignmentForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.DiscardForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.RewashForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.SelectCustomerForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ReturnPropertyForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.TenderCareInformationSystemForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ToDoListForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDailyReadingForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateDeliveryDelayForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerInvoiceInfoForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerLaundryItemsExpectedEditForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.CustomerLaundryItemsExpectedAddForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.UpdateSortingLaborForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingDiscardDeliveryForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Forms.ViewPendingPropertyDeliveryForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.Properties.Resources.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.CartTrackingReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.ReportViewerHorizontalForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.OtherItemsReport.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.RewashReportForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.ReportForms.VarianceRepresentationOfAnItemByWeightForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.TrackedItemScanForm.resources
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TenderCareSystem.csproj.GenerateResource.Cache
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\RdlCompile.cache
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\RdlCompile.compiled
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\bin\Debug\Reports\CartTracking.rdlc
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.exe
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\TCIS.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\CustomControls.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Entities.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\EPPlus.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Newtonsoft.Json.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Extensions.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Primitives.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.WebRequest.dll
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\CustomControls.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Entities.pdb
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\Newtonsoft.Json.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Extensions.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.Primitives.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\System.Net.Http.WebRequest.xml
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TCIS.exe
+D:\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\obj\x86\Debug\TCIS.pdb

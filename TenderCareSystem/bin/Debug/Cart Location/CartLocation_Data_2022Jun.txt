@@ -1,0 +1,52 @@
+2022/06/01 18:48:00 User: admin  Cart ID#9989 From Hyatt Regency McCormick Place To <Plant> SR-151725
+2022/06/01 20:09:26 User: admin  Cart ID#9998 From Hyatt Regency McCormick Place To <Plant> SR-151726
+2022/06/01 20:16:38 User: admin  Cart ID#9989 From Hyatt Regency McCormick Place To <Plant> SR-151727
+2022/06/01 20:37:51 User: admin  Cart ID#9989 From Hyatt MM To <Plant> SR-151729
+2022/06/01 20:57:56 User: admin  Cart ID#8898 From 21C Museum Hotel To <Plant> SR-151729
+2022/06/01 20:59:02 User: admin  Cart ID#9989 From Hyatt Regency McCormick Place To <Plant> SR-151729
+2022/06/21 10:39:08 User: admin  Cart ID#2278 From <Plant> To Park Hyatt DM-240092
+2022/06/21 10:39:08 User: admin  Cart ID#2278 From <Plant> To Park Hyatt DM-240092
+2022/06/21 17:30:56 User: admin  Cart ID#9998 From Heart-O-Chicago To <Plant> SR-151729
+2022/06/24 10:30:58 User: admin  Cart ID#9987 From Heart-O-Chicago To <Plant> SR-151729
+2022/06/24 10:42:04 User: admin  Cart ID#9998 From Hyatt MM To <Plant> SR-151730
+2022/06/24 12:18:41 User: admin  Cart ID#2009 From Test Customer To <Plant> SR-151731
+2022/06/24 16:37:34 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151731
+2022/06/24 17:08:14 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151731
+2022/06/24 17:24:10 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151731
+2022/06/24 17:30:35 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-151731
+2022/06/24 17:31:51 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-151731
+2022/06/24 18:53:53 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151731
+2022/06/24 18:54:43 User: admin  Cart ID#9999 From Test Customer To <Plant> SR-151731
+2022/06/24 18:57:37 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151731
+2022/06/24 18:58:36 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151731
+2022/06/24 18:59:24 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151731
+2022/06/24 19:13:20 User: admin  Cart ID#9995 From Test Customer To <Plant> SR-151731
+2022/06/24 20:17:16 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/25 10:47:04 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151732
+2022/06/25 12:52:04 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/25 13:19:18 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-151732
+2022/06/25 17:10:13 User: admin  Cart ID#9999 From Test Customer To <Plant> SR-151732
+2022/06/25 17:11:36 User: admin  Cart ID#9999 From Test Customer To <Plant> SR-151732
+2022/06/25 17:41:52 User: admin  Cart ID#9995 From Test Customer To <Plant> SR-151732
+2022/06/25 18:57:30 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151732
+2022/06/25 19:07:56 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-151732
+2022/06/25 19:08:35 User: admin  Cart ID#9994 From Test Customer To <Plant> SR-151732
+2022/06/25 19:09:19 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151732
+2022/06/25 19:12:39 User: admin  Cart ID#9994 From Test Customer To <Plant> SR-151732
+2022/06/25 22:07:15 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/25 22:19:12 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151732
+2022/06/25 22:22:38 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151732
+2022/06/25 22:25:42 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/25 22:28:26 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/25 22:39:21 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/25 22:41:13 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/25 22:42:07 User: admin  Cart ID#9995 From Test Customer To <Plant> SR-151732
+2022/06/27 10:32:17 User: admin  Cart ID#9995 From Test Customer To <Plant> SR-151732
+2022/06/27 10:32:46 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/27 10:36:21 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/27 10:51:10 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/27 10:54:18 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/27 11:33:08 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/27 11:40:10 User: admin  Cart ID#9996 From Test Customer To <Plant> SR-151732
+2022/06/27 11:40:32 User: admin  Cart ID#9997 From Test Customer To <Plant> SR-151732
+2022/06/27 11:41:17 User: admin  Cart ID#9998 From Test Customer To <Plant> SR-151732

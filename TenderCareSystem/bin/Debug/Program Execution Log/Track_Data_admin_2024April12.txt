@@ -1,0 +1,59 @@
+04/12/2024 07:41:44  User : admin  User Login
+04/12/2024 07:41:48  User : admin  Carts\Editor
+04/12/2024 14:28:55  User : admin  User Login
+04/12/2024 15:07:45  User : admin  User Login
+04/12/2024 15:07:54  User : admin  Cart Packer Other Items Report\Cart Packer Other Items Report
+04/12/2024 15:08:45  User : admin  User Login
+04/12/2024 15:08:52  User : admin  Cart Packer Other Items Report\Cart Packer Other Items Report
+04/12/2024 15:11:21  User : admin  Cart Packer Other Items Report\Cart Packer Other Items Report
+04/12/2024 15:16:20  User : admin  Production\Delivery Manifests
+04/12/2024 15:16:27  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 15:18:12  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 15:38:03  User : admin  User Login
+04/12/2024 15:38:10  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 16:04:33  User : admin  LogOut
+04/12/2024 17:34:15  User : admin  User Login
+04/12/2024 17:34:20  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 17:35:21  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 17:45:22  User : admin  User Login
+04/12/2024 17:45:28  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 18:08:45  User : admin  User Login
+04/12/2024 18:09:01  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 18:09:23  User : admin  Cart Packer Other Items Report\Cart Packer Other Items Report
+04/12/2024 18:09:58  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+04/12/2024 18:10:14  User : admin  Production\Delivery Manifests
+04/12/2024 18:12:23  User : admin  User Login
+04/12/2024 18:12:28  User : admin  Cart Packer Other Items Report\Cart Packer Other Items Report
+04/12/2024 18:14:02  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 18:16:47  User : admin  Linen Items\Calculate Baseline % Avg. Representation
+04/12/2024 18:18:19  User : admin  Production\Delivery Manifests
+04/12/2024 18:44:23  User : admin  LogOut
+04/12/2024 19:06:14  User : admin  User Login
+04/12/2024 19:06:21  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 19:08:41  User : admin  User Login
+04/12/2024 19:08:47  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 19:09:30  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 19:20:58  User : admin  User Login
+04/12/2024 19:21:09  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 20:44:17  User : admin  User Login
+04/12/2024 20:44:22  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 20:47:05  User : admin  User Login
+04/12/2024 20:47:09  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 20:52:53  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 21:50:55  User : admin  User Login
+04/12/2024 21:51:01  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 21:52:42  User : admin  User Login
+04/12/2024 21:52:47  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 21:59:17  User : admin  User Login
+04/12/2024 21:59:26  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 22:04:20  User : admin  User Login
+04/12/2024 22:04:25  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 22:14:54  User : admin  User Login
+04/12/2024 22:15:01  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 22:25:09  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 22:51:24  User : admin  LogOut
+04/12/2024 22:52:30  User : admin  User Login
+04/12/2024 22:52:35  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 22:52:56  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 22:56:21  User : admin  Driver Route Activity Report\Driver Route Activity Report
+04/12/2024 23:43:21  User : admin  LogOut

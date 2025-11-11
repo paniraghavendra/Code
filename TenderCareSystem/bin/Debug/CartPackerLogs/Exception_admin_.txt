@@ -1,0 +1,1037 @@
+9/9/2019 4:18:37 PM
+Message Next Cart : Input string was not in a correct format.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.Convert.ToInt32(String value)
+   at TenderCareSystem.Forms.CartPackersForm.btnNextCart_Click(Object sender, EventArgs e) in d:\Tender System Care VS 13\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8502
+9/11/2021 2:43:36 PM
+Message : Object reference not set to an instance of an object.
+Inner Exception : 
+Stack Exception :    at TenderCareSystem.Forms.CartPackersForm.CreateLog(Boolean bRowEnter) in g:\Sandeshs_Workspace\TenderCareSystemUpdated\SourceCodeDev\tcis\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10895
+Sources: TCIS
+9/11/2021 2:43:55 PM
+Message : Object reference not set to an instance of an object.
+Inner Exception : 
+Stack Exception :    at TenderCareSystem.Forms.CartPackersForm.CreateLog(Boolean bRowEnter) in g:\Sandeshs_Workspace\TenderCareSystemUpdated\SourceCodeDev\tcis\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10895
+Sources: TCIS
+12/5/2021 12:07:10 PM
+Message : Object reference not set to an instance of an object.
+Inner Exception : 
+Stack Exception :    at TenderCareSystem.Forms.CartPackersForm.CreateLog(Boolean bRowEnter) in g:\Sandeshs_Workspace\TenderCareSystemUpdated\SourceCodeDev\tcis\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10895
+Sources: TCIS
+07/10/2022 06:17:46
+Perform Insert 
+Message Next Cart : The data reader is incompatible with the specified 'TenderCareSystem.OutgoingClean'. A member of the type, 'PlantId', does not have a corresponding column in the data reader with the same name.
+Inner Exception Next cart : 
+Sources Next cart: System.Data.Entity
+Stack Trace:    at System.Data.Query.InternalTrees.ColumnMapFactory.GetMemberOrdinalFromReader(DbDataReader storeDataReader, EdmMember member, EdmType currentType, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.GetColumnMapsForType(DbDataReader storeDataReader, EdmType edmType, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.CreateColumnMapFromReaderAndType(DbDataReader storeDataReader, EdmType edmType, EntitySet entitySet, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.CreateFunctionImportStructuralTypeColumnMap(DbDataReader storeDataReader, FunctionImportMappingNonComposable mapping, Int32 resultSetIndex, EntitySet entitySet, StructuralType baseStructuralType)
+   at System.Data.EntityClient.EntityCommandDefinition.FunctionColumnMapGenerator.System.Data.EntityClient.EntityCommandDefinition.IColumnMapGenerator.CreateColumnMap(DbDataReader reader)
+   at System.Data.Objects.ObjectContext.MaterializedDataRecord[TElement](EntityCommand entityCommand, DbDataReader storeReader, Int32 resultSetIndex, ReadOnlyMetadataCollection`1 entitySets, EdmType[] edmTypes, MergeOption mergeOption)
+   at System.Data.Objects.ObjectContext.CreateFunctionObjectResult[TElement](EntityCommand entityCommand, ReadOnlyMetadataCollection`1 entitySets, EdmType[] edmTypes, MergeOption mergeOption)
+   at System.Data.Objects.ObjectContext.ExecuteFunction[TElement](String functionName, MergeOption mergeOption, ObjectParameter[] parameters)
+   at System.Data.Objects.ObjectContext.ExecuteFunction[TElement](String functionName, ObjectParameter[] parameters)
+   at Entities.TenderCareSystemContainer.OutgoingCleanSelectSingle(String outgoingCleanNumber) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\Entities\TenderCareSystem.Designer.cs:line 25110
+   at TenderCareSystem.BL.OutgoingClean.OutgoingCleanSelectSingle(String outgoingCleanNumber) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\BL\OutgoingClean.cs:line 707
+   at TenderCareSystem.Forms.CartPackersForm.GetRecentCartData(Int32 callingOption) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 7589
+   at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 7430
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 1459
+07/11/2022 17:06:23
+Perform Insert 
+Message Next Cart : The data reader is incompatible with the specified 'TenderCareSystem.OutgoingClean'. A member of the type, 'PlantId', does not have a corresponding column in the data reader with the same name.
+Inner Exception Next cart : 
+Sources Next cart: System.Data.Entity
+Stack Trace:    at System.Data.Query.InternalTrees.ColumnMapFactory.GetMemberOrdinalFromReader(DbDataReader storeDataReader, EdmMember member, EdmType currentType, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.GetColumnMapsForType(DbDataReader storeDataReader, EdmType edmType, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.CreateColumnMapFromReaderAndType(DbDataReader storeDataReader, EdmType edmType, EntitySet entitySet, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.CreateFunctionImportStructuralTypeColumnMap(DbDataReader storeDataReader, FunctionImportMappingNonComposable mapping, Int32 resultSetIndex, EntitySet entitySet, StructuralType baseStructuralType)
+   at System.Data.EntityClient.EntityCommandDefinition.FunctionColumnMapGenerator.System.Data.EntityClient.EntityCommandDefinition.IColumnMapGenerator.CreateColumnMap(DbDataReader reader)
+   at System.Data.Objects.ObjectContext.MaterializedDataRecord[TElement](EntityCommand entityCommand, DbDataReader storeReader, Int32 resultSetIndex, ReadOnlyMetadataCollection`1 entitySets, EdmType[] edmTypes, MergeOption mergeOption)
+   at System.Data.Objects.ObjectContext.CreateFunctionObjectResult[TElement](EntityCommand entityCommand, ReadOnlyMetadataCollection`1 entitySets, EdmType[] edmTypes, MergeOption mergeOption)
+   at System.Data.Objects.ObjectContext.ExecuteFunction[TElement](String functionName, MergeOption mergeOption, ObjectParameter[] parameters)
+   at System.Data.Objects.ObjectContext.ExecuteFunction[TElement](String functionName, ObjectParameter[] parameters)
+   at Entities.TenderCareSystemContainer.OutgoingCleanSelectSingle(String outgoingCleanNumber) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\Entities\TenderCareSystem.Designer.cs:line 25110
+   at TenderCareSystem.BL.OutgoingClean.OutgoingCleanSelectSingle(String outgoingCleanNumber) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\BL\OutgoingClean.cs:line 707
+   at TenderCareSystem.Forms.CartPackersForm.GetRecentCartData(Int32 callingOption) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 7595
+   at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 7436
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 1463
+07/12/2022 09:13:55
+Perform Insert 
+Message Next Cart : The data reader is incompatible with the specified 'TenderCareSystem.OutgoingClean'. A member of the type, 'PlantId', does not have a corresponding column in the data reader with the same name.
+Inner Exception Next cart : 
+Sources Next cart: System.Data.Entity
+Stack Trace:    at System.Data.Query.InternalTrees.ColumnMapFactory.GetMemberOrdinalFromReader(DbDataReader storeDataReader, EdmMember member, EdmType currentType, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.GetColumnMapsForType(DbDataReader storeDataReader, EdmType edmType, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.CreateColumnMapFromReaderAndType(DbDataReader storeDataReader, EdmType edmType, EntitySet entitySet, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.CreateFunctionImportStructuralTypeColumnMap(DbDataReader storeDataReader, FunctionImportMappingNonComposable mapping, Int32 resultSetIndex, EntitySet entitySet, StructuralType baseStructuralType)
+   at System.Data.EntityClient.EntityCommandDefinition.FunctionColumnMapGenerator.System.Data.EntityClient.EntityCommandDefinition.IColumnMapGenerator.CreateColumnMap(DbDataReader reader)
+   at System.Data.Objects.ObjectContext.MaterializedDataRecord[TElement](EntityCommand entityCommand, DbDataReader storeReader, Int32 resultSetIndex, ReadOnlyMetadataCollection`1 entitySets, EdmType[] edmTypes, MergeOption mergeOption)
+   at System.Data.Objects.ObjectContext.CreateFunctionObjectResult[TElement](EntityCommand entityCommand, ReadOnlyMetadataCollection`1 entitySets, EdmType[] edmTypes, MergeOption mergeOption)
+   at System.Data.Objects.ObjectContext.ExecuteFunction[TElement](String functionName, MergeOption mergeOption, ObjectParameter[] parameters)
+   at System.Data.Objects.ObjectContext.ExecuteFunction[TElement](String functionName, ObjectParameter[] parameters)
+   at Entities.TenderCareSystemContainer.OutgoingCleanSelectSingle(String outgoingCleanNumber) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\Entities\TenderCareSystem.Designer.cs:line 25121
+   at TenderCareSystem.BL.OutgoingClean.OutgoingCleanSelectSingle(String outgoingCleanNumber) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\BL\OutgoingClean.cs:line 707
+   at TenderCareSystem.Forms.CartPackersForm.GetRecentCartData(Int32 callingOption) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 7595
+   at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 7436
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 1463
+07/12/2022 17:29:06
+Perform Insert 
+Message Next Cart : The data reader is incompatible with the specified 'TenderCareSystem.OutgoingClean'. A member of the type, 'PlantId', does not have a corresponding column in the data reader with the same name.
+Inner Exception Next cart : 
+Sources Next cart: System.Data.Entity
+Stack Trace:    at System.Data.Query.InternalTrees.ColumnMapFactory.GetMemberOrdinalFromReader(DbDataReader storeDataReader, EdmMember member, EdmType currentType, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.GetColumnMapsForType(DbDataReader storeDataReader, EdmType edmType, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.CreateColumnMapFromReaderAndType(DbDataReader storeDataReader, EdmType edmType, EntitySet entitySet, Dictionary`2 renameList)
+   at System.Data.Query.InternalTrees.ColumnMapFactory.CreateFunctionImportStructuralTypeColumnMap(DbDataReader storeDataReader, FunctionImportMappingNonComposable mapping, Int32 resultSetIndex, EntitySet entitySet, StructuralType baseStructuralType)
+   at System.Data.EntityClient.EntityCommandDefinition.FunctionColumnMapGenerator.System.Data.EntityClient.EntityCommandDefinition.IColumnMapGenerator.CreateColumnMap(DbDataReader reader)
+   at System.Data.Objects.ObjectContext.MaterializedDataRecord[TElement](EntityCommand entityCommand, DbDataReader storeReader, Int32 resultSetIndex, ReadOnlyMetadataCollection`1 entitySets, EdmType[] edmTypes, MergeOption mergeOption)
+   at System.Data.Objects.ObjectContext.CreateFunctionObjectResult[TElement](EntityCommand entityCommand, ReadOnlyMetadataCollection`1 entitySets, EdmType[] edmTypes, MergeOption mergeOption)
+   at System.Data.Objects.ObjectContext.ExecuteFunction[TElement](String functionName, MergeOption mergeOption, ObjectParameter[] parameters)
+   at System.Data.Objects.ObjectContext.ExecuteFunction[TElement](String functionName, ObjectParameter[] parameters)
+   at Entities.TenderCareSystemContainer.OutgoingCleanSelectTopOne() in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\Entities\TenderCareSystem.Designer.cs:line 25056
+   at TenderCareSystem.BL.OutgoingClean.OutgoingCleanSelectTopOne() in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\BL\OutgoingClean.cs:line 869
+   at TenderCareSystem.Forms.CartPackersForm.GetReportParameters(DataSet dsReportDataset, Int32 totalNetWeight, String cartID, String tareWt, String color, String customer, String division, Int32 callingOption, Int32 ocUserID, String reportTitle) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 7754
+   at TenderCareSystem.Forms.CartPackersForm.OpenReportViewer(ReportNameEnum objRptName, DataSet dsReportDataset, Int32 totalNetWeight, String cartID, String tareWt, String color, String customer, String division, Int32 callingOption, Int32 ocUserID, String reportTitle) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 7662
+   at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 7449
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\Tender-Care\Bkp_10May\GITREPO_LIVE\TCIS_MultiPlantChange_CodeBkp_09_July2022\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 1463
+02/16/2023 09:58:05
+Message : Input string was not in a correct format.
+Inner Exception : 
+Stack Exception :    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseDecimal(String value, NumberStyles options, NumberFormatInfo numfmt)
+   at System.Convert.ToDecimal(String value, IFormatProvider provider)
+   at System.String.System.IConvertible.ToDecimal(IFormatProvider provider)
+   at System.Convert.ToDecimal(Object value)
+   at TenderCareSystem.Forms.CartPackersForm.CreateLog(Boolean bRowEnter)
+Sources: mscorlib
+02/16/2023 09:58:10
+Message : Input string was not in a correct format.
+Inner Exception : 
+Stack Exception :    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseDecimal(String value, NumberStyles options, NumberFormatInfo numfmt)
+   at System.Convert.ToDecimal(String value, IFormatProvider provider)
+   at System.String.System.IConvertible.ToDecimal(IFormatProvider provider)
+   at System.Convert.ToDecimal(Object value)
+   at TenderCareSystem.Forms.CartPackersForm.CreateLog(Boolean bRowEnter)
+Sources: mscorlib
+02/16/2023 09:58:16
+Message : Input string was not in a correct format.
+Inner Exception : 
+Stack Exception :    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseDecimal(String value, NumberStyles options, NumberFormatInfo numfmt)
+   at System.Convert.ToDecimal(String value, IFormatProvider provider)
+   at System.String.System.IConvertible.ToDecimal(IFormatProvider provider)
+   at System.Convert.ToDecimal(Object value)
+   at TenderCareSystem.Forms.CartPackersForm.CreateLog(Boolean bRowEnter)
+Sources: mscorlib
+02/16/2023 09:58:32
+Message : Input string was not in a correct format.
+Inner Exception : 
+Stack Exception :    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseDecimal(String value, NumberStyles options, NumberFormatInfo numfmt)
+   at System.Convert.ToDecimal(String value, IFormatProvider provider)
+   at System.String.System.IConvertible.ToDecimal(IFormatProvider provider)
+   at System.Convert.ToDecimal(Object value)
+   at TenderCareSystem.Forms.CartPackersForm.CreateLog(Boolean bRowEnter)
+Sources: mscorlib
+03/02/2023 18:03:09
+Message Next Cart : Input string was not in a correct format.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.Convert.ToInt32(String value)
+   at TenderCareSystem.Forms.CartPackersForm.btnNextCart_Click(Object sender, EventArgs e) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10783
+03/02/2023 19:03:12
+Message Next Cart : Input string was not in a correct format.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.Convert.ToInt32(String value)
+   at TenderCareSystem.Forms.CartPackersForm.btnNextCart_Click(Object sender, EventArgs e) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10783
+03/02/2023 19:03:21
+Message Next Cart : Input string was not in a correct format.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.Convert.ToInt32(String value)
+   at TenderCareSystem.Forms.CartPackersForm.btnNextCart_Click(Object sender, EventArgs e) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10783
+03/13/2023 23:27:27
+Message Next Cart : Input string was not in a correct format.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.Convert.ToInt32(String value)
+   at TenderCareSystem.Forms.CartPackersForm.btnNextCart_Click(Object sender, EventArgs e) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10796
+03/20/2023 15:19:13
+Message Next Cart : Input string was not in a correct format.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.Convert.ToInt32(String value)
+   at TenderCareSystem.Forms.CartPackersForm.btnNextCart_Click(Object sender, EventArgs e) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10796
+03/28/2023 16:35:12
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8846
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10365
+03/30/2023 00:52:14
+Perform Insert 
+Message Next Cart : Column 'NetWight' does not belong to table .
+Inner Exception Next cart : 
+Sources Next cart: System.Data
+Stack Trace:    at System.Data.DataRow.GetDataColumn(String columnName)
+   at System.Data.DataRow.get_Item(String columnName)
+   at TenderCareSystem.Forms.CartPackersForm.GetRecentCartData(Int32 callingOption) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9210
+   at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8843
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\Tender-Care\0_TENDERCARE LIVE CODE FROM 26 FEB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2634
+05/08/2023 10:01:25
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Umesh_Code TenderCare Issue\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8907
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\Umesh_Code TenderCare Issue\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10700
+05/08/2023 10:23:16
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Umesh_Code TenderCare Issue\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8914
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\Umesh_Code TenderCare Issue\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10707
+05/08/2023 10:30:56
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Umesh_Code TenderCare Issue\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8918
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\Umesh_Code TenderCare Issue\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10711
+05/08/2023 10:39:38
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Umesh_Code TenderCare Issue\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8921
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\Umesh_Code TenderCare Issue\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10714
+05/11/2023 18:12:52
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8921
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2700
+05/12/2023 15:32:10
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8920
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10713
+05/12/2023 15:40:25
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8920
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10713
+05/12/2023 15:42:31
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8920
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10713
+05/12/2023 15:43:00
+Message Next Cart : Input string was not in a correct format.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.Convert.ToInt32(String value)
+   at TenderCareSystem.Forms.CartPackersForm.btnNextCart_Click(Object sender, EventArgs e) in e:\Umesh_Code TenderCare Issue\Testing\After 11 May 2023 1432\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 11282
+08/21/2023 11:14:20
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Tender Care GITLAB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8920
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\Tender Care GITLAB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2699
+08/21/2023 11:14:42
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\Tender Care GITLAB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 8920
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\Tender Care GITLAB\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2699
+12/21/2023 22:15:23
+Perform Insert 
+Message Next Cart : Column 'Id' does not belong to table Table1.
+Inner Exception Next cart : 
+Sources Next cart: System.Data
+Stack Trace:    at System.Data.DataRow.GetDataColumn(String columnName)
+   at System.Data.DataRow.get_Item(String columnName)
+   at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption)
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e)
+01/04/2024 17:01:18
+Perform Insert 
+Message Next Cart : Conversion failed when converting the varchar value 'B1234' to data type int.
+Inner Exception Next cart : 
+Sources Next cart: .Net SqlClient Data Provider
+Stack Trace:    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at TenderCareSystem.BL.OutgoingClean.UpdateHangerBarInOutgoingClean(Int32 id, String hangerBarId) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\BL\OutgoingClean.cs:line 1347
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2597
+02/02/2024 08:23:26
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 11:59:28
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 12:00:38
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 12:00:53
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 12:01:07
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 12:01:24
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 12:01:35
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 12:01:59
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 12:02:09
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 12:02:19
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/02/2024 12:04:53
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 10996
+02/05/2024 20:47:26
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9168
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2831
+02/15/2024 06:20:02
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024February15.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 15863
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13675
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3464
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2839
+02/16/2024 06:30:39
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024February16.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 15882
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13675
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3464
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2839
+02/16/2024 06:36:27
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024February16.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 15882
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13675
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3464
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2839
+02/19/2024 12:38:43
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024February19.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 15884
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3469
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2839
+02/19/2024 12:51:54
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024February19.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 15892
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13680
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3458
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2839
+02/19/2024 15:52:26
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024February19.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 15934
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13680
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3458
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2839
+02/19/2024 15:58:39
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024February19.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 15934
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13680
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3458
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2839
+02/20/2024 07:42:25
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9177
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 11052
+03/05/2024 14:20:39
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024March05.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 15988
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13734
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3484
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2855
+03/05/2024 14:26:14
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024March05.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls()
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e)
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings()
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e)
+03/08/2024 15:14:19
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024March08.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 15999
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13745
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3489
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2860
+03/11/2024 14:39:41
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.btnNextCart_Click(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 11664
+03/11/2024 14:40:03
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.btnNextCart_Click(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 11664
+04/21/2024 19:38:50
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024April21.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16173
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13919
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3615
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2986
+04/21/2024 19:53:11
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024April21.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16173
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13919
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3615
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2986
+05/21/2024 13:49:55
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024May21.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16173
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13919
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3615
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2986
+05/21/2024 15:13:10
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024May21.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16173
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13919
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3615
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2986
+05/21/2024 15:31:02
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024May21.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16173
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13919
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3615
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2986
+05/21/2024 15:35:28
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024May21.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls()
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e)
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings()
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e)
+05/29/2024 05:42:15
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024May29.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16192
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13938
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3615
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2986
+05/29/2024 06:21:18
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024May29.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16192
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13938
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3615
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2986
+06/12/2024 10:09:23
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024June12.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls()
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e)
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings()
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e)
+06/14/2024 15:09:23
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024June14.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16197
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 13942
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3617
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2986
+07/26/2024 09:46:57
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024July26.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16403
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14148
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3619
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2988
+07/26/2024 10:01:25
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024July26.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16403
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14148
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3619
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2988
+07/29/2024 17:54:53
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024July29.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16406
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14151
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3622
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2991
+08/05/2024 20:02:57
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August05.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16407
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14152
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3623
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2992
+08/05/2024 20:30:23
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August05.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16407
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14152
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3623
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2992
+08/06/2024 12:53:40
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August06.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16413
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14158
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3623
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2992
+08/06/2024 12:57:20
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August06.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls()
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e)
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings()
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e)
+08/07/2024 11:15:19
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August07.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16413
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14158
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3623
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2992
+08/07/2024 12:41:50
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August07.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls()
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e)
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings()
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e)
+08/07/2024 19:21:58
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August07.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16413
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14158
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3623
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2992
+08/07/2024 21:06:34
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August07.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16413
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14158
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3623
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2992
+08/07/2024 22:32:40
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August07.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16413
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14158
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3623
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2992
+08/09/2024 17:23:10
+Perform Insert 
+Message Next Cart : The process cannot access the file 'E:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2024August09.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16413
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14158
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3623
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in e:\TenderCare_BeforeEntityChanges\Code_21_Jun_2024\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 2992
+6/30/2025 2:25:26 PM
+Perform Insert 
+Message Next Cart : The process cannot access the file 'C:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\bin\Debug\CartPackerLogs\CartPacker_Data_admin_2025June30.txt' because it is being used by another process.
+Inner Exception Next cart : 
+Sources Next cart: mscorlib
+Stack Trace:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append)
+   at TenderCareSystem.Forms.CartPackersForm.resetHangerBarcodeControls() in c:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 16473
+   at TenderCareSystem.Forms.CartPackersForm.chkPortableHangerBar_CheckedChanged(Object sender, EventArgs e) in c:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 14218
+   at System.Windows.Forms.CheckBox.OnCheckedChanged(EventArgs e)
+   at System.Windows.Forms.CheckBox.set_CheckState(CheckState value)
+   at System.Windows.Forms.CheckBox.set_Checked(Boolean value)
+   at TenderCareSystem.Forms.CartPackersForm.NextCartSettings() in c:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3649
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in c:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3018
+7/9/2025 2:59:14 PM
+Perform Insert 
+Message Next Cart : Object reference not set to an instance of an object.
+Inner Exception Next cart : 
+Sources Next cart: TCIS
+Stack Trace:    at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in c:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9416
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in c:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3014
+11/3/2025 3:44:50 PM
+Perform Insert 
+Message Next Cart : Column named LinenItemName cannot be found.
+Parameter name: columnName
+Inner Exception Next cart : 
+Sources Next cart: System.Windows.Forms
+Stack Trace:    at System.Windows.Forms.DataGridViewCellCollection.get_Item(String columnName)
+   at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption)
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e)
+11/3/2025 4:33:31 PM
+Perform Insert 
+Message Next Cart : A column named 'DiscardDescription' already belongs to this DataTable.
+Inner Exception Next cart : 
+Sources Next cart: System.Data
+Stack Trace:    at System.Data.DataColumnCollection.RegisterColumnName(String name, DataColumn column)
+   at System.Data.DataColumnCollection.BaseAdd(DataColumn column)
+   at System.Data.DataColumnCollection.AddAt(Int32 index, DataColumn column)
+   at System.Data.DataColumnCollection.Add(String columnName)
+   at TenderCareSystem.Forms.CartPackersForm.GetRecentCartData(Int32 callingOption) in c:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9874
+   at TenderCareSystem.Forms.CartPackersForm.OnPrintTicketClick(Int32 callingOption) in c:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 9395
+   at TenderCareSystem.Forms.CartPackersForm.PerformInsert(Boolean netWtFlag, Object sender, EventArgs e) in c:\Users\Diganta Sanyal\OneDrive - Clarion Technologies Pvt Ltd\TCIS_CodeNew\TCIS_CodeNew\TCIS\Code\TenderCareSystem\Forms\CartPackersForm.cs:line 3042

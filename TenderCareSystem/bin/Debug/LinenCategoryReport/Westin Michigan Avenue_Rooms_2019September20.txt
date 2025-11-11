@@ -1,0 +1,17 @@
+    Select Key Item Production by Linen Item Category
+
+
+  Date : 01/Mar/2018      Generated : 9/20/2019 2:13:45 PM
+
+  Customer : Westin Michigan Avenue        Cost Center : Rooms
+
+  Linen Item Category           Quantity 
+  --------------------        ---------------
+
+  Bathrobes                             45
+  Bed Covers                             2
+  Flat Sheets                          192
+  King Sheets                          524
+                               --------------
+
+  Total --->                           763

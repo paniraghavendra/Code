@@ -1,0 +1,31 @@
+
+2023/12/27 08:17:23 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/27 08:17:25 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2023/12/27 08:19:04 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-946368
+2023/12/27 08:19:04 User: admin  [Next Item] button programatically clicked
+2023/12/27 08:19:17 User: admin  Item selected> Bath mat    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/12/27 08:19:25 User: admin  Cart weighed>  Tare: 100 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2023/12/27 08:19:25 User: admin  Item Deleted: Bath mat
+
+2023/12/27 08:19:28 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/27 20:12:01 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/12/27 20:13:18 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/27 20:13:19 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2023/12/27 20:13:42 User: admin  Cart identified> #2345  Tare: 145 lbs.  Record: CS-946368
+2023/12/27 20:13:43 User: admin  [Next Item] button programatically clicked
+
+2023/12/27 20:16:11 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/12/27 21:50:48 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/12/27 21:50:50 User: admin  Customer selected> Graduate Evanston    Default cost center: Rooms    Default linen stage: Circulating
+2023/12/27 21:51:00 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-946368
+2023/12/27 21:51:01 User: admin  [Next Item] button programatically clicked
+2023/12/27 21:52:20 User: admin   Hanger bar added to cart - Tare Wt. = 107
+2023/12/27 21:51:09 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/12/27 21:51:12 User: admin  Cart weighed>  Tare: 107 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2023/12/27 21:52:36 User: admin  Item Deleted: Bath mat
+2023/12/27 21:52:36 User: admin   Hanger bar removed from cart
+
+2023/12/27 21:52:38 User: admin  Cart Packer program closed------------------------------------------------------

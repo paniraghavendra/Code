@@ -1,0 +1,5 @@
+CustomerName 21C Museum Hotel with CartId=-1 ,OutgoingCleanNumber=OC - 1111578, CustomerDivisionID=1, PlantId=2, DateTimeProcessed=2025-04-08 04.55 PM with OutGoingCleanID=1067819 is NotProcessed.
+CustomerName 21C Museum Hotel with CartId=2858 ,OutgoingCleanNumber=OC - 1111577, CustomerDivisionID=1, PlantId=2, DateTimeProcessed=2025-04-08 04.55 PM with OutGoingCleanID=1067818 is NotProcessed.
+CustomerName 21C Museum Hotel with CartId=2908 ,OutgoingCleanNumber=OC - 1111553, CustomerDivisionID=1, PlantId=2, DateTimeProcessed=2025-04-08 04.00 PM with OutGoingCleanID=1067794 is NotProcessed.
+CustomerName 21C Museum Hotel with CartId=3445 ,OutgoingCleanNumber=OC - 1111473, CustomerDivisionID=1, PlantId=3, DateTimeProcessed=2025-04-08 01.22 PM with OutGoingCleanID=1067714 is NotProcessed.
+CustomerName 21C Museum Hotel with CartId=3916 ,OutgoingCleanNumber=OC - 1111173, CustomerDivisionID=1, PlantId=2, DateTimeProcessed=2025-04-07 05.28 PM with OutGoingCleanID=1067414 is NotProcessed.

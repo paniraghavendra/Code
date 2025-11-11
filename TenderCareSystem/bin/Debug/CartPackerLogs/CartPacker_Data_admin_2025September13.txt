@@ -1,0 +1,154 @@
+
+2025/09/13 01:47:13 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/13 01:47:54 User: admin  Linen type selected> Reclaimed
+2025/09/13 01:47:56 User: admin  Customer selected> Marriott Marquis    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/13 01:48:14 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-1142281
+2025/09/13 01:48:19 User: admin  [Next Item] button programatically clicked
+2025/09/13 01:48:30 User: admin  Item selected> Flat sheet (Double)    ACPW: 1.25 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 01:48:47 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    Quantity (Estimated): 3
+2025/09/13 01:48:59 User: admin  [Next Item ] button clicked> 
+2025/09/13 01:49:11 User: admin  Item selected> Fitted sheet (King)    ACPW: 1.80 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 01:49:21 User: admin  Cart weighed> Gross: 9 lbs.  Prev. Gross: 4    Actual net: 5 lbs.    Quantity (Estimated): 3
+2025/09/13 01:49:37 User: admin  [Next Item ] button clicked> 
+2025/09/13 01:49:57 User: admin  Item selected> Fitted sheet (Double)    ACPW: 1.44 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 01:50:12 User: admin  Cart weighed> Gross: 13 lbs.  Prev. Gross: 9    Actual net: 4 lbs.    Quantity (Estimated): 3
+2025/09/13 01:50:29 User: admin  [Next Item ] button clicked> 
+2025/09/13 01:50:48 User: admin  Item selected> Pillow (Double)    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/09/13 01:50:55 User: admin  Quantity (Physical count): 16    Calc. net: 32.0 lbs.
+2025/09/13 01:50:58 User: admin  Cart weighed> Gross: 17 lbs.  Prev. Gross: 13    Actual net: 4    % Diff: -88 %
+2025/09/13 01:51:10 User: admin  REASONABILITY TEST FAILED!!! -88% Diff. exceeds +/- 50% limit
+                                 Selected item: Pillow (Double)    Quantity: 16    ACPW: 2.00    Calc. Net Wt: 32.0
+                                 Curr. Gross Wt: 17    Prev. Gross Wt: 13  Yogesh Prev. Gross: : 13    Actual Net Wt: 4    % Diff: -88 %
+2025/09/13 01:51:10 User: admin  Item: Pillow (Double) programmatically deleted
+2025/09/13 01:51:51 User: admin  Item selected> Pillow slip (Double)    ACPW: 0.20 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 01:52:10 User: admin  Cart weighed> Gross: 17 lbs.  Prev. Gross: 13    Actual net: 4 lbs.    Quantity (Estimated): 20
+2025/09/13 01:52:35 User: admin  [Next Item ] button clicked> 
+2025/09/13 01:52:45 User: admin  Item selected> Pillow slip (King)    ACPW: 0.30 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 01:52:57 User: admin  Cart weighed> Gross: 17 lbs.  Prev. Gross: 17    Actual net: 1 lbs.    Quantity (Estimated): 3
+2025/09/13 01:53:08 User: admin  [Next Item ] button clicked> 
+2025/09/13 01:55:13 User: admin  Item selected> Fitness towel    ACPW: 0.33 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 01:55:29 User: admin  Cart weighed> Gross: 20 lbs.    Actual net: 3 lbs.    Quantity (Estimated): 9
+2025/09/13 01:56:58 User: admin  Item Deleted: Fitness towel
+2025/09/13 01:55:13 User: admin  Item selected> Pillow slip (King)    ACPW: 0.30 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 01:55:29 User: admin  Cart weighed> Gross: 17 lbs.    Actual net: 1 lbs.    Quantity (Estimated): 3
+2025/09/13 01:57:02 User: admin  Item Deleted: Pillow slip (King)
+2025/09/13 01:59:07 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 17 lbs.    Cart Net: 17 lbs.    BCT Printed: 
+
+2025/09/13 01:59:31 User: admin  Marriott Marquis  Cart ID#-1    BCT Printed:    From <Plant> To Marriott Marquis
+
+2025/09/13 01:59:31 User: admin  Cart Packer program continued~~~~~~Customer: Marriott Marquis~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Reclaimed~~~~~~
+2025/09/13 02:01:10 User: admin  Customer selected> Marriott Marquis
+2025/09/13 02:01:10 User: admin  Cost center selected> Rooms
+2025/09/13 02:01:10 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-1142281
+2025/09/13 02:01:10 User: admin  [Next Item] button programatically clicked
+2025/09/13 02:01:55 User: admin  Item selected> Flat sheet (Double)    ACPW: 1.25 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:02:04 User: admin  Cart weighed> Gross: 4 lbs. Tare: 0 lbs.    Actual net: -13 lbs.    Quantity (Estimated): -10
+2025/09/13 02:02:21 User: admin  Wrong Gross Wt. above Item: Flat sheet (Double) programmatically deleted
+2025/09/13 02:02:32 User: admin  [Next Item] button programatically clicked
+2025/09/13 02:02:49 User: admin  Item selected> Flat sheet (Double)    ACPW: 1.25 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:02:56 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    Quantity (Estimated): 3
+2025/09/13 02:03:10 User: admin  Item selected> Flat sheet (King)    ACPW: 1.59 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:03:18 User: admin  Cart weighed> Gross: 9 lbs.  Prev. Gross: 4    Actual net: 5 lbs.    Quantity (Estimated): 3
+2025/09/13 02:03:49 User: admin  [Next Item ] button clicked> 
+2025/09/13 02:03:54 User: admin  Item selected> Fitted sheet (Double)    ACPW: 1.44 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:04:07 User: admin  Cart weighed> Gross: 13 lbs.  Prev. Gross: 9    Actual net: 4 lbs.    Quantity (Estimated): 3
+2025/09/13 02:04:22 User: admin  [Next Item ] button clicked> 
+2025/09/13 02:04:30 User: admin  Item selected> Pillow slip (Double)    ACPW: 0.20 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:04:44 User: admin  Cart weighed> Gross: 17 lbs.  Prev. Gross: 13    Actual net: 4 lbs.    Quantity (Estimated): 20
+2025/09/13 02:05:02 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 17 lbs.    Cart Net: 17 lbs.    BCT Printed: 970239
+
+2025/09/13 02:08:49 User: admin  Marriott Marquis  Cart ID#-1    BCT Printed: 970239   From <Plant> To Marriott Marquis
+
+2025/09/13 02:08:49 User: admin  Cart Packer program continued~~~~~~Customer: Marriott Marquis~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Reclaimed~~~~~~
+Item selected> Pillow slip (Double)    ACPW: 0.20 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:29:28 User: admin  Cart weighed> Gross: 193 lbs.    Actual net: 17.00 lbs.    Quantity (Estimated): 20
+2025/09/13 02:29:28 User: admin  Item Deleted: Pillow slip (Double)
+Item selected> Fitted sheet (Double)    ACPW: 1.44 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:29:28 User: admin  Cart weighed> Gross: 176 lbs.    Actual net: 17.00 lbs.    Quantity (Estimated): 3
+2025/09/13 02:29:28 User: admin  Item Deleted: Fitted sheet (Double)
+Item selected> Flat sheet (King)    ACPW: 1.59 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:29:29 User: admin  Cart weighed> Gross: 159 lbs.    Actual net: 17.00 lbs.    Quantity (Estimated): 3
+2025/09/13 02:29:29 User: admin  Item Deleted: Flat sheet (King)
+Item selected> Flat sheet (Double)    ACPW: 1.25 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:29:30 User: admin  Cart weighed>  Tare: 0 lbs.    Actual net: 17.00 lbs.    Quantity (Estimated): 3
+2025/09/13 02:29:30 User: admin  Item Deleted: Flat sheet (Double)
+2025/09/13 02:29:35 User: admin  [Next Item] button programatically clicked
+2025/09/13 02:29:47 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:29:53 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    Quantity (Estimated): 5
+2025/09/13 02:30:02 User: admin  [Next Item ] button clicked> 
+2025/09/13 02:30:06 User: admin  Item selected> Bathrobe    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/09/13 02:30:14 User: admin  Quantity (Physical count): 4    Calc. net: 12.0 lbs.
+2025/09/13 02:30:29 User: admin  Cart weighed> Gross: 5 lbs.  Prev. Gross: 4    Actual net: 1    % Diff: -92 %
+2025/09/13 02:30:41 User: admin  REASONABILITY TEST FAILED!!! -92% Diff. exceeds +/- 50% limit
+                                 Selected item: Bathrobe    Quantity: 4    ACPW: 3.00    Calc. Net Wt: 12.0
+                                 Curr. Gross Wt: 5    Prev. Gross Wt: 4  Yogesh Prev. Gross: : 4    Actual Net Wt: 1    % Diff: -92 %
+2025/09/13 02:30:41 User: admin  Item: Bathrobe programmatically deleted
+2025/09/13 02:30:52 User: admin  Item selected> Flat sheet (King)    ACPW: 1.60 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:30:57 User: admin  Cart weighed> Gross: 3 lbs.    Actual net: -1 lbs.    Quantity (Estimated): -1
+2025/09/13 02:31:04 User: admin  Wrong Gross Wt. above Item: Flat sheet (King) programmatically deleted
+2025/09/13 02:31:10 User: admin  Item selected> Fitted sheet (King)    ACPW: 1.90 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:31:16 User: admin  Cart weighed> Gross: 6 lbs.  Prev. Gross: 4    Actual net: 2 lbs.    Quantity (Estimated): 1
+2025/09/13 02:31:24 User: admin  [Next Item ] button clicked> 
+2025/09/13 02:31:29 User: admin  Item selected> Flat sheet (King)    ACPW: 1.60 lbs.    Bill by: Weight    Linen stage: Reclaimed
+2025/09/13 02:31:38 User: admin  Cart weighed> Gross: 8 lbs.  Prev. Gross: 6    Actual net: 2 lbs.    Quantity (Estimated): 1
+2025/09/13 02:32:23 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 8 lbs.    Cart Net: 8 lbs.    BCT Printed: 970240
+
+2025/09/13 02:39:03 User: admin  Marriott Marquis  Cart ID#-2    BCT Printed: 970240   From <Plant> To Marriott Marquis
+
+2025/09/13 02:39:03 User: admin  Cart Packer program continued~~~~~~Customer: Marriott Marquis~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Reclaimed~~~~~~
+
+2025/09/13 19:03:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/09/13 19:10:21 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/13 19:23:08 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/09/13 19:23:18 User: admin  Linen type selected> Reclaimed
+2025/09/13 19:23:19 User: admin  Customer selected> EcoBrite    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/13 19:23:28 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-1142283
+2025/09/13 19:23:51 User: admin  [Next Item] button programatically clicked
+2025/09/13 19:24:02 User: admin  Customer selected> Langham    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/13 19:24:13 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-1142283
+2025/09/13 19:24:13 User: admin  [Next Item] button programatically clicked
+2025/09/13 19:24:19 User: admin  Item selected> Baby blanket    ACPW: 0.35 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/09/13 19:24:25 User: admin  Quantity (Physical count): 2    Calc. net: 0.7 lbs.
+2025/09/13 19:24:29 User: admin  Cart weighed> Gross: 10 lbs.  Tare: 0 lbs.    Actual net: 10 lbs.    % Diff: 1329 %
+2025/09/13 19:24:45 User: admin  [Next Item ] button clicked> 
+2025/09/13 19:24:49 User: admin  Item selected> Bathrobe    ACPW: 3.33 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/09/13 19:25:01 User: admin  Quantity (Physical count): 3    Calc. net: 10.0 lbs.
+2025/09/13 19:25:06 User: admin  Cart weighed> Gross: 15 lbs.    Actual net: 5 lbs.    % Diff: 0 %
+2025/09/13 19:25:23 User: admin  Item Deleted: Bathrobe
+2025/09/13 19:24:49 User: admin  Item selected> Baby blanket    ACPW: 0.35 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/09/13 19:25:01 User: admin  Quantity (Physical count): 2    Calc. net: 0.7 lbs.
+2025/09/13 19:25:06 User: admin  Cart weighed> Gross: 10 lbs. Tare: 0 lbs.    Actual net: 10 lbs.    % Diff: 1329 %
+2025/09/13 19:25:26 User: admin  Item Deleted: Baby blanket
+Customer selected> Langham    Default cost center: Rooms    Default linen stage: Circulating
+2025/09/13 19:25:30 User: admin  [Next Item] button programatically clicked
+2025/09/13 19:25:32 User: admin  Item selected> Baby blanket    ACPW: 0.35 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/09/13 19:25:36 User: admin  Quantity (Physical count): 2    Calc. net: 0.7 lbs.
+2025/09/13 19:25:38 User: admin  Cart weighed> Gross: 4 lbs.  Tare: 0 lbs.    Actual net: 4 lbs.    % Diff: 471 %
+2025/09/13 19:25:47 User: admin  [Next Item ] button clicked> 
+2025/09/13 19:25:51 User: admin  Item selected> Bathrobe (Child)    ACPW: 1.50 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/09/13 19:25:54 User: admin  Quantity (Physical count): 1    Calc. net: 1.5 lbs.
+2025/09/13 19:25:56 User: admin  Cart weighed> Gross: 6 lbs.  Prev. Gross: 4    Actual net: 2 lbs.    % Diff: 33 %
+2025/09/13 19:26:07 User: admin  [Next Item ] button clicked> 
+2025/09/13 19:26:10 User: admin  Item selected> Blanket    ACPW: 4.49 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/09/13 19:26:15 User: admin  Quantity (Physical count): 2    Calc. net: 9.0 lbs.
+2025/09/13 19:26:19 User: admin  Cart weighed> Gross: 8 lbs.  Prev. Gross: 6    Actual net: 2    % Diff: -78 %
+2025/09/13 19:26:29 User: admin  REASONABILITY TEST FAILED!!! -78% Diff. exceeds +/- 50% limit
+                                 Selected item: Blanket    Quantity: 2    ACPW: 4.49    Calc. Net Wt: 9.0
+                                 Curr. Gross Wt: 8    Prev. Gross Wt: 6  Yogesh Prev. Gross: : 6    Actual Net Wt: 2    % Diff: -78 %
+2025/09/13 19:26:29 User: admin  Item: Blanket programmatically deleted
+2025/09/13 19:26:37 User: admin  Item selected> Bathrobe(Belt)    ACPW: 0.17 lbs.    Bill by: Quantity    Linen stage: Reclaimed
+2025/09/13 19:26:40 User: admin  Quantity (Physical count): 1    Calc. net: 0.2 lbs.
+2025/09/13 19:26:44 User: admin  Cart weighed> Gross: 7 lbs.  Prev. Gross: 6    Actual net: 1 lbs.    % Diff: 500 %
+2025/09/13 19:26:56 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 7 lbs.    Cart Net: 7 lbs.    BCT Printed: 970241
+
+2025/09/13 19:27:13 User: admin  Langham  Cart ID#-1    BCT Printed: 970241   From <Plant> To Langham
+
+2025/09/13 19:27:13 User: admin  Cart Packer program continued~~~~~~Customer: Langham~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Reclaimed~~~~~~
+
+2025/09/13 20:03:46 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/09/13 20:03:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/09/13 20:10:27 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

@@ -1,0 +1,24 @@
+01/10/2024 08:11:01  User : admin  User Login
+01/10/2024 08:11:05  User : admin  Production\Cart Packer
+01/10/2024 08:41:25  User : admin  User Login
+01/10/2024 08:41:28  User : admin  Production\Cart Packer
+01/10/2024 09:18:41  User : admin  User Login
+01/10/2024 09:34:40  User : admin  User Login
+01/10/2024 11:31:56  User : admin  User Login
+01/10/2024 11:32:00  User : admin  Production\Cart Packer
+01/10/2024 12:00:21  User : admin  User Login
+01/10/2024 12:00:24  User : admin  Production\Cart Packer
+01/10/2024 12:31:21  User : admin  LogOut
+01/10/2024 21:21:37  User : admin  User Login
+01/10/2024 21:21:40  User : admin  Hanger Bar\Hanger Bar
+01/10/2024 22:57:17  User : admin  User Login
+01/10/2024 22:57:32  User : admin  Production\Cart Packer
+01/10/2024 22:57:48  User : admin  Production\Reports\Production by Linen Item Category
+01/10/2024 22:59:06  User : admin  User Login
+01/10/2024 22:59:14  User : admin  Production\Reports\Production by Linen Item Category
+01/10/2024 23:02:54  User : admin  Production\Reports\Clean Shipping
+01/10/2024 23:05:56  User : admin  Production\Reports\Production by Linen Item Category
+01/10/2024 23:08:38  User : admin  Production\Reports\Clean Shipping
+01/10/2024 23:10:34  User : admin  Production\Reports\Production by Linen Item Category
+01/10/2024 23:11:17  User : admin  Production\Reports\Clean Shipping
+01/10/2024 23:37:36  User : admin  LogOut

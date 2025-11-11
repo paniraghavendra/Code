@@ -1,0 +1,18 @@
+12/16/2024 6:44:57 PM  User : admin  User Login
+12/16/2024 6:45:00 PM  User : admin  Customers\Editor
+12/16/2024 7:05:46 PM  User : admin  User Login
+12/16/2024 7:05:50 PM  User : admin  Labor Projection Report\Reports\Labor Projection Report
+12/16/2024 7:22:08 PM  User : admin  User Login
+12/16/2024 7:22:16 PM  User : admin  Labor Projection Report\Reports\Labor Projection Report
+12/16/2024 7:32:18 PM  User : admin  User Login
+12/16/2024 7:32:23 PM  User : admin  Labor Projection Report\Reports\Labor Projection Report
+12/16/2024 8:21:48 PM  User : admin  User Login
+12/16/2024 8:21:51 PM  User : admin  Production\Delivery Manifests
+12/16/2024 8:23:04 PM  User : admin  User Login
+12/16/2024 8:23:10 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/16/2024 8:26:24 PM  User : admin  Production\Delivery Manifests
+12/16/2024 8:38:13 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/16/2024 8:40:02 PM  User : admin  System\Settings
+12/16/2024 8:40:27 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/16/2024 10:04:06 PM  User : admin  User Login
+12/16/2024 10:30:36 PM  User : admin  LogOut

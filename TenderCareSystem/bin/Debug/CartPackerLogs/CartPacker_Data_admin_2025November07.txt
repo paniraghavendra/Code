@@ -1,0 +1,26 @@
+
+2025/11/07 12:51:03 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/07 12:51:41 User: admin  Item selected> Guest Property    ACPW: 3 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/11/07 12:51:41 User: admin  Quantity (Physical count): 2    Calc. net: 6 lbs.
+2025/11/07 12:51:59 User: admin  Cart weighed> Gross: 3 lbs.  Tare: 0 lbs.    Actual net: 3 lbs.    % Diff: 0 %
+2025/11/07 12:51:59 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 3 lbs.    Cart Net: 3 lbs.    BCT Printed: 970288
+
+2025/11/07 12:52:10 User: admin  AC Chicago Hotel  Cart ID#-1    BCT Printed: 970288   From <Plant> To AC Chicago Hotel
+
+2025/11/07 12:52:10 User: admin  Cart Packer program continued~~~~~~Customer: AC Chicago Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2025/11/07 12:52:53 User: admin  Customer selected> AC Chicago Hotel
+2025/11/07 12:52:53 User: admin  Cost center selected> Rooms
+2025/11/07 12:52:43 User: admin  Cart identified> #3832  Tare: 121 lbs.  Record: CS-1142330
+2025/11/07 12:52:53 User: admin  [Next Item] button programatically clicked
+2025/11/07 12:52:57 User: admin  Item selected> Bath towel    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/11/07 12:53:01 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 121 lbs.    Actual net: 79 lbs.    Quantity (Estimated): 79
+2025/11/07 12:53:14 User: admin  [Next Item ] button clicked> 
+2025/11/07 12:53:17 User: admin  Item selected> Bath mat    ACPW: 0.95 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/11/07 12:53:26 User: admin  Cart weighed> Gross: 300 lbs.  Prev. Gross: 200    Actual net: 100 lbs.    Quantity (Estimated): 105
+2025/11/07 12:53:34 User: admin  [Next Cart] button clicked> Cart ID#3832    Cart Gross: 300 lbs.    Cart Net: 179 lbs.    CCT Printed: 970289
+
+2025/11/07 12:53:42 User: admin  AC Chicago Hotel  Cart ID kbd#3832    CCT Printed: 970289   From <Plant> To AC Chicago Hotel
+
+2025/11/07 12:53:42 User: admin  Cart Packer program continued~~~~~~Customer: AC Chicago Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/11/07 12:54:10 User: admin  Cart Packer program closed------------------------------------------------------

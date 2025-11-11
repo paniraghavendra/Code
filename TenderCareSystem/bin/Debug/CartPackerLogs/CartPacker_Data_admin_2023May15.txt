@@ -1,0 +1,37 @@
+
+2023/05/15 16:12:32 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/05/15 16:20:56 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/15 19:25:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2023/05/15 19:27:12 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/15 19:48:22 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/15 19:48:23 User: admin  Customer selected> Graduate Evanston    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/15 19:48:48 User: admin  Cart identified> #-1  Tare: 0 lbs.  Record: CS-870714
+2023/05/15 19:49:03 User: admin  [Next Item] button programatically clicked
+2023/05/15 19:49:07 User: admin  Item selected> Bath towel (Beige)    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2023/05/15 19:49:08 User: admin  Cart weighed> Gross: 20 lbs.  Tare: 0 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 20
+2023/05/15 19:49:16 User: admin  [Next Cart] button clicked> Cart ID#-1    Cart Gross: 20 lbs.    Cart Net: 20 lbs.    BCT Printed: 698672
+
+2023/05/15 19:49:26 User: admin  Graduate Evanston  Cart ID#-1    BCT Printed: 698672   From <Plant> To Graduate Evanston
+
+2023/05/15 19:49:26 User: admin  Cart Packer program continued~~~~~~Customer: Graduate Evanston~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/05/15 19:49:33 User: admin  Cart Packer program closed------------------------------------------------------
+
+2023/05/15 20:00:22 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2023/05/15 20:00:23 User: admin  Customer selected> Graduate Evanston    Default cost center: Rooms    Default linen stage: Circulating
+2023/05/15 20:00:26 User: admin  Cart identified> #-2  Tare: 0 lbs.  Record: CS-870715
+2023/05/15 20:00:29 User: admin  [Next Item] button programatically clicked
+2023/05/15 20:00:31 User: admin  Item selected> Bed pad (Double)    ACPW: 1.38 lbs.    Bill by: Quantity    Linen stage: Circulating
+2023/05/15 20:00:34 User: admin  Quantity (Physical count): 5    Calc. net: 6.9 lbs.
+2023/05/15 20:00:35 User: admin  Cart weighed> Gross: 7 lbs.  Tare: 0 lbs.    Actual net: 7 lbs.    % Diff: 2 %
+2023/05/15 20:00:40 User: admin  [Next Cart] button clicked> Cart ID#-2    Cart Gross: 7 lbs.    Cart Net: 7 lbs.    BCT Printed: 698673
+
+2023/05/15 20:00:49 User: admin  Graduate Evanston  Cart ID#-2    BCT Printed: 698673   From <Plant> To Graduate Evanston
+
+2023/05/15 20:00:49 User: admin  Cart Packer program continued~~~~~~Customer: Graduate Evanston~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2023/05/15 20:00:58 User: admin  Cart Packer program closed------------------------------------------------------

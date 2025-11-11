@@ -1,0 +1,24 @@
+2019/06/29 16:45:21 User: admin  Customer selected> Thompson Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2019/06/29 16:45:54 User: admin  Cart identified> #3780  Tare: 118 lbs.  Record: CS-586831
+2019/06/29 16:45:57 User: admin  [Next Item] button programatically clicked
+2019/06/29 16:46:03 User: admin  Item selected> Duvet cover (King)    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/29 16:46:08 User: admin  Quantity (Physical count): 111    Calc. net: 333.0 lbs.
+2019/06/29 16:46:12 User: admin  Cart weighed> Gross: 190 lbs. Tare: 118 lbs.    Actual net: 72    % Diff: -78 %
+2019/06/29 16:46:17 User: admin  REASONABILITY TEST FAILED!!! -78% Diff. exceeds +/- 50% limit
+                                 Selected item: Duvet cover (King)    Quantity: 111    ACPW: 3.00    Calc. Net Wt: 333.0
+                                 Curr. Gross Wt: 190  Tare: 118 lbs.    Actual Net Wt: 72    % Diff: -78 %
+2019/06/29 16:46:22 User: admin  Item: Duvet cover (King) programmatically deleted
+2019/06/29 16:46:25 User: admin  [Next Item] button programatically clicked
+2019/06/29 16:46:32 User: admin  Item selected> Duvet cover (King)    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/29 16:46:36 User: admin  Quantity (Physical count): 111    Calc. net: 333.0 lbs.
+2019/06/29 16:46:40 User: admin  Cart weighed> Gross: 425 lbs. Tare: 118 lbs.    Actual net: 307 lbs.    % Diff: -8 %
+2019/06/29 16:46:48 User: admin  Item Deleted: Duvet cover (King)
+2019/06/29 16:47:21 User: admin  [Next Item] button programatically clicked
+2019/06/29 16:47:25 User: admin  Item selected> Duvet cover (King)    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/29 16:47:29 User: admin  Quantity (Physical count): 111    Calc. net: 333.0 lbs.
+2019/06/29 16:47:31 User: admin  Cart weighed> Gross: 425 lbs.  Tare: 118 lbs.    Actual net: 307 lbs.    % Diff: -8 %
+2019/06/29 16:47:42 User: admin  [Next Item ] button clicked> 
+2019/06/29 16:47:25 User: admin  Item selected> Duvet cover (King)    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2019/06/29 16:47:58 User: admin  Quantity (Physical count): 111    Calc. net: 333.0 lbs.
+2019/06/29 16:47:31 User: admin  Cart weighed> Gross: 425 lbs. Tare: 118 lbs.    Actual net: 307 lbs.    % Diff: -8 %
+2019/06/29 16:48:04 User: admin  Item Deleted: Duvet cover (King)

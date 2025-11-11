@@ -1,0 +1,33 @@
+06/19/2023 09:35:30  User : admin  User Login
+06/19/2023 09:35:37  User : admin  Production\Reports\Production Statistics
+06/19/2023 09:57:01  User : admin  LogOut
+06/19/2023 10:10:36  User : admin  User Login
+06/19/2023 10:10:42  User : admin  Production\Reports\Production Statistics
+06/19/2023 11:51:24  User : admin  User Login
+06/19/2023 11:52:55  User : admin  Production\Reports\Production Statistics
+06/19/2023 12:14:24  User : admin  LogOut
+06/19/2023 14:18:26  User : admin  User Login
+06/19/2023 14:18:32  User : admin  Production\Reports\Production Statistics
+06/19/2023 14:39:56  User : admin  LogOut
+06/19/2023 14:40:22  User : admin  User Login
+06/19/2023 14:40:28  User : admin  Production\Reports\Production Statistics
+06/19/2023 15:01:52  User : admin  LogOut
+06/19/2023 19:30:46  User : admin  User Login
+06/19/2023 19:30:54  User : admin  Production\Reports\Production Statistics
+06/19/2023 19:52:16  User : admin  LogOut
+06/19/2023 20:50:23  User : admin  User Login
+06/19/2023 20:50:30  User : admin  Production\Reports\Production Statistics
+06/19/2023 21:11:53  User : admin  LogOut
+06/19/2023 22:36:51  User : admin  User Login
+06/19/2023 22:36:59  User : admin  Production\Reports\Production Statistics
+06/19/2023 22:58:21  User : admin  LogOut
+06/19/2023 23:09:07  User : admin  User Login
+06/19/2023 23:09:13  User : admin  Production\Reports\Production Statistics
+06/19/2023 23:37:42  User : admin  User Login
+06/19/2023 23:37:46  User : admin  Production\Clean Shipping
+06/19/2023 23:41:37  User : admin  User Login
+06/19/2023 23:41:45  User : admin  Production\Reports\Production Statistics
+06/19/2023 23:41:51  User : admin  Production\Clean Shipping
+06/19/2023 23:42:07  User : admin  Production\Clean Shipping
+06/19/2023 23:47:54  User : admin  User Login
+06/19/2023 23:47:58  User : admin  Production\Clean Shipping

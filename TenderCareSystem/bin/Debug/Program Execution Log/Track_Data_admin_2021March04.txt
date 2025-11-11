@@ -1,0 +1,11 @@
+3/4/2021 10:32:19 AM  User : admin  User Login
+3/4/2021 10:34:02 AM  User : admin  Production\&Inspection
+3/4/2021 10:34:12 AM  User : admin  Production\Soil Receiving\Carts
+3/4/2021 10:35:19 AM  User : admin  User Login
+3/4/2021 10:36:58 AM  User : admin  Production\Soil Receiving\Carts
+3/4/2021 10:38:41 AM  User : admin  User Login
+3/4/2021 10:38:46 AM  User : admin  Production\Soil Receiving\Carts
+3/4/2021 10:42:14 AM  User : admin  User Login
+3/4/2021 10:45:50 AM  User : admin  Production\Cart Packer
+3/4/2021 11:38:03 AM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+3/4/2021 1:41:33 PM  User : admin  Carts\Reports\Cart Tracking

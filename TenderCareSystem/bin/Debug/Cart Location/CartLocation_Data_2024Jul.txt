@@ -1,0 +1,11 @@
+2024/07/26 09:46:58 User: admin  Test Customer 1  Cart ID#9992    CCT Printed: 845799  From <Plant> To Pending Manifest for Test Customer 1
+2024/07/26 10:01:25 User: admin  Test Customer 1  Cart ID#9996    CCT Printed: 845800  From <Plant> To Pending Manifest for Test Customer 1
+2024/07/26 19:36:36 User: admin  Cart ID#9992 From <Plant> To Test Customer 1 DM-281133
+2024/07/26 19:36:36 User: admin  Cart ID#9996 From <Plant> To Test Customer 1 DM-281133
+2024/07/29 17:54:53 User: admin  Test Customer 1  Cart ID#9997    CCT Printed: 845801  From <Plant> To Pending Manifest for Test Customer 1
+2024/07/31 10:07:15 User: admin  Cart ID#9998 From Test Customer 1 To <Plant> SR-221175
+2024/07/31 10:11:20 User: admin  Cart ID#9996 From Test Customer 1 To <Plant> SR-221176
+2024/07/31 10:21:12 User: admin  Cart ID#9992 From Test Customer 1 To <Plant> SR-221177
+2024/07/31 10:29:45 User: admin  Cart ID#9993 From Test Customer 1 To <Plant> SR-221178
+2024/07/31 10:32:51 User: admin  Cart ID#9995 From Test Customer 1 To <Plant> SR-221179
+2024/07/31 10:37:50 User: admin  Cart ID#9980 From Test Customer 1 To <Plant> SR-221180

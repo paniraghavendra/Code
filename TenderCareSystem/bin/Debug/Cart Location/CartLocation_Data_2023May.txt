@@ -1,0 +1,23 @@
+2023/05/02 04:53:45 User: admin  Langham  Cart ID#2012    CCT Printed: 676337  From <Plant> To Pending Manifest for Langham
+2023/05/02 08:22:52 User: admin  Langham  Cart ID#2013    CCT Printed: 676338  From <Plant> To Pending Manifest for Langham
+2023/05/02 08:26:11 User: admin  Langham  Cart ID#2014    CCT Printed: 676339  From <Plant> To Pending Manifest for Langham
+2023/05/02 08:31:57 User: admin  Langham  Cart ID#2015    CCT Printed: 676340  From <Plant> To Pending Manifest for Langham
+2023/05/08 09:50:42 User: admin  Park Hyatt  Cart ID#2367    CCT Printed: 676344  From <Plant> To Pending Manifest for Park Hyatt
+2023/05/08 09:53:18 User: admin  Park Hyatt  Cart ID#2344    CCT Printed: 676345  From <Plant> To Pending Manifest for Park Hyatt
+2023/05/11 18:12:52 User: admin  Langham  Cart ID#2376    CCT Printed:   From <Plant> To Pending Manifest for Langham
+2023/05/12 15:30:17 User: admin  Test Customer 1  Cart ID#2367    CCT Printed: 676351  From <Plant> To Pending Manifest for Test Customer 1
+2023/05/12 15:37:47 User: admin  Test Customer 1  Cart ID#2309    CCT Printed: 676355  From <Plant> To Pending Manifest for Test Customer 1
+2023/05/12 22:13:48 User: admin  Hyatt MM  Cart ID#2356    CCT Printed: 676358  From <Plant> To Pending Manifest for Hyatt MM
+2023/05/12 22:15:56 User: admin  Hyatt MM  Cart ID#2357    CCT Printed: 676359  From <Plant> To Pending Manifest for Hyatt MM
+2023/05/15 19:49:26 User: admin  Graduate Evanston  Cart ID#-1    BCT Printed: 698672  From <Plant> To Pending Manifest for Graduate Evanston
+2023/05/15 20:00:49 User: admin  Graduate Evanston  Cart ID#-2    BCT Printed: 698673  From <Plant> To Pending Manifest for Graduate Evanston
+2023/05/16 19:53:42 User: admin  Test Customer 1  Cart ID#2342    CCT Printed: 698674  From <Plant> To Pending Manifest for Test Customer 1
+2023/05/16 20:03:34 User: admin  Cart ID#2343 From Test Customer 1 To <Plant> SR-163377
+2023/05/16 20:07:29 User: admin  Cart ID#2376 From Test Customer 1 To <Plant> SR-163378
+2023/05/22 12:04:55 User: admin  Test Customer 1  Cart ID#2340    CCT Printed: 698675  From <Plant> To Pending Manifest for Test Customer 1
+2023/05/23 11:05:12 User: admin  Cart ID#2367 From Test Customer 1 To <Plant> SR-163378
+2023/05/23 11:49:11 User: admin  Marriott MM  Cart ID#2145    CCT Printed: 698676  From <Plant> To Pending Manifest for Marriott MM
+2023/05/28 10:23:56 User: admin  Cart ID#2342 From <Plant> To Test Customer 1 DM-256662
+2023/05/28 10:23:56 User: admin  Cart ID#2340 From <Plant> To Test Customer 1 DM-256662
+2023/05/29 17:45:49 User: admin  Cart ID#2145 From <Plant> To Marriott MM DM-256663
+2023/10/23 16:06:51 User: admin  Test Customer 1  Cart ID#9997    CCT Printed: 747374  From <Plant> To Pending Manifest for Test Customer 1

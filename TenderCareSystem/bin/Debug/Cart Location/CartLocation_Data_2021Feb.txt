@@ -1,0 +1,5 @@
+2021/02/24 13:22:06 User: admin  JW Marriott  Cart ID#9999    CCT Printed:   From <Plant> To Pending Manifest for JW Marriott
+2021/02/24 13:24:41 User: admin  JW Marriott  Cart ID#9999    CCT Printed: 497214  From <Plant> To Pending Manifest for JW Marriott
+2021/02/26 17:20:40 User: admin  Ace Hotel  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Ace Hotel
+2021/02/26 17:22:51 User: admin  Ace Hotel  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Ace Hotel
+2021/02/26 17:24:12 User: admin  Ace Hotel  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Ace Hotel

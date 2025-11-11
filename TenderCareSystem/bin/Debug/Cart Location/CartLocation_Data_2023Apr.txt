@@ -1,0 +1,29 @@
+2023/04/03 12:00:54 User: admin  Test Customer 1  Cart ID#-1    BCT Printed: 676310  From <Plant> To Pending Manifest for Test Customer 1
+2023/04/03 14:41:41 User: admin  Test Customer 1  Cart ID#2354    CCT Printed: 676311  From <Plant> To Pending Manifest for Test Customer 1
+2023/04/03 14:45:37 User: admin  Test Customer 1  Cart ID#-2    BCT Printed: 676312  From <Plant> To Pending Manifest for Test Customer 1
+2023/04/10 12:13:17 User: admin  Test Customer 1  Cart ID#-3    BCT Printed: 676313  From <Plant> To Pending Manifest for Test Customer 1
+2023/04/10 12:47:42 User: admin  Test Customer 1  Cart ID#-4    BCT Printed: 676314  From <Plant> To Pending Manifest for Test Customer 1
+2023/04/10 17:26:23 User: admin  Hyatt Regency Chicago West Tower  Cart ID#-1    BCT Printed: 676315  From <Plant> To Pending Manifest for Hyatt Regency Chicago West Tower
+2023/04/10 17:35:58 User: admin  Hyatt Regency Chicago West Tower  Cart ID#-2    BCT Printed: 676316  From <Plant> To Pending Manifest for Hyatt Regency Chicago West Tower
+2023/04/10 17:54:26 User: admin  Hyatt Regency Chicago West Tower  Cart ID#-3    BCT Printed: 676317  From <Plant> To Pending Manifest for Hyatt Regency Chicago West Tower
+2023/04/10 17:58:14 User: admin  Cart ID#-1 From <Plant> To Hyatt Regency Chicago West Tower DM-252968
+2023/04/10 17:58:14 User: admin  Cart ID#-2 From <Plant> To Hyatt Regency Chicago West Tower DM-252968
+2023/04/10 17:58:14 User: admin  Cart ID#-3 From <Plant> To Hyatt Regency Chicago West Tower DM-252968
+2023/04/14 18:07:02 User: admin  JW Marriott  Cart ID#-2    BCT Printed: 676318  From <Plant> To Pending Manifest for JW Marriott
+2023/04/14 18:07:19 User: admin  Cart ID#-2 From <Plant> To JW Marriott DM-252969
+2023/04/14 18:07:19 User: admin  Cart ID#-1 From <Plant> To JW Marriott DM-252969
+2023/04/14 18:11:48 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 676319  From <Plant> To Pending Manifest for JW Marriott
+2023/04/14 18:13:27 User: admin  JW Marriott  Cart ID#2345    CCT Printed: 676320  From <Plant> To Pending Manifest for JW Marriott
+2023/04/22 23:15:21 User: admin  Test Customer 1  Cart ID#2345    CCT Printed: 676321  From <Plant> To Pending Manifest for Test Customer 1
+2023/04/25 22:55:06 User: admin  Hyatt Regency Chicago West Tower  Cart ID#2346    CCT Printed: 676329  From <Plant> To Pending Manifest for Hyatt Regency Chicago West Tower
+2023/04/25 23:01:24 User: admin  Hyatt MM  Cart ID#2346    CCT Printed: 676330  From <Plant> To Pending Manifest for Hyatt MM
+2023/04/26 07:09:54 User: admin  Heart-O-Chicago  Cart ID#2346    CCT Printed: 676331  From <Plant> To Pending Manifest for Heart-O-Chicago
+2023/04/26 15:39:32 User: admin  Cart ID#2345 From Test Customer 1 To <Plant> SR-160833
+2023/04/27 13:07:28 User: admin  Cart ID#2323 From JW Marriott To <Plant> SR-160834
+2023/04/27 20:51:01 User: admin  Cart ID#9996 From JW Marriott To <Plant> SR-160834
+2023/04/27 21:02:05 User: admin  Cart ID#2356 From JW Marriott To <Plant> SR-160834
+2023/04/27 22:14:07 User: admin  Cart ID#2367 From Hyatt MM To <Plant> SR-160834
+2023/04/27 22:18:52 User: admin  Cart ID#9997 From Pendry Chicago To <Plant> SR-160835
+2023/04/28 13:54:48 User: admin  Hyatt MM  Cart ID#2387    CCT Printed: 676334  From <Plant> To Pending Manifest for Hyatt MM
+2023/04/28 20:37:58 User: admin  Hyatt Regency O'Hare  Cart ID#1358    CCT Printed: 676335  From <Plant> To Pending Manifest for Hyatt Regency O'Hare
+2023/04/28 23:07:01 User: admin  Hyatt Regency O'Hare  Cart ID#1358    CCT Printed: 676336  From <Plant> To Pending Manifest for Hyatt Regency O'Hare

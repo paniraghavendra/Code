@@ -1,0 +1,12 @@
+
+2025/07/09 14:41:02 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/09 14:42:14 User: admin  Customer selected> JW Marriott
+2025/07/09 14:42:14 User: admin  Cost center selected> Rooms
+2025/07/09 14:42:14 User: admin  Cart identified> #3834    Tare: 119 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237663
+     Pick-up date: 07/09/2025
+     Weightmaster: Javier Hernandez
+     Driver: Daniel Corona
+     Truck: 40
+2025/07/09 14:42:14 User: admin  [Next Item ] button clicked>

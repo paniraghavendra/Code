@@ -1,0 +1,52 @@
+
+2022/07/09 07:02:19 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/07/09 07:02:22 User: admin  Customer selected> Hyatt Regency McCormick Place    Default cost center: Rooms    Default linen stage: Circulating
+2022/07/09 07:02:42 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-775834
+2022/07/09 07:02:44 User: admin  [Next Item] button programatically clicked
+2022/07/09 07:02:51 User: admin  Item selected> Bath towel    ACPW: 1.28 lbs.    Bill by: Weight    Linen stage: Circulating
+2022/07/09 07:02:58 User: admin  Cart weighed> Gross: 100 lbs.  Tare: 100 lbs.    Actual net: 0    Quantity (Estimated): 
+2022/07/09 07:03:08 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 100 lbs.    Cart Net: 0 lbs.    CCT Printed: 603791
+
+2022/07/09 07:03:23 User: admin  Hyatt Regency McCormick Place  Cart ID kbd#9998    CCT Printed: 603791   From <Plant> To Hyatt Regency McCormick Place
+
+2022/07/09 07:03:23 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency McCormick Place~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2022/07/09 07:42:56 User: admin  Customer selected> Hyatt Regency McCormick Place
+2022/07/09 07:42:56 User: admin  Cost center selected> Rooms
+2022/07/09 07:42:55 User: admin  Cart identified> #9996  Tare: 100 lbs.  Record: CS-775834
+2022/07/09 07:42:56 User: admin  [Next Item] button programatically clicked
+2022/07/09 07:42:58 User: admin  Item selected> Bath towel    ACPW: 1.28 lbs.    Bill by: Weight    Linen stage: Circulating
+2022/07/09 07:43:01 User: admin  Cart weighed> Gross: 100 lbs.  Tare: 100 lbs.    Actual net: -100    Quantity (Estimated): 
+2022/07/09 07:43:07 User: admin  [Next Item ] button clicked> 
+2022/07/09 07:43:20 User: admin  [Next Cart] button clicked> Cart ID#9996    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 603791
+
+2022/07/09 07:43:21 User: admin  Hyatt Regency McCormick Place  Cart ID kbd#9996    CCT Printed: 603791   From <Plant> To Hyatt Regency McCormick Place
+
+2022/07/09 07:43:21 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt Regency McCormick Place~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+2022/07/09 07:43:48 User: admin   Cart #9998 cancelled
+
+2022/07/09 07:47:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/07/09 07:47:21 User: admin  Customer selected> Heart-O-Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2022/07/09 07:47:36 User: admin  Cart identified> #9995  Tare: 100 lbs.  Record: CS-775835
+2022/07/09 07:47:37 User: admin  [Next Item] button programatically clicked
+2022/07/09 07:47:40 User: admin  Item selected> Bedspread    ACPW: 4.86 lbs.    Bill by: Weight    Linen stage: Circulating
+2022/07/09 07:47:42 User: admin  Cart weighed> Gross: 100 lbs.  Tare: 100 lbs.    Actual net: -100    Quantity (Estimated): 
+2022/07/09 07:50:21 User: admin  [Next Cart] button clicked> Cart ID#9995    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 603792
+
+2022/07/09 07:51:45 User: admin  Heart-O-Chicago  Cart ID kbd#9995    CCT Printed: 603792   From <Plant> To Heart-O-Chicago
+
+2022/07/09 07:51:46 User: admin  Cart Packer program continued~~~~~~Customer: Heart-O-Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2022/07/09 19:33:55 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2022/07/09 19:33:56 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2022/07/09 19:34:08 User: admin  Cart identified> #9998  Tare: 100 lbs.  Record: CS-775836
+2022/07/09 19:34:09 User: admin  [Next Item] button programatically clicked
+2022/07/09 19:34:11 User: admin  Item selected> Bed pad    ACPW: 2.71 lbs.    Bill by: Quantity    Linen stage: Circulating
+2022/07/09 19:34:16 User: admin  Quantity (Physical count): 100    Calc. net: 271.4 lbs.
+2022/07/09 19:34:32 User: admin  Cart weighed> Gross: 100 lbs.  Tare: 100 lbs.    Actual net: -100    % Diff: 0 %
+2022/07/09 19:34:38 User: admin  [Next Cart] button clicked> Cart ID#9998    Cart Gross: 0 lbs.    Cart Net: 0 lbs.    CCT Printed: 
+
+2022/07/09 19:34:46 User: admin  Hyatt MM  Cart ID kbd#9998    CCT Printed:    From <Plant> To Hyatt MM
+
+2022/07/09 19:34:46 User: admin  Cart Packer program continued~~~~~~Customer: Hyatt MM~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2022/07/09 19:34:50 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,11 @@
+12/29/2023 09:10:36  User : admin  User Login
+12/29/2023 09:10:42  User : admin  Production\Soil Receiving\Carts
+12/29/2023 10:01:31  User : admin  User Login
+12/29/2023 10:01:38  User : admin  Production\Soil Receiving\Carts
+12/29/2023 15:58:47  User : admin  User Login
+12/29/2023 15:58:53  User : admin  Hanger Bar\Hanger Bar
+12/29/2023 15:59:45  User : admin  Production\Cart Packer
+12/29/2023 16:08:15  User : admin  Hanger Bar\Hanger Bar
+12/29/2023 16:09:43  User : admin  Production\Cart Packer
+12/29/2023 16:14:19  User : admin  User Login
+12/29/2023 16:14:23  User : admin  Production\Cart Packer

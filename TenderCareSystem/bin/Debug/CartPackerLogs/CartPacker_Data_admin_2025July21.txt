@@ -1,0 +1,14 @@
+
+2025/07/21 19:33:12 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/07/21 19:33:22 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2025/07/21 19:33:42 User: admin  Cart identified> #2377  Tare: 143 lbs.  Record: CS-1142276
+2025/07/21 19:33:43 User: admin  [Next Item] button programatically clicked
+2025/07/21 19:33:57 User: admin  Item selected> Baby blanket    ACPW: 0.50 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/07/21 19:34:08 User: admin  Quantity (Physical count): 10    Calc. net: 5.0 lbs.
+2025/07/21 20:27:14 User: admin  Cart weighed> Gross: 144 lbs. Tare: 143 lbs.    Actual net: 1    % Diff: -80 %
+2025/07/21 20:28:10 User: admin  REASONABILITY TEST FAILED!!! -80% Diff. exceeds +/- 50% limit
+                                 Selected item: Baby blanket    Quantity: 10    ACPW: 0.50    Calc. Net Wt: 5.0
+                                 Curr. Gross Wt: 144  Tare: 143 lbs.    Actual Net Wt: 1    % Diff: -80 %
+2025/07/21 20:28:10 User: admin  Item: Baby blanket programmatically deleted
+
+2025/07/21 20:28:12 User: admin  Cart Packer program closed------------------------------------------------------

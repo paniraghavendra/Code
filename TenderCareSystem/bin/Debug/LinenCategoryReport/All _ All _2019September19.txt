@@ -1,0 +1,35 @@
+              Select Key Item Production by Linen Item Category
+
+
+  Date : 9/9/2018 12:00:00 AM      Generated : 9/19/2019 9:48:47 PM
+
+  Customer : <All>      Cost Center : <All>
+
+  Linen Item Category       Quantity 
+----------------      --------------
+
+  Duvet Covers                  300,445
+  Fitted Sheets                  238,904
+  Bathrobes                  113,148
+  Bed Covers                  113,236
+
+  Total --->              765,733              Select Key Item Production by Linen Item Category
+
+
+  Date : 01/Mar/2018      Generated : 9/19/2019 9:58:54 PM
+
+  Customer : <All>      Cost Center : <All>
+
+  Linen Item Category       Quantity 
+  --------------------        ---------------
+
+  Discards       27
+  King Sheets       996,030
+  Duvet Covers       584,232
+  Fitted Sheets       498,734
+  Flat Sheets       1,662,621
+  Bathrobes       236,200
+  Bed Covers       237,225
+                               --------------
+
+  Total --->                  4,215,069

@@ -1,0 +1,16 @@
+    Select Key Item Production by Linen Item Category
+
+
+  Date : 01/Mar/2018      Generated : 9/20/2019 2:15:04 PM
+
+  Customer : <All>        Cost Center : <All>
+
+  Linen Item Category           Quantity 
+  --------------------        ---------------
+
+  Bathrobes                            421
+  Duvet Covers                       1,120
+  Fitted Sheets                      1,385
+                               --------------
+
+  Total --->                         2,926

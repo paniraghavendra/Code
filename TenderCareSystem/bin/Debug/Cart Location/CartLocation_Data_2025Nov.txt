@@ -1,0 +1,40 @@
+2025/11/02 19:28:22 User: admin  Renaissance Chicago  Cart ID#-1    BCT Printed: 970270  From <Plant> To Pending Manifest for Renaissance Chicago
+2025/11/02 20:02:01 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 970272  From <Plant> To Pending Manifest for JW Marriott
+2025/11/03 12:58:56 User: admin  Renaissance Chicago  Cart ID#-3    BCT Printed: 970273  From <Plant> To Pending Manifest for Renaissance Chicago
+2025/11/03 13:16:15 User: admin  Cart ID#-2 From <Plant> To Renaissance Chicago DM-300088
+2025/11/03 13:16:15 User: admin  Cart ID#-3 From <Plant> To Renaissance Chicago DM-300088
+2025/11/03 13:16:15 User: admin  Cart ID#-1 From <Plant> To Renaissance Chicago DM-300088
+2025/11/03 15:44:50 User: admin  21C Museum Hotel  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for 21C Museum Hotel
+2025/11/03 16:33:31 User: admin  Chicago Athletic Club  Cart ID#-1    BCT Printed:   From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/11/03 17:08:40 User: admin  Chicago Athletic Club  Cart ID#-1    BCT Printed: 970276  From <Plant> To Pending Manifest for Chicago Athletic Club
+2025/11/03 17:58:42 User: admin  Marriott MM  Cart ID#-1    BCT Printed: 970277  From <Plant> To Pending Manifest for Marriott MM
+2025/11/03 18:04:00 User: admin  Marriott MM  Cart ID#3834    CCT Printed: 970278  From <Plant> To Pending Manifest for Marriott MM
+2025/11/03 18:10:04 User: admin  Cart ID#-1 From <Plant> To Chicago Athletic Club DM-300089
+2025/11/03 18:10:04 User: admin  Cart ID#-1 From <Plant> To Chicago Athletic Club DM-300089
+2025/11/03 18:10:04 User: admin  Cart ID#3834 From <Plant> To Chicago Athletic Club DM-300089
+2025/11/03 18:14:36 User: admin  Marriott MM  Cart ID#-2    BCT Printed: 970279  From <Plant> To Pending Manifest for Marriott MM
+2025/11/03 18:19:06 User: admin  Cart ID#-3 From <Plant> To Langham DM-300090
+2025/11/03 18:19:06 User: admin  Cart ID#-2 From <Plant> To Langham DM-300090
+2025/11/03 18:19:06 User: admin  Cart ID#-1 From <Plant> To Langham DM-300090
+2025/11/03 18:23:10 User: admin  Marriott MM  Cart ID#3835    CCT Printed: 970280  From <Plant> To Pending Manifest for Marriott MM
+2025/11/03 18:24:36 User: admin  Cart ID#3835 From <Plant> To Marriott MM DM-300091
+2025/11/03 18:24:36 User: admin  Cart ID#-2 From <Plant> To Marriott MM DM-300091
+2025/11/03 18:24:36 User: admin  Cart ID#-1 From <Plant> To Marriott MM DM-300091
+2025/11/05 16:29:00 User: admin  JW Marriott  Cart ID#-2    BCT Printed: 970281  From <Plant> To Pending Manifest for JW Marriott
+2025/11/05 16:31:11 User: admin  Cart ID#-2 From <Plant> To JW Marriott DM-300092
+2025/11/05 16:31:11 User: admin  Cart ID#-1 From <Plant> To JW Marriott DM-300092
+2025/11/05 16:42:27 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 970282  From <Plant> To Pending Manifest for JW Marriott
+2025/11/05 16:46:51 User: admin  Cart ID#-1 From <Plant> To JW Marriott DM-300094
+2025/11/05 17:34:48 User: admin  JW Marriott  Cart ID#-1    BCT Printed: 970283  From <Plant> To Pending Manifest for JW Marriott
+2025/11/05 17:36:30 User: admin  JW Marriott  Cart ID#-2    BCT Printed: 970284  From <Plant> To Pending Manifest for JW Marriott
+2025/11/05 17:38:10 User: admin  JW Marriott  Cart ID#3835    CCT Printed: 970285  From <Plant> To Pending Manifest for JW Marriott
+2025/11/05 17:39:10 User: admin  JW Marriott  Cart ID#-3    BCT Printed: 970286  From <Plant> To Pending Manifest for JW Marriott
+2025/11/05 17:40:28 User: admin  JW Marriott  Cart ID#3835    CCT Printed: 970287  From <Plant> To Pending Manifest for JW Marriott
+2025/11/05 17:41:18 User: admin  Cart ID#-2 From <Plant> To JW Marriott DM-300095
+2025/11/05 17:41:18 User: admin  Cart ID#-3 From <Plant> To JW Marriott DM-300095
+2025/11/05 17:41:18 User: admin  Cart ID#-1 From <Plant> To JW Marriott DM-300095
+2025/11/05 17:41:18 User: admin  Cart ID#3835 From <Plant> To JW Marriott DM-300095
+2025/11/05 17:41:18 User: admin  Cart ID#3835 From <Plant> To JW Marriott DM-300095
+2025/11/06 01:51:42 User: admin  Cart ID#3831 From 21C Museum Hotel To <Plant> SR-335841
+2025/11/06 18:30:38 User: admin  Cart ID#3830 From Hyatt Regency O'Hare To <Plant> SR-335842
+2025/11/06 18:33:02 User: admin  Cart ID#3831 From <Plant> To Hyatt Regency Chicago East Tower DM-300098

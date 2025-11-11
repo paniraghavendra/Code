@@ -1,0 +1,71 @@
+
+2020/11/28 13:42:57 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/11/28 13:43:52 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/11/28 13:44:31 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/11/28 13:45:03 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/11/28 13:45:04 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/11/28 13:45:13 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669242
+2020/11/28 13:45:19 User: admin  [Next Item] button programatically clicked
+2020/11/28 13:45:22 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/11/28 13:45:24 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 100 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 25
+2020/11/28 13:45:44 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 120 lbs.    Cart Net: 20 lbs.    CCT Printed: 497199
+
+2020/11/28 13:46:18 User: admin  Conrad Chicago  Cart ID#  CCT Printed: 497199   From <Plant> To Conrad Chicago
+2020/11/28 13:46:23 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/11/28 13:49:35 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/11/28 13:49:41 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/11/28 13:50:17 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/11/28 13:50:18 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2020/11/28 13:50:27 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669243
+2020/11/28 13:50:29 User: admin  [Next Item] button programatically clicked
+2020/11/28 13:50:30 User: admin  Item selected> Bath towel    ACPW: 1.65 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/11/28 13:50:33 User: admin  Cart weighed> Gross: 120 lbs.  Tare: 100 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 12
+2020/11/28 13:50:44 User: admin  [Next Item ] button clicked> 
+2020/11/28 13:50:46 User: admin  Item selected> Bathrobe    ACPW: 2.67 lbs.    Bill by: Quantity    Linen stage: Circulating
+2020/11/28 13:50:50 User: admin  Quantity (Physical count): 10    Calc. net: 26.7 lbs.
+2020/11/28 13:50:33 User: admin  Cart weighed> Gross: 120 lbs.    Actual net: 0 lbs.    % Diff: 0 %
+2020/11/28 13:51:04 User: admin  Item Deleted: Bathrobe
+2020/11/28 13:51:11 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/11/28 13:51:16 User: admin  Cart weighed> Gross: 135 lbs.  Prev. Gross: 120    Actual net: 15 lbs.    Quantity (Estimated): 9
+2020/11/28 13:51:27 User: admin  [Next Cart] button clicked> Cart ID#9999    Cart Gross: 135 lbs.    Cart Net: 35 lbs.    CCT Printed: 497200
+
+2020/11/28 13:52:12 User: admin  Four Seasons  Cart ID#9999  CCT Printed: 497200   From <Plant> To Four Seasons
+2020/11/28 13:52:56 User: admin  Cart Packer program continued~~~~~~Customer: Four Seasons~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/11/28 13:55:47 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/11/28 13:58:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/11/28 13:58:41 User: admin  Customer selected> Heart-O-Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/11/28 13:58:47 User: admin  Cart identified> #2001  Tare: 155 lbs.  Record: CS-669244
+2020/11/28 13:58:48 User: admin  [Next Item] button programatically clicked
+2020/11/28 13:58:51 User: admin  Item selected> Bath towel    ACPW: 0.75 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/11/28 13:58:53 User: admin  Cart weighed> Gross: 160 lbs.  Tare: 155 lbs.    Actual net: 5 lbs.    Quantity (Estimated): 7
+2020/11/28 13:59:04 User: admin  [Next Item ] button clicked> 
+2020/11/28 13:59:07 User: admin  Item selected> Bed pad    ACPW: 3.50 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/11/28 13:59:09 User: admin  Cart weighed> Gross: 250 lbs.  Prev. Gross: 160    Actual net: 90 lbs.    Quantity (Estimated): 26
+2020/11/28 13:59:19 User: admin  [Next Cart] button clicked> Cart ID#2001    Cart Gross: 250 lbs.    Cart Net: 95 lbs.    CCT Printed: 497201
+
+2020/11/28 13:59:33 User: admin  Heart-O-Chicago  Cart ID#2001  CCT Printed: 497201   From <Plant> To Heart-O-Chicago
+2020/11/28 13:59:33 User: admin  Cart Packer program continued~~~~~~Customer: Heart-O-Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/11/28 14:10:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/11/28 14:10:40 User: admin  Customer selected> Conrad Chicago    Default cost center: Rooms    Default linen stage: Circulating
+2020/11/28 14:10:51 User: admin  Cart identified> #2002  Tare: 154 lbs.  Record: CS-669245
+2020/11/28 14:10:52 User: admin  [Next Item] button programatically clicked
+2020/11/28 14:10:55 User: admin  Item selected> Bath mat    ACPW: 0.80 lbs.    Bill by: Weight    Linen stage: Circulating
+2020/11/28 14:10:57 User: admin  Cart weighed> Gross: 256 lbs.  Tare: 154 lbs.    Actual net: 102 lbs.    Quantity (Estimated): 128
+2020/11/28 14:11:05 User: admin  [Next Cart] button clicked> Cart ID#2002    Cart Gross: 256 lbs.    Cart Net: 102 lbs.    CCT Printed: 497202
+
+2020/11/28 14:11:20 User: admin  Conrad Chicago  Cart ID#2002    CCT Printed: 497202   From <Plant> To Conrad Chicago
+
+2020/11/28 14:11:20 User: admin  Cart Packer program continued~~~~~~Customer: Conrad Chicago~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2020/11/28 14:14:27 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/11/28 18:58:31 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

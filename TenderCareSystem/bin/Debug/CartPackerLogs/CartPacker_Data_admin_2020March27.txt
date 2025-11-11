@@ -1,0 +1,29 @@
+
+2020/03/27 12:28:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/27 12:28:48 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/27 12:28:58 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-586883
+2020/03/27 12:28:58 User: admin  [Next Item] button programatically clicked
+
+2020/03/27 12:35:59 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/27 12:36:01 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/27 12:36:08 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-586883
+2020/03/27 12:36:09 User: admin  [Next Item] button programatically clicked
+
+2020/03/27 12:36:18 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/27 12:39:09 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/27 12:39:10 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/27 12:39:24 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-586883
+2020/03/27 12:39:25 User: admin  [Next Item] button programatically clicked
+
+2020/03/27 12:40:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/27 12:40:56 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/27 12:41:05 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-586883
+2020/03/27 12:41:05 User: admin  [Next Item] button programatically clicked
+
+2020/03/27 12:42:22 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/27 12:42:24 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/27 12:42:33 User: admin  Cart identified> #9997  Tare: 100 lbs.  Record: CS-586883
+2020/03/27 12:42:34 User: admin  [Next Item] button programatically clicked
+
+2020/03/27 12:42:43 User: admin  Cart Packer program closed------------------------------------------------------

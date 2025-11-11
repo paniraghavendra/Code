@@ -1,0 +1,28 @@
+06/16/2023 00:27:33  User : admin  User Login
+06/16/2023 00:27:38  User : admin  Email by Contacts\Email by Contacts
+06/16/2023 00:27:45  User : admin  Customers\Editor
+06/16/2023 00:31:34  User : admin  Email by Contacts\Email by Contacts
+06/16/2023 00:36:41  User : admin  Customers\Editor
+06/16/2023 09:49:00  User : admin  User Login
+06/16/2023 09:49:09  User : admin  Production\Reports\Production Statistics
+06/16/2023 10:10:30  User : admin  LogOut
+06/16/2023 10:39:25  User : admin  User Login
+06/16/2023 10:39:31  User : admin  Production\Reports\Production Statistics
+06/16/2023 12:38:13  User : admin  User Login
+06/16/2023 12:56:49  User : admin  Production\Reports\Production Statistics
+06/16/2023 12:57:11  User : admin  System\Settings
+06/16/2023 12:57:28  User : admin  Production\Reports\Production Statistics
+06/16/2023 13:03:43  User : admin  Service Requests\Service Requests
+06/16/2023 19:01:46  User : admin  User Login
+06/16/2023 19:03:43  User : admin  Production\Cart Packer
+06/16/2023 19:08:34  User : admin  User Login
+06/16/2023 19:09:11  User : admin  Production\Cart Packer
+06/16/2023 19:14:49  User : admin  Production\Reports\Production Statistics
+06/16/2023 19:36:04  User : admin  LogOut
+06/16/2023 19:58:33  User : admin  User Login
+06/16/2023 19:59:16  User : admin  Production\Reports\Production Statistics
+06/16/2023 20:54:34  User : admin  User Login
+06/16/2023 20:54:51  User : admin  Customers\Editor
+06/16/2023 20:59:16  User : admin  Email by Contacts\Email by Contacts
+06/16/2023 20:59:57  User : admin  Customers\Editor
+06/16/2023 21:01:13  User : admin  Email by Contacts\Email by Contacts

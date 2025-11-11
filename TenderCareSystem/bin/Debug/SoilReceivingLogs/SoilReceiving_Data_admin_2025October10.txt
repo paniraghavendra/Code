@@ -1,0 +1,14 @@
+
+2025/10/10 16:36:24 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/10/10 16:39:15 User: admin  Customer selected> EcoBrite
+2025/10/10 16:39:15 User: admin  Cost center selected> Rooms
+2025/10/10 16:39:15 User: admin  Cart identified> #3833    Tare: 122 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237667
+     Pick-up date: 10/10/2025
+     Weightmaster: Emanuel Mendoza
+     Driver: Jaime Once
+     Truck: 40
+2025/10/10 16:39:15 User: admin  [Next Item ] button clicked>
+
+2025/10/10 16:40:47 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

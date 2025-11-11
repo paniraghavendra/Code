@@ -1,0 +1,53 @@
+
+2020/12/12 12:43:22 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 12:45:10 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 13:03:19 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 13:15:56 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 13:17:51 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 13:28:57 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 13:32:30 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 13:33:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 14:26:43 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 14:30:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 14:32:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 14:32:55 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/12 14:52:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/12 14:52:48 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/12 14:53:11 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669250
+2020/12/12 14:53:13 User: admin  [Next Item] button programatically clicked
+
+2020/12/12 14:53:45 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/12 19:01:00 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 19:01:31 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/12 19:15:12 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 19:24:58 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 19:25:58 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/12 20:21:12 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/12/12 20:21:14 User: admin  Customer selected> Hyatt MM    Default cost center: Rooms    Default linen stage: Circulating
+2020/12/12 20:21:50 User: admin  Cart identified> #9999  Tare: 100 lbs.  Record: CS-669250
+2020/12/12 20:21:51 User: admin  [Next Item] button programatically clicked
+2020/12/12 20:21:59 User: admin   Cart #9999 cancelled
+
+2020/12/12 20:22:13 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/12/12 20:44:02 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/12/12 20:44:39 User: admin  Cart Packer program closed------------------------------------------------------

@@ -1,0 +1,111 @@
+
+2025/06/25 14:06:10 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/25 14:06:17 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/25 14:07:42 User: admin  Cart identified> #3924  Tare: 120 lbs.  Record: CS-1142259
+2025/06/25 14:07:44 User: admin  [Next Item] button programatically clicked
+2025/06/25 14:08:10 User: admin  Item selected> Bath mat    ACPW: 0.95 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/25 14:08:33 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 120 lbs.    Actual net: 80 lbs.    Quantity (Estimated): 84
+2025/06/25 14:09:58 User: admin  [Next Item ] button clicked> 
+2025/06/25 14:10:11 User: admin  Item selected> Bath towel    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/25 14:10:27 User: admin  Cart weighed> Gross: 200 lbs.  Prev. Gross: 200    Actual net: 0    Quantity (Estimated): 1
+2025/06/25 14:10:44 User: admin  [Next Item ] button clicked> 
+2025/06/25 14:10:49 User: admin  Item selected> Bed pad    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/25 14:11:00 User: admin  Quantity (Physical count): 15    Calc. net: 30.0 lbs.
+2025/06/25 14:12:03 User: admin  Cart weighed> Gross: 250 lbs.  Prev. Gross: 200    Actual net: 50    % Diff: 67 %
+2025/06/25 14:12:26 User: admin  REASONABILITY TEST FAILED!!! 67% Diff. exceeds +/- 50% limit
+                                 Selected item: Bed pad    Quantity: 15    ACPW: 2.00    Calc. Net Wt: 30.0
+                                 Curr. Gross Wt: 250    Prev. Gross Wt: 200  Yogesh Prev. Gross: : 200    Actual Net Wt: 50    % Diff: 67 %
+2025/06/25 14:12:26 User: admin  Item: Bed pad programmatically deleted
+2025/06/25 14:14:30 User: admin  Item selected> Blanket    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/25 14:14:35 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/06/25 14:14:45 User: admin  Cart weighed> Gross: 400 lbs.  Prev. Gross: 300    Actual net: 100    % Diff: 233 %
+2025/06/25 14:15:07 User: admin  REASONABILITY TEST FAILED!!! 233% Diff. exceeds +/- 50% limit
+                                 Selected item: Blanket    Quantity: 10    ACPW: 3.00    Calc. Net Wt: 30.0
+                                 Curr. Gross Wt: 400    Prev. Gross Wt: 300  Yogesh Prev. Gross: : 300    Actual Net Wt: 100    % Diff: 233 %
+2025/06/25 14:15:07 User: admin  Item: Blanket programmatically deleted
+2025/06/25 14:15:33 User: admin  Item selected> Blanket    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/25 14:15:37 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/06/25 14:16:27 User: admin  Cart weighed> Gross: 330 lbs.  Prev. Gross: 300    Actual net: 30 lbs.    % Diff: 0 %
+2025/06/25 14:16:42 User: admin  [Next Item ] button clicked> 
+2025/06/25 14:16:52 User: admin  Item selected> Bed pad    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/25 14:16:56 User: admin  Quantity (Physical count): 20    Calc. net: 40.0 lbs.
+2025/06/25 14:17:06 User: admin  Cart weighed> Gross: 370 lbs.  Prev. Gross: 330    Actual net: 40 lbs.    % Diff: 0 %
+2025/06/25 14:17:58 User: admin  [Next Cart] button clicked> Cart ID#3924    Cart Gross: 370 lbs.    Cart Net: 250 lbs.    CCT Printed: 970217
+
+2025/06/25 14:18:08 User: admin  AC Chicago Hotel  Cart ID kbd#3924    CCT Printed: 970217   From <Plant> To AC Chicago Hotel
+
+2025/06/25 14:18:08 User: admin  Cart Packer program continued~~~~~~Customer: AC Chicago Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/25 14:18:25 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/25 14:40:40 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/25 14:40:42 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/25 14:41:34 User: admin  Cart identified> #2877  Tare: 126 lbs.  Record: CS-1142260
+2025/06/25 14:41:35 User: admin  [Next Item] button programatically clicked
+2025/06/25 14:42:33 User: admin   Hanger bar removed from cart
+Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/25 14:42:39 User: admin  Cart identified> #2877  Tare: 119 lbs.  Record: CS-1142260
+2025/06/25 14:42:39 User: admin  [Next Item] button programatically clicked
+2025/06/25 14:42:53 User: admin  Item selected> Bed pad    ACPW: 2.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/25 14:43:00 User: admin  Quantity (Physical count): 10    Calc. net: 20.0 lbs.
+2025/06/25 14:43:12 User: admin  Cart weighed> Gross: 139 lbs.  Tare: 119 lbs.    Actual net: 20 lbs.    % Diff: 0 %
+2025/06/25 14:43:30 User: admin  [Next Item ] button clicked> 
+2025/06/25 14:43:37 User: admin  Item selected> Blanket    ACPW: 3.00 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/25 14:43:42 User: admin  Quantity (Physical count): 10    Calc. net: 30.0 lbs.
+2025/06/25 14:43:49 User: admin  Cart weighed> Gross: 169 lbs.  Prev. Gross: 139    Actual net: 30 lbs.    % Diff: 0 %
+2025/06/25 14:44:08 User: admin  [Next Item ] button clicked> 
+2025/06/25 14:44:14 User: admin  Item selected> Fitness towel    ACPW: 0.25 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/25 14:44:18 User: admin  Quantity (Physical count): 20    Calc. net: 5.0 lbs.
+2025/06/25 14:44:29 User: admin  Cart weighed> Gross: 174 lbs.  Prev. Gross: 169    Actual net: 5 lbs.    % Diff: 0 %
+2025/06/25 14:44:35 User: admin  [Next Cart] button clicked> Cart ID#2877    Cart Gross: 174 lbs.    Cart Net: 55 lbs.    CCT Printed: 970218
+
+2025/06/25 14:44:44 User: admin  AC Chicago Hotel  Cart ID kbd#2877    CCT Printed: 970218   From <Plant> To AC Chicago Hotel
+
+2025/06/25 14:44:44 User: admin  Cart Packer program continued~~~~~~Customer: AC Chicago Hotel~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/25 14:45:37 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/25 14:45:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/25 14:45:44 User: admin  Customer selected> AC Chicago Hotel    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/25 14:46:04 User: admin  Cart identified> #3621  Tare: 121 lbs.  Record: CS-1142261
+2025/06/25 14:46:06 User: admin  [Next Item] button programatically clicked
+
+2025/06/25 14:46:38 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/25 15:17:07 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/25 15:17:20 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/25 15:18:08 User: admin  Cart identified> #3621  Tare: 121 lbs.  Record: CS-1142262
+2025/06/25 15:18:09 User: admin  [Next Item] button programatically clicked
+2025/06/25 15:18:38 User: admin  Item selected> Bath mat    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/25 15:18:46 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 121 lbs.    Actual net: 79 lbs.    Quantity (Estimated): 79
+2025/06/25 15:20:30 User: admin  [Next Item ] button clicked> 
+2025/06/25 15:20:36 User: admin  Item selected> Bath towel    ACPW: 1.65 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/25 15:18:46 User: admin  Cart weighed> Gross: 200 lbs.    Actual net: 0 lbs.    Quantity (Estimated): 
+2025/06/25 15:20:39 User: admin  Item Deleted: Bath towel
+2025/06/25 15:20:45 User: admin  Item selected> Bed pad    ACPW: 4.72 lbs.    Bill by: Quantity    Linen stage: Circulating
+2025/06/25 15:21:41 User: admin  Quantity (Physical count): 10    Calc. net: 47.2 lbs.
+2025/06/25 15:18:46 User: admin  Cart weighed> Gross: 200 lbs.  Prev. Gross: 200    Actual net: 0    % Diff: 0 %
+2025/06/25 15:23:13 User: admin  [Next Cart] button clicked> Cart ID#3621    Cart Gross: 200 lbs.    Cart Net: 79 lbs.    CCT Printed: 
+
+2025/06/25 15:23:19 User: admin  Four Seasons  Cart ID#3621    CCT Printed:    From <Plant> To Four Seasons
+
+2025/06/25 15:23:19 User: admin  Cart Packer program continued~~~~~~Customer: Four Seasons~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/25 15:24:13 User: admin  Cart Packer program closed------------------------------------------------------
+
+2025/06/25 15:24:41 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/06/25 15:24:57 User: admin  Customer selected> Four Seasons    Default cost center: Rooms    Default linen stage: Circulating
+2025/06/25 15:25:26 User: admin  Cart identified> #2655  Tare: 130 lbs.  Record: CS-1142262
+2025/06/25 15:25:28 User: admin  [Next Item] button programatically clicked
+2025/06/25 15:25:32 User: admin  Item selected> Bath mat    ACPW: 1.00 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/25 15:25:36 User: admin  Cart weighed> Gross: 150 lbs.  Tare: 130 lbs.    Actual net: 20 lbs.    Quantity (Estimated): 20
+2025/06/25 15:25:42 User: admin  [Next Item ] button clicked> 
+2025/06/25 15:25:46 User: admin  Item selected> Bath sheet    ACPW: 1.75 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/06/25 15:25:50 User: admin  Cart weighed> Gross: 200 lbs.  Prev. Gross: 150    Actual net: 50 lbs.    Quantity (Estimated): 29
+2025/06/25 15:26:02 User: admin  [Next Cart] button clicked> Cart ID#2655    Cart Gross: 200 lbs.    Cart Net: 70 lbs.    CCT Printed: 970220
+
+2025/06/25 15:26:12 User: admin  Four Seasons  Cart ID kbd#2655    CCT Printed: 970220   From <Plant> To Four Seasons
+
+2025/06/25 15:26:12 User: admin  Cart Packer program continued~~~~~~Customer: Four Seasons~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/06/25 15:26:33 User: admin  Cart Packer program closed------------------------------------------------------

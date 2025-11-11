@@ -1,0 +1,28 @@
+
+2025/11/06 01:50:49 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/06 01:51:42 User: admin  Customer selected> 21C Museum Hotel
+2025/11/06 01:51:42 User: admin  Cost center selected> Rooms
+2025/11/06 01:51:42 User: admin  Cart identified> #3831    Tare: 122 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237668
+     Pick-up date: 11/06/2025
+     Weightmaster: Emanuel Mendoza
+     Driver: Alejandro Guevara
+     Truck: 20
+2025/11/06 01:51:42 User: admin  [Next Item ] button clicked>
+
+2025/11/06 18:10:13 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/11/06 18:29:41 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/11/06 18:30:37 User: admin  Customer selected> Hyatt Regency O'Hare
+2025/11/06 18:30:37 User: admin  Cost center selected> Rooms
+2025/11/06 18:30:37 User: admin  Cart identified> #3830    Tare: 130 lbs.    Total Hanger Weight: 
+
+     Record: PU - 237669
+     Pick-up date: 11/06/2025
+     Weightmaster: Ana Orrellana
+     Driver: Beth Spielman
+     Truck: 20
+2025/11/06 18:30:37 User: admin  [Next Item ] button clicked>
+
+2025/11/06 18:46:19 User: admin  Soil Receiving program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++

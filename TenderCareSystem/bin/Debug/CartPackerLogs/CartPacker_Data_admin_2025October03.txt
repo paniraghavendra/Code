@@ -1,0 +1,16 @@
+
+2025/10/03 13:02:25 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2025/10/03 13:02:28 User: admin  Customer selected> Chicago Athletic Club    Default cost center: Rooms    Default linen stage: Circulating
+2025/10/03 13:02:46 User: admin  Cart identified> #3821  Tare: 124 lbs.  Record: CS-1142307
+2025/10/03 13:02:47 User: admin  [Next Item] button programatically clicked
+2025/10/03 13:02:53 User: admin  Item selected> Bath mat    ACPW: 0.74 lbs.    Bill by: Weight    Linen stage: Circulating
+2025/10/03 13:02:57 User: admin  Cart weighed> Gross: 200 lbs.  Tare: 124 lbs.    Actual net: 76 lbs.    Quantity (Estimated): 102
+2025/10/03 13:03:07 User: admin  [Next Cart] button clicked> Cart ID#3821    Cart Gross: 200 lbs.    Cart Net: 76 lbs.    CCT Printed: 970265
+
+2025/10/03 13:03:25 User: admin  Chicago Athletic Club  Cart ID kbd#3821    CCT Printed: 970265   From <Plant> To Chicago Athletic Club
+
+2025/10/03 13:03:25 User: admin  Cart Packer program continued~~~~~~Customer: Chicago Athletic Club~~~~~~Cost Center: Rooms~~~~~~Linen Stage: Circulating~~~~~~
+
+2025/10/03 13:15:42 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2025/10/03 13:19:04 User: admin  Cart Packer program closed------------------------------------------------------

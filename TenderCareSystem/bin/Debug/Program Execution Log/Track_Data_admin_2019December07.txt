@@ -1,0 +1,43 @@
+12/7/2019 10:30:15 AM  User : admin  User Login
+12/7/2019 10:30:19 AM  User : admin  Production\Clean Shipping
+12/7/2019 10:31:01 AM  User : admin  Production\Reports\Clean Shipping
+12/7/2019 10:34:07 AM  User : admin  User Login
+12/7/2019 10:34:20 AM  User : admin  Production\Soil Receiving\Tracked Items
+12/7/2019 10:34:24 AM  User : admin  Production\Soil Receiving\Carts
+12/7/2019 10:40:16 AM  User : admin  User Login
+12/7/2019 10:40:22 AM  User : admin  Production\Soil Receiving\Carts
+12/7/2019 10:49:23 AM  User : admin  User Login
+12/7/2019 10:49:28 AM  User : admin  Production\Soil Receiving\Carts
+12/7/2019 10:51:03 AM  User : admin  Exit
+12/7/2019 10:54:13 AM  User : admin  User Login
+12/7/2019 10:56:32 AM  User : admin  Production\Reports\Clean Shipping
+12/7/2019 10:56:36 AM  User : admin  Exit
+12/7/2019 10:57:10 AM  User : admin  User Login
+12/7/2019 10:57:14 AM  User : admin  Production\Clean Shipping
+12/7/2019 10:57:23 AM  User : admin  Production\Reports\Clean Shipping
+12/7/2019 10:57:31 AM  User : admin  Production\Soil Receiving\Carts
+12/7/2019 11:12:10 AM  User : admin  User Login
+12/7/2019 11:12:40 AM  User : admin  Production\Soil Receiving\Carts
+12/7/2019 11:12:57 AM  User : admin  Exit
+12/7/2019 11:17:53 AM  User : admin  User Login
+12/7/2019 11:18:15 AM  User : admin  Customers\Editor
+12/7/2019 11:25:49 AM  User : admin  User Login
+12/7/2019 11:26:00 AM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/7/2019 12:56:56 PM  User : admin  User Login
+12/7/2019 12:56:59 PM  User : admin  Production\Reports\Soil Receiving/Clean Shipping Correlation
+12/7/2019 12:58:04 PM  User : admin  Exit
+12/7/2019 1:55:14 PM  User : admin  User Login
+12/7/2019 1:55:19 PM  User : admin  Customers\Editor
+12/7/2019 1:56:16 PM  User : admin  Carts\Editor
+12/7/2019 1:57:29 PM  User : admin  Customers\Editor
+12/7/2019 2:06:48 PM  User : admin  User Login
+12/7/2019 2:06:50 PM  User : admin  Customers\Editor
+12/7/2019 2:07:50 PM  User : admin  Exit
+12/7/2019 2:12:28 PM  User : admin  User Login
+12/7/2019 2:12:35 PM  User : admin  Customers\Editor
+12/7/2019 2:15:32 PM  User : admin  Exit
+12/7/2019 2:19:09 PM  User : admin  User Login
+12/7/2019 2:19:15 PM  User : admin  Customers\Editor
+12/7/2019 2:21:16 PM  User : admin  Exit
+12/7/2019 3:03:46 PM  User : admin  User Login
+12/7/2019 3:03:48 PM  User : admin  Exit

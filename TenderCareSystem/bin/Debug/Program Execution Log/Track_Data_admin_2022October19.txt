@@ -1,0 +1,22 @@
+10/19/2022 08:51:37  User : admin  User Login
+10/19/2022 08:51:40  User : admin  Production\Cart Packer
+10/19/2022 08:52:16  User : admin  Carts\Editor
+10/19/2022 08:57:03  User : admin  Production\Cart Packer
+10/19/2022 09:00:58  User : admin  User Login
+10/19/2022 09:01:01  User : admin  Production\Soil Receiving\Carts
+10/19/2022 20:08:54  User : admin  User Login
+10/19/2022 20:10:20  User : admin  System\Logs\Error Log
+10/19/2022 20:10:53  User : admin  Carts\Reports\Cart Tracking
+10/19/2022 20:11:00  User : admin  Carts\Reports\Cart History
+10/19/2022 20:44:20  User : admin  User Login
+10/19/2022 20:44:36  User : admin  Carts\Reports\Cart History
+10/19/2022 21:04:50  User : admin  User Login
+10/19/2022 21:04:53  User : admin  Production\Soil Receiving\Carts
+10/19/2022 21:10:37  User : admin  User Login
+10/19/2022 21:10:41  User : admin  Production\Soil Receiving\Carts
+10/19/2022 21:13:41  User : admin  User Login
+10/19/2022 21:13:44  User : admin  Production\Soil Receiving\Carts
+10/19/2022 21:28:53  User : admin  User Login
+10/19/2022 21:28:56  User : admin  Production\Soil Receiving\Carts
+10/19/2022 21:31:40  User : admin  User Login
+10/19/2022 21:31:43  User : admin  Production\Soil Receiving\Carts

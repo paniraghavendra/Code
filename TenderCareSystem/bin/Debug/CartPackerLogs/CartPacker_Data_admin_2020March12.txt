@@ -1,0 +1,45 @@
+
+2020/03/12 13:07:34 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/12 13:08:26 User: admin   Cart #1002 cancelled
+
+2020/03/12 14:43:38 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/12 15:18:05 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+2020/03/12 15:18:08 User: admin  Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/12 15:18:17 User: admin  Cost center selected> Rooms
+2020/03/12 15:18:26 User: admin  Cart identified> #1213  Tare: 110 lbs.  Record: CS-586879
+2020/03/12 15:18:27 User: admin  [Next Item] button programatically clicked
+Customer selected> Test Customer    Default cost center: Rooms    Default linen stage: Circulating
+2020/03/12 15:18:51 User: admin  Cart identified> #1212  Tare: 121 lbs.  Record: CS-586879
+2020/03/12 15:18:52 User: admin  [Next Item] button programatically clicked
+2020/03/12 15:18:57 User: admin   Cart #1212 cancelled
+
+2020/03/12 15:21:26 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/12 16:30:49 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/12 16:47:05 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/12 16:47:11 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/12 16:47:16 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/12 16:47:20 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/12 16:47:57 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/12 16:48:04 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/12 16:48:44 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/12 17:18:28 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/12 17:18:31 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/12 17:24:12 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/12 17:32:32 User: admin  Cart Packer program closed------------------------------------------------------
+
+2020/03/12 17:38:54 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2020/03/12 17:39:44 User: admin  Cart Packer program closed------------------------------------------------------

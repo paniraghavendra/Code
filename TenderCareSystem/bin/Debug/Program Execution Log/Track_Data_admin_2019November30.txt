@@ -1,0 +1,57 @@
+11/30/2019 9:45:25 AM  User : admin  User Login
+11/30/2019 9:45:29 AM  User : admin  System\Settings
+11/30/2019 9:46:41 AM  User : admin  User Login
+11/30/2019 9:46:44 AM  User : admin  System\Settings
+11/30/2019 9:49:09 AM  User : admin  System\Settings
+11/30/2019 10:08:00 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 10:40:24 AM  User : admin  Exit
+11/30/2019 10:40:37 AM  User : admin  User Login
+11/30/2019 10:40:43 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 10:50:49 AM  User : admin  Exit
+11/30/2019 11:17:52 AM  User : admin  User Login
+11/30/2019 11:18:01 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:22:26 AM  User : admin  User Login
+11/30/2019 11:22:45 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:24:33 AM  User : admin  User Login
+11/30/2019 11:24:42 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:29:07 AM  User : admin  User Login
+11/30/2019 11:29:11 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:29:37 AM  User : admin  Exit
+11/30/2019 11:29:55 AM  User : admin  User Login
+11/30/2019 11:29:59 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:33:58 AM  User : admin  User Login
+11/30/2019 11:34:07 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:36:19 AM  User : admin  User Login
+11/30/2019 11:36:23 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:37:25 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:38:24 AM  User : admin  User Login
+11/30/2019 11:38:30 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:41:18 AM  User : admin  User Login
+11/30/2019 11:41:23 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:42:04 AM  User : admin  Exit
+11/30/2019 11:42:50 AM  User : admin  User Login
+11/30/2019 11:42:55 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:49:33 AM  User : admin  User Login
+11/30/2019 11:49:37 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:51:53 AM  User : admin  User Login
+11/30/2019 11:51:56 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:53:21 AM  User : admin  System\Settings
+11/30/2019 11:53:31 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 11:54:43 AM  User : admin  Production\Reports\Production by Linen Item Category
+11/30/2019 11:57:39 AM  User : admin  User Login
+11/30/2019 11:57:44 AM  User : admin  Production\Reports\Production by Linen Item Category
+11/30/2019 11:58:21 AM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 12:00:53 PM  User : admin  User Login
+11/30/2019 12:00:59 PM  User : admin  Production\Reports\Production by Linen Item Category
+11/30/2019 12:01:21 PM  User : admin  Exit
+11/30/2019 12:03:22 PM  User : admin  User Login
+11/30/2019 12:03:27 PM  User : admin  Production\Reports\Production by Linen Item Category
+11/30/2019 12:04:00 PM  User : admin  System\Settings
+11/30/2019 12:04:10 PM  User : admin  Production\Reports\Production by Linen Item Category
+11/30/2019 12:07:43 PM  User : admin  System\Settings
+11/30/2019 12:08:00 PM  User : admin  Production\Reports\Production by Linen Item
+11/30/2019 12:08:41 PM  User : admin  Production\Reports\Production of Key Linen Items by Linen Item Category
+11/30/2019 12:08:48 PM  User : admin  Production\Reports\Production by Linen Item Category
+11/30/2019 1:50:33 PM  User : admin  User Login
+11/30/2019 1:50:37 PM  User : admin  System\Settings
+11/30/2019 1:50:41 PM  User : admin  Exit

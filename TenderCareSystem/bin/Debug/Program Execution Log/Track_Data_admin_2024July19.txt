@@ -1,0 +1,29 @@
+07/19/2024 11:48:15  User : admin  User Login
+07/19/2024 11:48:21  User : admin  Customers\Editor
+07/19/2024 12:03:59  User : admin  User Login
+07/19/2024 12:04:08  User : admin  Customers\Editor
+07/19/2024 14:48:34  User : admin  User Login
+07/19/2024 14:48:43  User : admin  Production\Delivery Manifests
+07/19/2024 14:51:57  User : admin  System\Settings
+07/19/2024 14:52:14  User : admin  Production\Delivery Manifests
+07/19/2024 14:54:44  User : admin  User Login
+07/19/2024 14:54:48  User : admin  Production\Delivery Manifests
+07/19/2024 15:21:14  User : admin  LogOut
+07/19/2024 16:34:11  User : admin  User Login
+07/19/2024 16:34:40  User : admin  Service Requests\Service Requests
+07/19/2024 16:35:36  User : admin  User Login
+07/19/2024 16:35:38  User : admin  Service Requests\Service Requests
+07/19/2024 16:43:22  User : admin  Labor Projection Report\Reports\Labor Projection Report
+07/19/2024 16:46:37  User : admin  System\Logs\Email Log
+07/19/2024 16:48:36  User : admin  Customers\Editor
+07/19/2024 16:49:39  User : admin  User Login
+07/19/2024 16:49:47  User : admin  Customers\Editor
+07/19/2024 19:29:56  User : admin  User Login
+07/19/2024 19:30:01  User : admin  Production\Soil Receiving\Carts
+07/19/2024 19:35:41  User : admin  User Login
+07/19/2024 19:35:48  User : admin  Production\Soil Receiving\Carts
+07/19/2024 19:37:32  User : admin  User Login
+07/19/2024 19:37:37  User : admin  Production\Soil Receiving\Carts
+07/19/2024 19:41:50  User : admin  User Login
+07/19/2024 19:41:55  User : admin  Customers\Editor
+07/19/2024 19:42:28  User : admin  Production\Soil Receiving\Carts

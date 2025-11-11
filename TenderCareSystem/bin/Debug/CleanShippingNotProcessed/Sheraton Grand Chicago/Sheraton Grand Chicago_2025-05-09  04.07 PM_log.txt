@@ -1,0 +1,2 @@
+CustomerName Sheraton Grand Chicago with CartId=3567 ,OutgoingCleanNumber=OC - 1112020, CustomerDivisionID=1, PlantId=2, DateTimeProcessed=2025-04-09 11.41 PM with OutGoingCleanID=1068261 is NotProcessed.
+CustomerName Sheraton Grand Chicago with CartId=2907 ,OutgoingCleanNumber=OC - 1112019, CustomerDivisionID=1, PlantId=2, DateTimeProcessed=2025-04-09 11.40 PM with OutGoingCleanID=1068260 is NotProcessed.

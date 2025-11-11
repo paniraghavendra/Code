@@ -1,0 +1,17 @@
+
+2022/08/10 11:25:23 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2022/08/10 11:25:25 User: admin  Cart Packer program closed------------------------------------------------------
+
+2022/08/10 12:25:10 User: admin  Cart Packer program opened for Item Edited (CS) +++++++++++++++++++++++++++++++++++++
+2022/08/10 12:25:22 User: admin   Cart #6375 cancelled
+Item selected> Duvet cover (King)    ACPW: 3.70 lbs.    Bill by: Weight    Linen stage: Circulating
+2022/08/10 12:25:25 User: admin  Cart weighed>  Tare: 123 lbs.    Actual net: 481 lbs.    Quantity (Estimated): 130
+2022/08/10 12:25:25 User: admin  Item Deleted: Duvet cover (King)
+2022/08/10 12:25:26 User: admin   Cart #6375 cancelled
+
+2022/08/10 12:25:29 User: admin  Cart Packer program closed------------------------------------------------------
+
+2022/08/10 12:25:44 User: admin  Cart Packer program opened +++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+2022/08/10 12:25:44 User: admin  Cart Packer program closed------------------------------------------------------
